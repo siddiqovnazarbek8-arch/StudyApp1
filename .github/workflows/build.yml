@@ -3,9 +3,13 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+concurrency:
+  group: build-apk-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
@@ -16,13 +20,28 @@ jobs:
         with:
           gradle-version: 8.9
       - name: Unzip latest
+        id: zip
         run: |
           ZIP=$(ls StudyApp-v*.zip | sort -V | tail -1)
           echo "Using $ZIP"
+          echo "name=${ZIP%.zip}" >> "$GITHUB_OUTPUT"
+          rm -rf StudyApp
           unzip -q "$ZIP"
-      - run: gradle assembleDebug --no-daemon
+      - name: Unit tests
+        run: gradle testDebugUnitTest --no-daemon
+        working-directory: StudyApp
+      - name: Build debug APK
+        run: gradle assembleDebug --no-daemon
         working-directory: StudyApp
       - uses: actions/upload-artifact@v4
         with:
-          name: app-debug
+          name: app-debug-${{ steps.zip.outputs.name }}
           path: StudyApp/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+      - name: Upload test report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-report
+          path: StudyApp/app/build/reports/tests
+          if-no-files-found: ignore
