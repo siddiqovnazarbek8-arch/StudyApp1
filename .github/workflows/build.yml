@@ -15,7 +15,11 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.9
-      - run: unzip -q "StudyApp-v3.zip"
+      - name: Unzip latest
+        run: |
+          ZIP=$(ls StudyApp-v*.zip | sort -V | tail -1)
+          echo "Using $ZIP"
+          unzip -q "$ZIP"
       - run: gradle assembleDebug --no-daemon
         working-directory: StudyApp
       - uses: actions/upload-artifact@v4
