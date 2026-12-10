@@ -78,11 +78,30 @@ jobs:
           EOF
           unzip -oq "StudyApp-merged.zip"
 
-      - run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon
-        working-directory: StudyApp
+      - name: Build APK
+        run: |
+          GRADLEW_PATH=$(find . -maxdepth 4 -name "gradlew" -type f | head -n 1)
+          if [ -z "$GRADLEW_PATH" ]; then
+            echo "gradlew topilmadi! Fayllar tuzilmasi:"
+            find . -maxdepth 3
+            exit 1
+          fi
+          PROJECT_DIR=$(dirname "$GRADLEW_PATH")
+          echo "Loyiha papkasi topildi: $PROJECT_DIR"
+          chmod +x "$GRADLEW_PATH"
+          (cd "$PROJECT_DIR" && ./gradlew assembleDebug --no-daemon)
+
+      - name: Upload APK artifact
+        run: |
+          APK_PATH=$(find . -path "*/outputs/apk/debug/*.apk" -type f | head -n 1)
+          if [ -z "$APK_PATH" ]; then
+            echo "APK topilmadi!"
+            exit 1
+          fi
+          echo "APK_PATH=$APK_PATH" >> "$GITHUB_ENV"
 
       - uses: actions/upload-artifact@v4
         with:
           name: app-debug
-          path: StudyApp/app/build/outputs/apk/debug/app-debug.apk
+          path: ${{ env.APK_PATH }}
           
