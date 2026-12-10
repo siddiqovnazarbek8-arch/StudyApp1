@@ -1,28 +1,88 @@
 name: Build APK
+
 on:
   workflow_dispatch:
   push:
     branches: [main]
+    paths:
+      - ".github/workflows/build.yml"
+      - "StudyApp-v4.zip"
+      - "extra_words/**"
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 17
+
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.9
-      - name: Unzip latest
+
+      - name: Merge extra dictionary files into StudyApp-v4.zip
         run: |
-          ZIP=$(ls StudyApp-v*.zip | sort -V | tail -1)
-          echo "Using $ZIP"
-          unzip -q "$ZIP"
-      - run: gradle assembleDebug --no-daemon
+          python3 - <<'EOF'
+          import glob, re, shutil, zipfile
+          from pathlib import Path
+
+          zip_path = Path("StudyApp-v4.zip")
+          if not zip_path.exists():
+              raise FileNotFoundError("StudyApp-v4.zip topilmadi!")
+
+          work_dir = Path("work_zip")
+          if work_dir.exists():
+              shutil.rmtree(work_dir)
+          work_dir.mkdir()
+
+          with zipfile.ZipFile(zip_path, "r") as zf:
+              zf.extractall(work_dir)
+
+          dict_file = work_dir / "StudyApp/app/src/main/assets/dictionary.txt"
+          if not dict_file.exists():
+              alt = list(work_dir.rglob("assets/dictionary.txt"))
+              if not alt:
+                  raise FileNotFoundError("dictionary.txt topilmadi!")
+              dict_file = alt[0]
+
+          text = dict_file.read_text(encoding="utf-8")
+
+          m = re.search(r"^#version=(\d+)", text, re.M)
+          if m:
+              old_v = int(m.group(1))
+              text = re.sub(r"^#version=\d+", f"#version={old_v + 1}", text, count=1, flags=re.M)
+
+          extra_files = sorted(glob.glob("extra_words/*.txt"))
+          additions = []
+          for p in extra_files:
+              content = Path(p).read_text(encoding="utf-8").strip()
+              if content:
+                  additions.append(content)
+
+          if additions:
+              if not text.endswith("\n"):
+                  text += "\n"
+              text += "\n".join(additions) + "\n"
+
+          dict_file.write_text(text, encoding="utf-8")
+
+          out_zip = Path("StudyApp-merged.zip")
+          with zipfile.ZipFile(out_zip, "w", zipfile.ZIP_DEFLATED) as zf:
+              for file_path in work_dir.rglob("*"):
+                  if file_path.is_file():
+                      zf.write(file_path, file_path.relative_to(work_dir))
+          EOF
+          unzip -oq "StudyApp-merged.zip"
+
+      - run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon
         working-directory: StudyApp
+
       - uses: actions/upload-artifact@v4
         with:
           name: app-debug
           path: StudyApp/app/build/outputs/apk/debug/app-debug.apk
+          
