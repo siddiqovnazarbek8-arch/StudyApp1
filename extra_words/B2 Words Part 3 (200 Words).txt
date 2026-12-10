@@ -1,0 +1,544 @@
+=query|/ˈkwɪə.ri/|❓
+noun|B2||so'rov, savol|A question, especially one asking for information or expressing doubt|Send a brief query if anything in the guide is unclear.|Qo'llanmadagi biror narsa noaniq bo'lsa, qisqa so'rov yuboring.|question, inquiry|
+=quest|/kwest/|🧭
+noun|B2||izlanish, maqsad sari intilish|A long or arduous search for something important|Her quest for fluent English took years of steady practice.|Ravon ingliz tiliga erishish yo'lidagi izlanishi yillar davom etdi.|search, pursuit|
+=radical|/ˈræd.ɪ.kəl/|⚡
+adjective|B2||tub, keskin, ildiziga boradigan|Relating to the fundamental nature of something, or far-reaching|They made radical improvements to the search speed.|Ular qidiruv tezligiga tub o'zgarishlar kiritdilar.|drastic, fundamental|minor, superficial
+=random|/ˈræn.dəm/|🎲
+adjective|B2||tasodifiy|Made, done, or chosen without a definite plan or pattern|We picked twenty words at random for a quick review.|Tezkor takrorlash uchun tasodifiy ravishda yigirmata so'z tanladik.|arbitrary, chance|planned, systematic
+=ratio|/ˈreɪ.ʃi.əʊ/|📊
+noun|B2||nisbat|The quantitative relation between two amounts showing how many times one contains the other|A balanced ratio of new words and review keeps progress steady.|Yangi so'zlar va takrorlashning muvozanatli nisbati o'sishni barqaror tutadi.|proportion, rate|
+=rational|/ˈræʃ.ən.əl/|🧠
+adjective|B2||oqilona, mantiqqa asoslangan|Based on or in accordance with reason or logic|Make a rational choice after comparing all options.|Barcha variantlarni solishtirgach, oqilona tanlov qiling.|logical, reasonable|irrational, emotional
+=rebel_v|/rɪˈbel/|✊
+verb|B2||bosh ko'tarmoq, bo'ysunmaslik|To resist authority, control, or accepted conventions|Young writers sometimes rebel against rigid rules.|Yosh yozuvchilar ba'zan qat'iy qoidalarga qarshi chiqadilar.|defy, revolt|conform, obey
+=recede|/rɪˈsiːd/|🌊
+verb|B2||chekinmoq, kamayib ketmoq|To move back or recede gradually from a limit or shore|Floodwaters receded slowly after the rain stopped.|Yomg'ir to'xtagach, toshqin suvlari sekin chekindi.|retreat, subside|advance, rise
+=recipient|/rɪˈsɪp.i.ənt/|📥
+noun|B2||oluvchi, qabul qilib oluvchi|A person or organization that receives something|Every recipient received a confirmation message.|Har bir qabul qiluvchi tasdiq xabari oldi.|receiver, beneficiary|sender, donor
+=reclaim|/rɪˈkleɪm/|🔄
+verb|B2||qaytarib olmoq, o'zlashtirib olmoq|To recover or retrieve something previously lost or unused|We reclaimed wasted evening hours by turning off notifications.|Bildirishnomalarni o'chirib, kechki behuda soatlarni qaytarib oldik.|recover, retrieve|forfeit, lose
+=reconcile|/ˈrek.ən.saɪl/|🤝
+verb|B2||yarashtirmoq, murosa qildirmoq|To restore friendly relations or make two ideas fit together|It is hard to reconcile fast delivery with low cost.|Tezkor yetkazib berishni arzon narx bilan uyg'unlashtirish qiyin.|resolve, harmonize|alienate, clash
+=recreation|/ˌrek.riˈeɪ.ʃən/|🌿
+noun|B2||hordiq, dam olish mashg'uloti|Activity done for enjoyment when one is not working|Walking in the park is a healthy form of recreation.|Bog'da sayr qilish dam olishning sog'lom shaklidir.|leisure, relaxation|work, labor
+=recruit|/rɪˈkruːt/|👥
+verb|B2||jalb qilmoq, ishga yoki safiga olmoq|To enroll or hire new members, workers, or volunteers|The club recruited new volunteers before the event.|Klub tadbir oldidan yangi ko'ngillilarni jalb qildi.|hire, enlist|dismiss, discharge
+=recur|/rɪˈkɜːr/|🔄
+verb|B2||qayta sodir bo'lmoq, takrorlanmoq|To occur again periodically or repeatedly|Similar formatting errors tend to recur without validation.|Tekshiruv bo'lmasa, o'xshash format xatolari takrorlanib turadi.|reoccur, repeat|cease
+=redundant|/rɪˈdʌn.dənt/|♻️
+adjective|B2||ortiqcha, keraksiz takrorlangan|Not or no longer needed or useful; superfluous|Remove redundant spaces so the text stays clean.|Matn toza turishi uchun ortiqcha bo'shliqlarni olib tashlang.|superfluous, unnecessary|essential, needed
+=refine|/rɪˈfaɪn/|✨
+verb|B2||takomillashtirmoq, sayqallamoq|To improve something by making small, precise changes|We refined the script after testing it on real files.|Haqiqiy fayllarda sinab ko'rgach, skriptni takomillashtirdik.|polish, improve|corrupt, degrade
+=reform_v|/rɪˈfɔːm/|🛠️
+verb|B2||isloh qilmoq, yaxshilash uchun o'zgartirmoq|To make changes in something, typically a social or political system, to improve it|They reformed the study schedule to reduce exam stress.|Imtihon stressini kamaytirish uchun ular o'qish jadvalini isloh qildilar.|overhaul, amend|
+=refuge|/ˈref.juːdʒ/|🏠
+noun|B2||boshpana, panoh|A condition of being safe or sheltered from danger or trouble|Travelers sought refuge from the sudden storm under a bridge.|Yo'lovchilar to'satdan boshlangan bo'rondan ko'prik ostida panoh topdilar.|shelter, sanctuary|danger, exposure
+=refute|/rɪˈfjuːt/|❌
+verb|B2||rad etmoq, dalil bilan inkor etmoq|To prove a statement or theory to be wrong or false|Clear test results refuted the assumption that the tool failed.|Aniq sinov natijalari vosita ishlamadi degan taxminni rad etdi.|disprove, rebut|confirm, prove
+=regime|/reɪˈʒiːm/|🏛️
+noun|B2||rejim, boshqaruv tizimi|A system or ordered way of running something|A strict sleep regime helped her recover energy.|Qat'iy uyqu rejimi unga energiyasini tiklashga yordam berdi.|system, administration|
+=rehabilitate|/ˌriː.həˈbɪl.ɪ.teɪt/|🩺
+verb|B2||reabilitatsiya qilmoq, tiklamoq|To restore someone to health or normal life, or repair a place|Physical therapy helped rehabilitate his injured knee.|Fizioterapiya uning shikastlangan tizzasini tiklashga yordam berdi.|restore, recover|harm, impair
+=reinforce|/ˌriː.ɪnˈfɔːs/|🧱
+verb|B2||mustahkamlamoq, kuchaytirmoq|To strengthen or support an idea, structure, or habit|Using new words in sentences reinforces your memory.|Yangi so'zlarni gaplarda ishlatish xotirani mustahkamlaydi.|strengthen, bolster|weaken, undermine
+=reiterate|/riˈɪt.ər.eɪt/|🔁
+verb|B2||yana bir bor ta'kidlamoq, qayta aytmoq|To say something again or a number of times, typically for emphasis|Let me reiterate that backups must be checked first.|Zaxira nusxalar avval tekshirilishi kerakligini yana bir bor ta'kidlayman.|repeat, restate|
+=rejuvenate|/rɪˈdʒuː.və.neɪt/|🌱
+verb|B2||yoshartirmoq, qayta jonlantirmoq|To make someone or something look or feel younger, fresher, or more lively|A short walk outdoors can rejuvenate a tired mind.|Ochiq havoda qisqa sayr charchagan ongni qayta jonlantiradi.|revitalize, refresh|exhaust, drain
+=relapse|/rɪˈlæps/|📉
+verb|B2||eski holatga qaytmoq, kasallik qaytalanmoq|To suffer a deterioration after a period of improvement|Without steady habits, it is easy to relapse into old routines.|Barqaror odatlarsiz eski odatlarga qaytish oson.|regress, backslide|recover, improve
+=relentless|/rɪˈlent.ləs/|⏳
+adjective|B2||to'xtovsiz, qat'iyatli va tinimsiz|Oppressively constant; incessant or unyielding|Relentless practice without rest leads to mental fatigue.|Dam olishsiz tinimsiz mashq qilish aqliy charchoqqa olib keladi.|ceaseless, persistent|intermittent, gentle
+=relevant|/ˈrel.ə.vənt/|📌
+adjective|B2||dolzarb, tegishli|Closely connected or appropriate to what is being done or considered|Focus on relevant examples that match the B2 level.|B2 darajasiga mos keladigan tegishli misollarga e'tibor bering.|pertinent, applicable|irrelevant, unrelated
+=reliable|/rɪˈlaɪ.ə.bəl/|✅
+adjective|B2||ishonchli|Consistently good in quality or performance; able to be trusted|A reliable workflow saves time and prevents avoidable errors.|Ishonchli jarayon vaqtni tejaydi va oldini olish mumkin bo'lgan xatolarning oldini oladi.|dependable, trustworthy|unreliable, erratic
+=reluctance|/rɪˈlʌk.təns/|✋
+noun|B2||ikkilanish, xohlamaslik|Unwillingness or disinclination to do something|There was initial reluctance to change the old habit.|Eski odatni o'zgartirishda dastlab ikkilanish bor edi.|unwillingness, hesitation|eagerness, willingness
+=rely|/rɪˈlaɪ/|🤝
+verb|B2||tayanmoq, ishonmoq|To depend on with full trust or confidence|Do not rely solely on memory; write down key notes.|Faqat xotiraga tayanmang; asosiy fikrlarni yozib oling.|depend, count on|doubt
+=remedy|/ˈrem.ə.di/|💊
+noun|B2||chora, davo|A successful way of curing a problem or healing an illness|Clear checklists are a practical remedy for overlooked steps.|Aniq nazorat ro'yxatlari e'tibordan chetda qolgan qadamlar uchun amaliy choradir.|cure, solution|
+=remnant|/ˈrem.nənt/|🧩
+noun|B2||qoldiq, parcha|A small remaining quantity of something|Only remnants of the old wall remained after the storm.|Bo'rondan keyin eski devorning faqat qoldiqlari qoldi.|remainder, leftover|whole
+=remote|/rɪˈməʊt/|🏔️
+adjective|B2||olis, masofaviy|Situated far away, or having a slight chance|They set up a study group for learners in remote towns.|Ular olis shaharlardagi o'rganuvchilar uchun o'qish guruhini tashkil etdilar.|distant, isolated|nearby, close
+=render|/ˈren.dər/|🔄
+verb|B2||qilmoq, ko'rsatmoq, aylantirmoq|To cause to be or become, or provide a service or image|Heavy background tasks can render a phone sluggish during study.|Og'ir fon vazifalari o'qish paytida telefonni sekinlashtirishi mumkin.|make, provide|
+=renew|/rɪˈnjuː/|🔄
+verb|B2||yangilamoq, qayta tiklamoq|To resume an activity after an interruption, or extend validity|Renew your focus with a short break after each session.|Har bir mashg'ulotdan keyin qisqa tanaffus bilan diqqatingizni yangilang.|resume, extend|expire, halt
+=renown|/rɪˈnaʊn/|🌟
+noun|B2||shuhrat, mashhurlik|The condition of being known or talked about by many people|The university gained renown for its language research.|Universitet tilshunoslik tadqiqotlari bilan shuhrat qozondi.|fame, prominence|obscurity
+=repeal|/rɪˈpiːl/|⚖️
+verb|B2||bekor qilmoq, qonun kuchini yo'qotmoq|To revoke or annul a law or act of parliament|Lawmakers voted to repeal the outdated regulation.|Qonun chiqaruvchilar eskirgan qoidani bekor qilish uchun ovoz berdilar.|abolish, revoke|enact, pass
+=repel|/rɪˈpel/|🛡️
+verb|B2||qaytarmoq, itarib yubormoq|To drive or force back an attack or enemy, or keep away|Waterproof fabric helps repel light rain during walks.|Suv o'tkazmaydigan mato sayr paytida yengil yomg'irni qaytarishga yordam beradi.|repulse, ward off|attract, welcome
+=replace|/rɪˈpleɪs/|🔄
+verb|B2||almashtirmoq, o'rnini bosmoq|To take the place of or put something new in place of another|Clear examples can replace confusing jargon in study notes.|O'qish yozuvlaridagi chalkash atamalar o'rnini aniq misollar bosishi mumkin.|substitute, succeed|retain, keep
+=replenish|/rɪˈplen.ɪʃ/|🔋
+verb|B2||to'ldirmoq, zaxirasini tiklamoq|To fill something up again; restore a stock or supply|Drink water and rest to replenish your energy after study.|O'qishdan keyin kuchingizni tiklash uchun suv iching va dam oling.|refill, restore|deplete, drain
+=replicate|/ˈrep.lɪ.keɪt/|📄
+verb|B2||takrorlamoq, aynan nusxasini olmoq|To make an exact copy of or reproduce a result|We replicated the test to be sure the fix works.|Tuzatish ishlashiga ishonch hosil qilish uchun sinovni takrorladik.|reproduce, duplicate|
+=repress|/rɪˈpres/|🛑
+verb|B2||bosdirmoq, ichga yutmoq|To restrain, prevent, or push down thoughts or feelings|Trying to repress stress without addressing its cause rarely helps.|Sababini hal qilmay stressni ichga yutish kamdan-kam yordam beradi.|suppress, restrain|express, release
+=reproach|/rɪˈprəʊtʃ/|😔
+verb|B2||ta'na qilmoq, koyimoq|To address someone with disapproval or disappointment|Don't reproach yourself for one slow day; keep going.|Bitta sust kun uchun o'zingizni koyimang; davom eting.|rebuke, scold|praise, commend
+=reproduce|/ˌriː.prəˈdjuːs/|🔄
+verb|B2||qayta yaratmoq, ko'paytirmoq|To produce a copy of a text, image, or sound, or produce offspring|Can you reproduce the error with a clean sample file?|Toza namuna fayl bilan xatoni qayta hosil qila olasizmi?|copy, generate|
+=reputation_2|/ˌrep.jəˈteɪ.ʃən/|⭐
+noun|B2||yaxshi nom, obro'|The beliefs or opinions that are generally held about someone|Delivering on time builds a strong reputation for reliability.|O'z vaqtida bajarish ishonchlilik bo'yicha kuchli obro' yaratadi.|standing, esteem|
+=resent|/rɪˈzent/|😠
+verb|B2||achchiqlanmoq, g'azab bilan hasad qilmoq|To feel bitterness or indignation at a circumstance or action|People often resent sudden changes made without explanation.|Odamlar tushuntirishsiz qilingan to'satdan o'zgarishlardan ko'pincha norozi bo'ladi.|begrudge, dislike|welcome, appreciate
+=reserve_v|/rɪˈzɜːv/|📌
+verb|B2||ajratib qo'ymoq, band qilmoq|To retain or set aside for a particular purpose or time|Reserve the first thirty minutes of the morning for tough topics.|Ertalabki dastlabki o'ttiz daqiqani qiyin mavzular uchun ajratib qo'ying.|set aside, book|spend, waste
+=reside|/rɪˈzaɪd/|🏠
+verb|B2||yashamoq, joylashgan bo'lmoq|To have one's permanent home in a particular place, or exist within|She resides near the university campus.|U universitet kampusi yaqinida yashaydi.|live, dwell|
+=residue|/ˈrez.ɪ.dʒuː/|🧪
+noun|B2||qoldiq, cho'kindi|A small amount of something that remains after the main part has gone|Wipe the surface so no sticky residue stays behind.|Yopishqoq qoldiq qolmasligi uchun sirtni artib oling.|remnant, trace|
+=resilient|/rɪˈzɪl.i.ənt/|💪
+adjective|B2||chidamli, qiyinchilikdan tez tiklanadigan|Able to withstand or recover quickly from difficult conditions|Resilient learners treat setbacks as useful clues for improvement.|Chidamli o'rganuvchilar muvaffaqiyatsizliklarni yaxshilanish uchun foydali belgi deb biladi.|tough, adaptable|fragile, brittle
+=resolve_v|/rɪˈzɒlv/|🎯
+verb|B2||hal qilmoq, qat'iy qaror qilmoq|To settle or find a solution to a problem, or decide firmly|We resolved the build issue by checking the folder path.|Papkalar yo'lini tekshirib, yig'ish muammosini hal qildik.|solve, settle|worsen, prolong
+=resort_v|/rɪˈzɔːt/|⚠️
+verb|B2||majbur bo'lib murojaat qilmoq, oxirgi chora sifatida ishlatmoq|To turn to and adopt a strategy, especially when nothing else works|Avoid resorting to guesswork when you can verify the rule.|Qoidani tekshirish mumkin bo'lganda taxmin qilishga murojaat qilmang.|turn to, fall back on|
+=resourceful|/rɪˈzɔːs.fəl/|💡
+adjective|B2||topqir, imkoniyatlardan unumli foydalanadigan|Having the ability to find quick and clever ways to overcome difficulties|Resourceful students turn everyday articles into vocabulary practice.|Topqir o'quvchilar kundalik maqolalarni lug'at mashqiga aylantiradi.|ingenious, capable|helpless, unimaginative
+=respectable|/rɪˈspek.tə.bəl/|👍
+adjective|B2||munosib, obro'li|Regarded by society to be good, proper, or correct|Even a respectable score can improve with targeted review.|Maqsadli takrorlash bilan munosib natijani ham yanada yaxshilash mumkin.|decent, honorable|disreputable, improper
+=respective|/rɪˈspek.tɪv/|↔️
+adjective|B2||tegishli, har birining o'ziga xos|Belonging or relating separately to each of the people or things mentioned|Students returned to their respective study groups after the break.|Tanaffusdan keyin o'quvchilar o'zlarining tegishli o'qish guruhlariga qaytdilar.|corresponding, individual|
+=respond|/rɪˈspɒnd/|💬
+verb|B2||javob bermoq, munosabat bildirmoq|To say something in reply or react to a situation|The app responds quickly once the database is loaded.|Baza yuklangach ilova tez javob beradi.|reply, react|ignore, neglect
+=restore|/rɪˈstɔːr/|🔧
+verb|B2||tiklamoq, asl holatiga qaytarmoq|To bring back a previous right, practice, building, or condition|Restoring the working version got our builds running smoothly again.|Ishlaydigan versiyani tiklash yig'ishlarimizni yana ravon ishlata boshladi.|reinstate, revive|damage, destroy
+=restrain|/rɪˈstreɪn/|🛑
+verb|B2||tiyib turmoq, cheklamoq|To prevent someone or something from doing something; keep under control|Restrain the urge to rush through every word in one sitting.|Bir o'tirishda har bir so'zdan shoshilib o'tish istagini tiyib turing.|hold back, curb|release, free
+=restrict|/rɪˈstrɪkt/|🚧
+verb|B2||cheklamoq|To put a limit on or keep under control|Restrict study sessions to focused blocks so you do not burn out.|Charchab qolmaslik uchun o'qish mashg'ulotlarini diqqatli qismlar bilan cheklang.|limit, confine|expand, loosen
+=resume_v|/rɪˈzjuːm/|▶️
+verb|B2||qayta boshlamoq, davom ettirmoq|To begin again or continue after a pause or interruption|Take a five-minute break and then resume reading.|Besh daqiqa tanaffus qiling va keyin o'qishni davom ettiring.|restart, continue|pause, suspend
+=retail|/ˈriː.teɪl/|🛍️
+noun|B2||chakana savdo|The sale of goods to the public in relatively small quantities|Many shops offer both online and retail service.|Ko'plab do'konlar ham onlayn, ham chakana savdo xizmatini ko'rsatadi.|selling, commerce|wholesale
+=retain|/rɪˈteɪn/|🧠
+verb|B2||saqlab qolmoq, esda olib qolmoq|To continue to have or keep possession of, or remember|Spaced repetition helps you retain new vocabulary much longer.|Oraliq takrorlash yangi so'zlarni ancha uzoqroq esda saqlashga yordam beradi.|keep, hold|lose, discard
+=retaliate|/rɪˈtæl.i.eɪt/|⚔️
+verb|B2||javob zarbasi bermoq, o'ch olmoq|To make an attack or take revenge in return for a similar action|Responding calmly is usually wiser than retaliating in anger.|G'azab bilan javob qaytarishdan ko'ra bosiq munosabat bildirish odatda oqilonaroq.|retaliate, strike back|forgive, yield
+=retreat_v|/rɪˈtriːt/|↩️
+verb|B2||chekinmoq, orqaga qaytmoq|To withdraw from an enemy, danger, or difficult situation|When focus drops completely, retreat for a short rest and return fresh.|Diqqat butunlay pasayganda qisqa dam olish uchun chekining va tetik qayting.|withdraw, pull back|advance, charge
+=retrieve|/rɪˈtriːv/|📥
+verb|B2||qayta olmoq, topib keltirmoq|To get or bring something back from somewhere, especially data|The search bar retrieves matching words in a split second.|Qidiruv satri mos so'zlarni soniyaning ulushida topib beradi.|recover, fetch|lose, misplace
+=retrospective|/ˌretrəʊˈspek.tɪv/|🕰️
+adjective|B2||o'tmishga nazar tashlaydigan, retrospektiv|Looking back on or dealing with past events or situations|A weekly retrospective helps you see what worked and what didn't.|Haftalik tahlil nima ishlagani va nima ishlamaganini ko'rishga yordam beradi.|backward-looking, reflective|prospective, forward-looking
+=reveal|/rɪˈviːl/|🔓
+verb|B2||oshkor etmoq, ko'rsatmoq|To make previously unknown or secret information known to others|Checking the log revealed the exact cause of the failure.|Logni tekshirish nosozlikning aniq sababini ochib berdi.|disclose, uncover|hide, conceal
+=revenue_2|/ˈrev.ən.juː/|💵
+noun|B2||daromad, tushum|Income, especially when of a company or organization and of a substantial nature|Steady user growth helps sustain long-term project revenue.|Foydalanuvchilarning barqaror o'sishi loyiha daromadini uzoq muddat qo'llab-quvvatlaydi.|income, proceeds|expenses, losses
+=revere|/rɪˈvɪər/|🙏
+verb|B2||chuqur hurmat qilmoq, e'zozlamoq|To feel deep respect or admiration for someone or something|Students revered the mentor for his patience and clarity.|O'quvchilar ustozni sabri va ravshanligi uchun chuqur hurmat qilishdi.|venerate, admire|despise, disdain
+=revive|/rɪˈvaɪv/|🌱
+verb|B2||qayta tiklamoq, jonlantirmoq|To restore to life, consciousness, strength, or activity|A clear plan can revive motivation after a slow week.|Sust haftadan keyin aniq reja motivatsiyani qayta jonlantirishi mumkin.|revitalize, renew|suppress, extinguish
+=revoke|/rɪˈvəʊk/|🚫
+verb|B2||bekor qilmoq, kuchini qaytarmoq|To officially cancel a decision, license, or privilege|Access was revoked for accounts that broke the rules.|Qoidalarni buzgan akkauntlar uchun kirish huquqi bekor qilindi.|cancel, rescind|grant, authorize
+=rhetoric|/ˈret.ər.ɪk/|🎙️
+noun|B2||notiqlik san'ati, balandparvoz nutq|The art of effective or persuasive speaking or writing|Clear evidence matters more than empty rhetoric in a debate.|Munozarada quruq balandparvoz so'zlardan ko'ra aniq dalillar muhimroq.|oratory, eloquence|
+=rigid|/ˈrɪdʒ.ɪd/|🪨
+adjective|B2||qat'iy, egiluvchan bo'lmagan|Unable to bend or be forced out of shape, or not willing to change|A rigid plan can break when unexpected delays happen.|Kutilmagan kechikishlar yuz berganda qat'iy reja ishlamay qolishi mumkin.|stiff, inflexible|flexible, adaptable
+=rigorous|/ˈrɪɡ.ər.əs/|🔬
+adjective|B2||sinchkov, qat'iy talabchan|Extremely thorough, exhaustive, and accurate|Rigorous testing catches edge cases before users see them.|Sinchkov tekshiruv foydalanuvchilar ko'rmasdan oldin chekka holatlarni ushlaydi.|thorough, strict|sloppy, lax
+=riot|/ˈraɪ.ət/|🚨
+noun|B2||tartibsizlik, isyon|A violent disturbance of the peace by a crowd|Authorities worked quickly to calm the street riot.|Rasmiylar ko'chadagi tartibsizlikni tezda tinchlantirishga harakat qilishdi.|unrest, tumult|order, peace
+=ritual|/ˈrɪtʃ.u.əl/|🕯️
+noun|B2||odat, muntazam marosim|A series of actions performed according to a prescribed order|Her evening tea and word review became a calm daily ritual.|Kechki choy va so'z takrorlash uning kundalik sokin odatiga aylandi.|routine, ceremony|
+=robust|/rəʊˈbʌst/|🛡️
+adjective|B2||mustahkam, bardoshli va ishonchli|Strong and healthy, or able to withstand adverse conditions|Write robust checks so small input variations do not cause crashes.|Kichik o'zgarishlar nosozlikka olib kelmasligi uchun mustahkam tekshiruvlar yozing.|sturdy, resilient|weak, fragile
+=routine_adj|/ruːˈtiːn/|🔄
+adjective|B2||odatiy, kundalik|Performed as part of a regular procedure rather than for a special reason|Routine checks catch small issues before they grow.|Odatiy tekshiruvlar kichik muammolar kattalashmasdan oldin ularni aniqlaydi.|regular, habitual|unusual, special
+=ruinous|/ˈruː.ɪ.nəs/|💥
+adjective|B2||halokatli, vayron qiluvchi|Disastrous or destructive|Ignoring security updates can have ruinous effects on data.|Xavfsizlik yangilanishlarini e'tiborsiz qoldirish ma'lumotlarga halokatli ta'sir qilishi mumkin.|destructive, catastrophic|beneficial, constructive
+=rumor|/ˈruː.mə/|💬
+noun|B2||mish-mish, gap-so'z|A currently circulating story or report of uncertain or doubtful truth|Do not act on a rumor until you verify the official source.|Rasmiy manbani tekshirmaguningizcha mish-mish asosida harakat qilmang.|hearsay, gossip|fact, confirmation
+=rupture|/ˈrʌp.tʃər/|💥
+verb|B2||uzilmoq, yorilmoq|To break or burst suddenly, or break a relationship or agreement|A sudden disagreement ruptured their long-standing partnership.|To'satdan kelgan kelishmovchilik ularning uzoq yillik hamkorligini buzdi.|burst, sever|mend, heal
+=sacred|/ˈseɪ.krɪd/|🕊️
+adjective|B2||muqaddas, daxlsiz|Connected with God or a god, or regarded as too important to be harmed|They kept quiet study hours sacred every morning.|Ular har ertalabki sokin o'qish soatlarini daxlsiz deb bildilar.|hallowed, inviolable|profane, secular
+=safeguard|/ˈseɪf.ɡɑːd/|🛡️
+verb|B2||himoya qilmoq, xavfsizligini ta'minlamoq|To protect something from harm or loss|Version control helps safeguard your work against accidental edits.|Versiya nazorati ishingizni tasodifiy tahrirlardan himoya qilishga yordam beradi.|protect, shield|endanger, expose
+=salient|/ˈseɪ.li.ənt/|📌
+adjective|B2||eng muhim, ko'zga tashlanadigan|Most noticeable or important|Summarize the salient points in three short sentences.|Eng muhim fikrlarni uchta qisqa gapda umumlashtiring.|prominent, key|minor, incidental
+=sanction_n|/ˈsæŋk.ʃən/|⚖️
+noun|B2||sanksiya, rasmiy ruxsat yoki jazo|Official permission or approval, or a penalty for breaking a rule|The project received official sanction from the department.|Loyiha bo'limdan rasmiy ruxsat oldi.|approval, penalty|
+=satire|/ˈsæt.aɪər/|🎭
+noun|B2||satira, hajviy tanqid|The use of humor, irony, or exaggeration to criticize folly or vice|The writer used gentle satire to point out everyday habits.|Yozuvchi kundalik odatlarni ko'rsatish uchun yumshoq satiradan foydalandi.|irony, parody|
+=saturate|/ˈsætʃ.ə.reɪt/|💧
+verb|B2||to'yintirmoq, butunlay qamrab olmoq|To cause something to become thoroughly soaked or filled to capacity|The market became saturated with similar apps.|Bozor o'xshash ilovalar bilan to'lib ketdi.|soak, flood|drain, dry
+=scarce|/skeəs/|🪫
+adjective|B2||tanqis, kamyob|Insufficient for the demand; scarce in supply|Clean water was scarce during the long summer drought.|Uzoq yozgi qurg'oqchilik paytida toza suv tanqis edi.|rare, scant|abundant, plentiful
+=scarcity|/ˈskeə.sə.ti/|📉
+noun|B2||tanqislik, yetishmaslik|The state of being scarce or in short supply|Scarcity of time makes clear priorities essential.|Vaqtni tanqisligi aniq ustuvorliklarni zarur qiladi.|shortage, dearth|abundance, surplus
+=scenic|/ˈsiː.nɪk/|🏞️
+adjective|B2||go'zal manzarali|Providing or relating to pleasing views of natural scenery|We took the scenic mountain route instead of the highway.|Magistral yo'l o'rniga manzarali tog' yo'lini tanladik.|picturesque, panoramic|ugly, dreary
+=schedule_v|/ˈʃed.juːl/|🗓️
+verb|B2||rejalashtirmoq, jadvalga kiritmoq|To arrange or plan that an event will take place at a particular time|Schedule short review sessions at the same time each day.|Har kuni bir xil vaqtda qisqa takrorlash mashg'ulotlarini rejalashtiring.|plan, timetable|cancel, postpone
+=scheme_n|/skiːm/|🧩
+noun|B2||reja, tizim yoki nayrang|A large-scale systematic plan or arrangement for attaining an object|They designed a points scheme to reward steady reading.|Ular muntazam o'qishni rag'batlantirish uchun ball tizimini tuzdilar.|plan, system|
+=scope|/skəʊp/|🔭
+noun|B2||doira, qamrov|The extent of the area or subject matter that something deals with|Keep the first version focused within a clear, realistic scope.|Birinchi versiyani aniq va real doirada ushlab turing.|range, extent|limitation
+=scorn|/skɔːn/|😒
+noun|B2||nafrat, mensimaslik|A feeling and expression of contempt or disdain for someone or something|He dismissed shortcuts with scorn, preferring solid understanding.|Mustahkam tushunishni afzal ko'rib, u qisqa yo'llarni mensimay rad etdi.|contempt, disdain|respect, esteem
+=scrutinize|/ˈskruː.tɪ.naɪz/|🔎
+verb|B2||sinchiklab tekshirmoq, diqqat bilan o'rganmoq|To examine or inspect closely and thoroughly|Scrutinize every line of the config before pushing changes.|O'zgarishlarni yuborishdan oldin sozlamaning har bir satrini sinchiklab tekshiring.|examine, inspect|glance over, skim
+=seamless|/ˈsiːm.ləs/|✨
+adjective|B2||uzluksiz, silliq o'tadigan|Smooth and continuous, with no apparent gaps or breaks|A good transition makes moving between screens seamless.|Yaxshi o'tish ekranlar orasida harakatlanishni silliq qiladi.|smooth, continuous|choppy, disjointed
+=sector|/ˈsek.tər/|🏭
+noun|B2||sektor, soha|An area or portion that is distinct from others, especially in economy|Demand for skilled developers is growing in the tech sector.|Texnologiya sektorida malakali dasturchilarga talab o'smoqda.|field, industry|
+=secure_v|/sɪˈkjʊər/|🔒
+verb|B2||ta'minlamoq, mustahkamlab qo'ymoq|To fix or attach firmly, or succeed in obtaining something desired|Secure your account with a strong password and backup options.|Akkauntingizni kuchli parol va zaxira variantlari bilan himoyalang.|obtain, safeguard|lose, jeopardize
+=sedentary|/ˈsed.ən.tər.i/|🛋️
+adjective|B2||kamharakat, o'tirib ishlanadigan|Tending to spend much time seated; somewhat inactive|Take brief standing breaks if your study routine is sedentary.|O'qish tartibingiz kamharakat bo'lsa, qisqa o'rnidan turish tanaffuslarini qiling.|inactive, sitting|active, mobile
+=segment|/ˈseɡ.mənt/|🧩
+noun|B2||qism, bo'lak|Each of the parts into which something is or may be divided|Break a long text into smaller segments and summarize each one.|Uzun matnni kichikroq qismlarga bo'ling va har birini umumlashtiring.|section, part|whole
+=segregate|/ˈseɡ.rɪ.ɡeɪt/|🚧
+verb|B2||ajratib qo'ymoq, alohidalashtirmoq|To set apart from the rest or from each other|Avoid segregating vocabulary from context when learning new words.|Yangi so'zlarni o'rganishda lug'atni kontekstdan ajratib qo'ymang.|separate, isolate|integrate, unite
+=seize|/siːz/|⚡
+verb|B2||foydalanib qolmoq, tezda qo'lga olmoq|To take hold of suddenly and forcibly, or take an opportunity|Seize quiet morning hours to tackle your hardest tasks.|Eng qiyin vazifalarni bajarish uchun sokin ertalabki soatlardan foydalaning.|grab, grasp|release, miss
+=seldom|/ˈsel.dəm/|⏳
+adverb|B2||kamdan-kam|Not often; rarely|Complex bugs seldom happen when changes stay small and clear.|O'zgarishlar kichik va aniq bo'lganda murakkab xatolar kamdan-kam uchraydi.|rarely, infrequently|often, frequently
+=sensation|/senˈseɪ.ʃən/|✨
+noun|B2||sezgi, shov-shuvli taassurot|A physical feeling or perception, or widespread excitement|A warm sensation spread through her hands after stepping indoors.|Ichkariga kirgach uning qo'llarida iliq hissiyot tarqaldi.|feeling, stir|
+=sensible|/ˈsen.sə.bəl/|🧠
+adjective|B2||aqlli, mantiqli va amaliy|Chosen in accordance with wisdom or prudence; practical|Starting with two hundred words at a time is a sensible pace.|Bir safarda ikki yuzta so'zdan boshlash aqlli va amaliy sur'atdir.|wise, practical|foolish, reckless
+=sensitive|/ˈsen.sɪ.tɪv/|🔍
+adjective|B2||sezgir, nozik|Quick to detect or respond to slight changes, or delicate|Search filters are sensitive to exact spelling if not normalized.|Qidiruv filtrlari me'yorlashtirilmasa, aniq imloga sezgir bo'ladi.|responsive, delicate|insensitive, numb
+=sentiment|/ˈsen.tɪ.mənt/|💭
+noun|B2||kayfiyat, hissiy munosabat|A view of or attitude toward a situation or event; emotion|Public sentiment shifted positively once the new features worked.|Yangi funksiyalar ishlagach, jamoatchilik munosabati ijobiy tomonga o'zgardi.|feeling, attitude|
+=sequence|/ˈsiː.kwəns/|🔢
+noun|B2||ketma-ketlik|A particular order in which related events, movements, or things follow each other|Follow the steps in sequence so nothing gets skipped.|Hech narsa tashlab ketilmasligi uchun qadamlarni ketma-ketlikda bajaring.|order, progression|randomness, disorder
+=serene|/səˈriːn/|🌤️
+adjective|B2||xotirjam, sokin va musaffo|Calm, peaceful, and untroubled; tranquil|A serene morning makes it easier to read without rush.|Sokin tong shoshilmasdan o'qishni osonlashtiradi.|tranquil, peaceful|agitated, turbulent
+=severe|/sɪˈvɪər/|⚠️
+adjective|B2||jiddiy, qattiq|Of a bad or undesirable type; very great or intense|Ignoring basic checks can cause severe delays later.|Asosiy tekshiruvlarni e'tiborsiz qoldirish keyinchalik jiddiy kechikishlarga olib kelishi mumkin.|harsh, serious|mild, gentle
+=shatter|/ˈʃæt.ər/|💥
+verb|B2||parchalamoq, butunlay buzmoq|To break or cause to break suddenly into pieces, or destroy a belief|One careless edit shattered the format of the file.|Bitta ehtiyotsiz tahrir fayl formatini butunlay buzdi.|shatter, crush|repair, mend
+=sheer|/ʃɪər/|🏔️
+adjective|B2||mutlaq, sof o'zi|Nothing other than; utter or complete|She succeeded through sheer consistency rather than luck.|U omaddan ko'ra mutlaq izchillik tufayli muvaffaqiyatga erishdi.|utter, pure|partial, qualified
+=shift_v|/ʃɪft/|🔄
+verb|B2||o'zgarmoq, siljimoq|To move or cause to move from one place, position, or focus to another|Shift your focus from memorizing lists to using words in context.|Diqqatingizni ro'yxat yodlashdan so'zlarni kontekstda ishlatishga o'zgartiring.|move, transition|stay, fix
+=shrewd|/ʃruːd/|🦊
+adjective|B2||ziyrak, uzoqni ko'ra biladigan|Having or showing sharp powers of judgment; astute|A shrewd learner spots patterns in word roots quickly.|Ziyrak o'rganuvchi so'z o'zaklaridagi qonuniyatlarni tez payqaydi.|astute, clever|naive, gullible
+=shrink|/ʃrɪŋk/|📉
+verb|B2||qisqarmoq, kichraymoq|To become or make smaller in size or amount|The app size barely shrank or grew after adding plain text.|Oddiy matn qo'shilgach, ilova hajmi deyarli o'zgarmadi.|contract, diminish|expand, grow
+=simulate|/ˈsɪm.jə.leɪt/|🧪
+verb|B2||modellashtirmoq, taqlid qilib sinamoq|To imitate the appearance or character of; reproduce conditions|Test scripts can simulate real user inputs before release.|Test skriptlari relizdan oldin haqiqiy foydalanuvchi kiritishini simulyatsiya qila oladi.|imitate, model|
+=simultaneous|/ˌsɪm.əlˈteɪ.ni.əs/|⏱️
+adjective|B2||bir vaqtda sodir bo'ladigan|Occurring or operating at the same time|Simultaneous updates from two people can cause merge conflicts.|Ikki kishidan bir vaqtda kelgan yangilanishlar birlashtirish ziddiyatiga olib kelishi mumkin.|concurrent, synchronous|sequential, separate
+=skeptical|/ˈskep.tɪ.kəl/|🤨
+adjective|B2||shubha bilan qaraydigan, ishonqiramaydigan|Not easily convinced; having doubts or reservations|Stay skeptical of claims that promise instant mastery with zero effort.|Nol mehnat bilan darhol mahorat va'da qiladigan da'volarga shubha bilan qarang.|doubtful, cynical|credulous, trusting
+=slash_v|/slæʃ/|✂️
+verb|B2||keskin qisqartirmoq, kesib tashlamoq|To cut with a wide sweeping stroke, or reduce greatly|We slashed unnecessary steps from the setup guide.|Sozlash qo'llanmasidan keraksiz qadamlarni keskin qisqartirdik.|cut, slash|increase, expand
+=sluggish|/ˈslʌɡ.ɪʃ/|🐢
+adjective|B2||sekinlashgan, lanj|Slow-moving or inactive|A sluggish interface makes quick word lookups frustrating.|Lanj interfeys tezkor so'z qidiruvini noqulay qiladi.|sluggish, slow|brisk, energetic
+=soar|/sɔːr/|📈
+verb|B2||keskin ko'tarilmoq, yuqoriga ko'tarilmoq|To fly or rise high in the air, or increase rapidly|Confidence soars when you understand what you read.|O'qiganingizni tushunganingizda ishonch keskin ko'tariladi.|soar, surge|plunge, plummet
+=sober|/ˈsəʊ.bər/|🧠
+adjective|B2||hushyor, bosiq va jiddiy|Serious, sensible, and solemn; not drunk|Take a sober look at what went wrong and fix it step by step.|Nima noto'g'ri ketganiga hushyor nazar tashlang va bosqichma-bosqich tuzating.|level-headed, serious|reckless, frivolous
+=sole|/səʊl/|1️⃣
+adjective|B2||yagona, yakka|One and only; not shared with anyone or anything else|Our sole goal in this batch is adding clean B2 entries.|Bu qismdagi yagona maqsadimiz toza B2 yozuvlarini qo'shishdir.|only, single|shared, joint
+=solemn|/ˈsɒl.əm/|🕯️
+adjective|B2||tantanali, jiddiy va vazmin|Formal and dignified; not cheerful or smiling|The ceremony began with a solemn moment of silence.|Marosim vazmin sukunat daqiqasi bilan boshlandi.|grave, serious|lighthearted, cheerful
+=solitary|/ˈsɒl.ɪ.tər.i/|🏝️
+adjective|B2||yolg'iz, xilvat|Done or existing alone; solitary in habit or place|Quiet solitary reading helps me focus on subtle details.|Sokin yolg'iz o'qish menga nozik tafsilotlarga e'tibor qaratishga yordam beradi.|lonely, isolated|social, accompanied
+=sophisticated|/səˈfɪs.tɪ.keɪ.tɪd/|✨
+adjective|B2||murakkab va rivojlangan, nozik didli|Having, revealing, or involving a great deal of worldly experience and knowledge|Even a simple tool can use sophisticated logic under the hood.|Oddiy vosita ham ichki qismida rivojlangan mantiqdan foydalanishi mumkin.|advanced, refined|crude, primitive
+=span_n|/spæn/|📏
+noun|B2||davomiylik, oraliq|The full extent of something from end to end, or a period of time|Consistent review over a short span of weeks builds fluency.|Bir necha hafta davomidagi izchil takrorlash ravonlikni shakllantiradi.|duration, range|
+=spark_v|/spɑːk/|⚡
+verb|B2||uyg'otmoq, sabab bo'lmoq|To provide the stimulus for a sudden feeling, activity, or debate|An interesting example can spark curiosity about the whole topic.|Qiziqarli misol butun mavzuga nisbatan qiziquvchanlikni uyg'otishi mumkin.|trigger, ignite|extinguish, stifle
+=sparse|/spɑːs/|🌾
+adjective|B2||siyrak, kam uchraydigan|Thinly dispersed or scattered|Notes were sparse at first, so we added clearer examples.|Dastlab yozuvlar siyrak edi, shuning uchun aniqroq misollar qo'shdik.|scanty, scattered|dense, abundant
+=spawn|/spɔːn/|🌱
+verb|B2||keltirib chiqarmoq, paydo qilmoq|To produce or generate a large number of something|One small improvement spawned several more helpful ideas.|Bitta kichik yaxshilanish yana bir nechta foydali g'oyalarni keltirib chiqardi.|generate, trigger|
+=specify|/ˈspes.ɪ.faɪ/|📌
+verb|B2||aniq ko'rsatmoq, belgilab qo'ymoq|To identify clearly and definitely|Specify the exact file path so the script finds it reliably.|Skript uni ishonchli topishi uchun aniq fayl yo'lini ko'rsating.|detail, designate|generalize, omit
+=specimen|/ˈspes.ɪ.mən/|🔬
+noun|B2||namuna, ko'rgazma nusxasi|An individual animal, plant, piece of a mineral, or example used for testing|Keep a clean specimen file when testing parser rules.|Parser qoidalarini sinashda toza namuna faylini saqlang.|sample, example|
+=spectacular|/spekˈtæk.jə.lər/|🎆
+adjective|B2||hayratlanarli, ko'rkam|Beautiful in a dramatic and eye-catching way|We watched a spectacular sunset from the hill ridge.|Biz tepalik qirrasidan ajoyib quyosh botishini tomosha qildik.|stunning, impressive|ordinary, dull
+=speculate|/ˈspek.jə.leɪt/|🤔
+verb|B2||taxmin qilib mulohaza yuritmoq|To form a theory or conjecture about a subject without firm evidence|Do not speculate about the error; read the exact stack trace.|Xato haqida taxmin qilmang; aniq xato izini o'qing.|conjecture, theorize|verify, confirm
+=sphere|/sfɪər/|🌐
+noun|B2||soha, doira|An area of activity, interest, or expertise|Clear English opens doors across many professional spheres.|Aniq ingliz tili ko'plab kasbiy sohalarda eshik ochadi.|domain, realm|
+=spontaneous|/spɒnˈteɪ.ni.əs/|✨
+adjective|B2||o'z-o'zidan tug'ilgan, rejasiz|Performed or occurring as a result of a sudden impulse, without premeditation|Spontaneous speaking practice helps you react without overthinking.|Rejasiz gapirish mashqi ortiqcha o'ylamasdan javob berishga yordam beradi.|impulsive, natural|planned, rehearsed
+=sporadic|/spəˈræd.ɪk/|🌤️
+adjective|B2||vaqti-vaqti bilan uchraydigan, uzuq-yuluq|Occurring at irregular intervals or only in a few places|Sporadic study once in a while rarely builds lasting habits.|Vaqt-vaqti bilan uzuq-yuluq o'qish mustahkam odatni kamdan-kam shakllantiradi.|occasional, irregular|constant, continuous
+=sprawl|/sprɔːl/|🏙️
+verb|B2||tartibsiz yoyilib ketmoq|To spread out over a large area in an untidy or irregular way|Suburbs began to sprawl outward along the main roads.|Shahar chetlari asosiy yo'llar bo'ylab keng yoyila boshladi.|spread, straggle|concentrate, compact
+=stabilize|/ˈsteɪ.bə.laɪz/|⚖️
+verb|B2||barqarorlashtirmoq|To make or become unlikely to change, fail, or decline|Setting a fixed study hour helped stabilize my daily routine.|Qat'iy o'qish soatini belgilash kundalik rejimimni barqarorlashtirdi.|steady, balance|destabilize, fluctuate
+=stagnant|/ˈstæɡ.nənt/|🪫
+adjective|B2||turib qolgan, rivojlanmayotgan|Having no current or flow and often unpleasant, or not developing|Your vocabulary stays stagnant if you never review or use new words.|Yangi so'zlarni takrorlamasangiz yoki ishlatmasangiz, lug'atingiz rivojlanmay qoladi.|static, inactive|dynamic, growing
+=stain_v|/steɪn/|🎨
+verb|B2||dog' tushirmoq, bulg'amoq|To mark or discolor with something not easily removed|Be careful not to stain light fabric with ink or coffee.|Siyoh yoki qahva bilan och rangli matoga dog' tushirmaslikka ehtiyot bo'ling.|mark, discolor|clean, bleach
+=stake_n|/steɪk/|🎲
+noun|B2||ulush, xavf ostidagi manfaat|Something to gain or lose in a situation or enterprise|Accuracy is at stake whenever you merge data automatically.|Ma'lumotlarni avtomatik qo'shganda aniqlik xavf ostida bo'ladi.|interest, risk|
+=stale|/steɪl/|🥖
+adjective|B2||eskirgan, yangiligini yo'qotgan|No longer fresh or interesting; trite|Examples can feel stale if the same few phrases repeat everywhere.|Bir xil bir nechta ibora hamma joyda takrorlansa, misollar eskirgan tuyulishi mumkin.|trite, old|fresh, original
+=stamina|/ˈstæm.ɪ.nə/|🏃
+noun|B2||chidamlilik, sabr-bardosh|The ability to sustain prolonged physical or mental effort|Building reading stamina takes gradual, steady daily practice.|O'qish chidamliligini oshirish bosqichma-bosqich kundalik mashqni talab qiladi.|endurance, staying power|fatigue, weakness
+=stark|/stɑːk/|🌓
+adjective|B2||keskin, yaqqol farqli va yalang'och|Severe or bare in appearance, or sharply contrasting|There was a stark contrast between the quiet room and the noisy street.|Sokin xona va shovqinli ko'cha o'rtasida keskin farq bor edi.|sharp, blunt|subtle, mild
+=static|/ˈstæt.ɪk/|⏸️
+adjective|B2||o'zgarmas, harakatsiz|Lacking movement, action, or change, especially in an undesirable way|Do not let your word list remain static; keep expanding it.|So'z ro'yxatingiz o'zgarmas holda qolmasin; uni kengaytirib boring.|unchanging, stationary|dynamic, shifting
+=statute|/ˈstætʃ.uːt/|⚖️
+noun|B2||qonun, huquqiy norma|A written law passed by a legislative body|The new statute sets clear rules for digital records.|Yangi qonun raqamli yozuvlar uchun aniq qoidalarni belgilaydi.|law, act|
+=steadfast|/ˈsted.fɑːst/|🗿
+adjective|B2||sodiq, qat'iy va sobitqadam|Resolutely or dutifully firm and unwavering|She remained steadfast in her goal to finish all B2 words.|U barcha B2 so'zlarni tugatish maqsadida sobitqadam bo'lib qoldi.|resolute, unwavering|wavering, fickle
+=stimulate|/ˈstɪm.jə.leɪt/|⚡
+verb|B2||rag'batlantirmoq, faollashtirmoq|To raise levels of physiological or nervous activity, or encourage interest|Thoughtful questions stimulate deeper discussion in class.|O'ylantiradigan savollar darsda chuqurroq muhokamani rag'batlantiradi.|encourage, spur|dull, suppress
+=stipulate|/ˈstɪp.jə.leɪt/|📜
+verb|B2||shart qilib belgilamoq, ko'rsatmoq|To demand or specify a requirement, typically as part of an agreement|The guidelines stipulate using UTF-8 encoding for text files.|Ko'rsatmalar matnli fayllar uchun UTF-8 kodlashni ishlatishni shart qiladi.|specify, require|
+=strain_n|/streɪn/|🪢
+noun|B2||zo'riqish, taranglik|A force tending to pull or stretch something, or severe mental/physical pressure|Long hours on a small screen can cause eye strain.|Kichik ekranda uzoq ishlash ko'z zo'riqishiga olib kelishi mumkin.|tension, stress|ease, relaxation
+=strand_n|/strænd/|🧶
+noun|B2||tola, yo'nalish yoki qism|A single thin length of thread or fiber, or an element of a plan|Each word batch adds another strand to your vocabulary.|Har bir so'z qismi lug'atingizga yana bir qatlam qo'shadi.|thread, element|
+=stratum|/ˈstrɑː.təm/|🧱
+noun|B2||qatlam, daraja|A layer or a series of layers of rock or society|Words at the B2 stratum help you express nuanced opinions.|B2 darajasidagi so'zlar nozik fikrlarni ifodalashga yordam beradi.|layer, level|
+=strive|/straɪv/|🎯
+verb|B2||intilmoq, astoydil harakat qilmoq|To make great efforts to achieve or obtain something|Strive for clarity first before adding fancy vocabulary.|Chiroyli so'zlar qo'shishdan oldin avval ravshanlikka intiling.|endeavor, aim|coast, neglect
+=stubborn|/ˈstʌb.ən/|🪨
+adjective|B2||o'jar, qaysar|Having or showing dogged determination not to change one's attitude or position|He was stubborn about fixing the root cause rather than hiding it.|Xatoni yashirmasdan tub sababini tuzatishda u qat'iy va o'jar edi.|obstinate, headstrong|compliant, yielding
+=subordinate_adj|/səˈbɔː.dɪ.nət/|🔽
+adjective|B2||bo'ysunuvchi, ikkinchi darajali|Lower in rank or position, or of less importance|Minor styling details are subordinate to clean data structure.|Toza ma'lumot tuzilmasiga nisbatan kichik bezak tafsilotlari ikkinchi darajalidir.|secondary, junior|primary, superior
+=subsequent|/ˈsʌb.sɪ.kwənt/|➡️
+adjective|B2||keyingi, undan keyin sodir bo'ladigan|Coming after something in time; following|Subsequent builds ran much faster once caching was set up.|Keshlash sozlangach, keyingi yig'ishlar ancha tez ishladi.|following, later|previous, prior
+=subsidy|/ˈsʌb.sə.di/|💵
+noun|B2||subsidiya, davlat yordami|A sum of money granted by the government or public body to help an industry or business|The program offered a subsidy for solar panels in rural areas.|Dastur qishloq joylarida quyosh panellari uchun subsidiya ajratdi.|grant, aid|
+=substantial|/səbˈstæn.ʃəl/|📦
+adjective|B2||sezilarli, katta va mustahkam|Of considerable importance, size, or worth|Adding five hundred B2 words makes a substantial difference.|Besh yuzta B2 so'z qo'shish sezilarli farq qiladi.|considerable, sizable|negligible, tiny
+=substantiate|/səbˈstæn.ʃi.eɪt/|✅
+verb|B2||dalil bilan isbotlamoq, tasdiqlamoq|To provide evidence to support or prove the truth of something|Substantiate your argument with clear examples from the text.|Fikringizni matndan olingan aniq misollar bilan dalillang.|verify, corroborate|refute, disprove
+=subtle|/ˈsʌt.əl/|🔍
+adjective|B2||nozik, sezilmas darajadagi|So delicate or precise as to be difficult to analyze or describe|There is a subtle difference between these two near-synonyms.|Bu ikki yaqin sinonim o'rtasida nozik farq bor.|delicate, nuanced|obvious, blunt
+=succinct|/səkˈsɪŋkt/|✂️
+adjective|B2||qisqa va lo'nda, aniq|Briefly and clearly expressed|Write succinct definitions so learners grasp the meaning fast.|O'rganuvchilar ma'noni tez anglashi uchun qisqa va lo'nda ta'riflar yozing.|concise, terse|wordy, verbose
+=succumb|/səˈkʌm/|🏳️
+verb|B2||taslim bo'lmoq, yengilmoq|To fail to resist pressure, temptation, or illness|Do not succumb to distraction during a twenty-minute study sprint.|Yigirma daqiqalik o'qish vaqtida chalg'ishga taslim bo'lmang.|yield, give in|resist, overcome
+=sufficient|/səˈfɪʃ.ənt/|👌
+adjective|B2||yetarli, kifoya qiladigan|Enough; adequate for a particular purpose|Twenty minutes of focused review is sufficient for one session.|Bitta mashg'ulot uchun yigirma daqiqalik diqqatli takrorlash yetarli.|enough, adequate|insufficient, lacking
+=suffice|/səˈfaɪs/|✅
+verb|B2||kifoya qilmoq, yetarli bo'lmoq|To be enough or adequate|A short clear note will suffice for this step.|Bu qadam uchun qisqa va aniq eslatma kifoya qiladi.|be enough, do|fall short
+=summon|/ˈsʌm.ən/|📣
+verb|B2||chaqirmoq, to'plamoq|To order someone to be present, or gather courage or energy|She summoned her focus and finished the final practice test.|U diqqatini jamladi va oxirgi mashq testini tugatdi.|call, muster|dismiss
+=superficial|/ˌsuː.pəˈfɪʃ.əl/|🌫️
+adjective|B2||yuzaki, chuqur bo'lmagan|Existing or occurring at or on the surface; not thorough|Skimming alone gives only a superficial grasp of the passage.|Faqat ko'z yugurtirib o'qish matn haqida faqat yuzaki tushuncha beradi.|shallow, surface-level|deep, thorough
+=superfluous|/suːˈpɜː.flu.əs/|♻️
+adjective|B2||ortiqcha, keragidan ziyod|Unnecessary, especially through being more than enough|Remove superfluous words so every sentence carries weight.|Har bir gap salmoqli bo'lishi uchun ortiqcha so'zlarni olib tashlang.|redundant, excessive|essential, necessary
+=suppress|/səˈpres/|🛑
+verb|B2||bosdirmoq, to'xtatib qo'ymoq|To forcibly put an end to, or prevent the development or expression of|Suppressing questions in class slows down real understanding.|Sinfda savollarni bosdirish haqiqiy tushunishni sekinlashtiradi.|quell, restrain|encourage, unleash
+=surpass|/səˈpɑːs/|🏆
+verb|B2||oshirib o'tmoq, ustun kelmoq|To exceed or be greater than something|Her vocabulary progress surpassed expectations after two months.|Ikki oydan keyin uning so'z boyligidagi o'sishi kutilganidan ham oshdi.|exceed, outdo|lag, fall behind
+=surplus|/ˈsɜː.plʌs/|📦
+noun|B2||ortiqcha zaxira, ortiqcha qism|An amount or quantity beyond what is needed or used|Save the surplus time for extra speaking or listening practice.|Ortiqcha vaqtni qo'shimcha gapirish yoki tinglash mashqiga saqlang.|excess, remainder|deficit, shortage
+=susceptible|/səˈsep.tə.bəl/|⚠️
+adjective|B2||ta'sirchan, tez beriluvchan|Likely or liable to be influenced or harmed by a particular thing|Tired readers are more susceptible to misreading key terms.|Charchagan o'quvchilar asosiy atamalarni noto'g'ri o'qishga ko'proq moyil bo'ladi.|vulnerable, prone|immune, resistant
+=suspend|/səˈspen.d/|⏸️
+verb|B2||vaqtincha to'xtatmoq, osiltirib qo'ymoq|To temporarily prevent from continuing or being in force, or hang|We suspended the extra feature until tests passed cleanly.|Sinovlar toza o'tguncha qo'shimcha funksiyani vaqtincha to'xtatdik.|pause, defer|resume, continue
+=sustain|/səˈsteɪn/|🌱
+verb|B2||qo'llab-quvvatlab turmoq, davom ettirmoq|To strengthen or support physically or mentally, or keep going over time|Steady daily habits sustain progress without exhausting you.|Barqaror kundalik odatlar sizni toliqtirmasdan o'sishni qo'llab-quvvatlaydi.|maintain, uphold|undermine, deplete
+=symbolize|/ˈsɪm.bə.laɪz/|🕊️
+verb|B2||ramz bo'lmoq, ifodalamoq|To be a symbol of something|The olive branch is often used to symbolize peace.|Zaytun novdasi ko'pincha tinchlik ramzi sifatida ishlatiladi.|represent, signify|
+=symptom|/ˈsɪmp.təm/|🩺
+noun|B2||alomat, belgi|A physical or mental feature regarded as indicating a condition or problem|Frequent typos can be a symptom of rushing without review.|Tez-tez uchraydigan imlo xatolari tekshirmasdan shoshilish alomati bo'lishi mumkin.|sign, indicator|
+=synthesis|/ˈsɪn.θə.sɪs/|🧩
+noun|B2||sintez, birlashtirib umumlashtirish|The combination of components or elements to form a connected whole|A good summary is a synthesis of the main ideas in your own words.|Yaxshi xulosa asosiy g'oyalarning o'z so'zingizdagi sintezidir.|combination, integration|analysis, separation
+=systematic|/ˌsɪs.təˈmæt.ɪk/|📏
+adjective|B2||tizimli, izchil|Done or acting according to a fixed plan or system; methodical|A systematic review schedule makes remembering words far easier.|Tizimli takrorlash jadvali so'zlarni eslab qolishni ancha osonlashtiradi.|methodical, structured|haphazard, random
+=tackle|/ˈtæk.əl/|🛠️
+verb|B2||hal qilishga kirishmoq, kurashmoq|To make determined efforts to deal with a problem or difficult task|Tackle the hardest topic first while your energy is highest.|Energiyangiz eng yuqori paytida avval eng qiyin mavzuni hal qiling.|address, confront|evade, ignore
+=tactic|/ˈtæk.tɪk/|🎯
+noun|B2||taktika, usul|An action or strategy carefully planned to achieve a specific end|Using context clues is a smart tactic for guessing word meanings.|Kontekst belgilaridan foydalanish so'z ma'nosini topishning aqlli usulidir.|strategy, maneuver|
+=tangible|/ˈtæn.dʒə.bəl/|✋
+adjective|B2||moddiy, sezilarli va aniq|Perceptible by touch, or clear and definite enough to be real|Seeing new words appear in the app gives a tangible sense of progress.|Yangi so'zlar ilovada ko'rinishi o'sishning aniq hissini beradi.|concrete, real|abstract, intangible
+=tedious|/ˈtiː.di.əs/|😴
+adjective|B2||zerikarli, uzoq va bir xil|Too long, slow, or dull; tiresome or monotonous|Manual copy-pasting becomes tedious when you add hundreds of words.|Yuzlab so'z qo'shganda qo'lda nusxalash zerikarli bo'lib qoladi.|monotonous, boring|engaging, lively
+=temperament|/ˈtem.prə.mənt/|🎭
+noun|B2||temperament, tabiat|A person's or animal's nature, especially as it permanently affects their behavior|A calm temperament helps when troubleshooting unexpected bugs.|Kutilmagan xatolarni tuzatishda bosiq tabiat asqatadi.|disposition, nature|
+=tempo|/ˈtemp.əʊ/|⏱️
+noun|B2||sur'at, temp|The speed or pace of an event or activity|Keep a comfortable tempo so you stay consistent week after week.|Haftadan haftaga izchil bo'lishingiz uchun qulay sur'atni saqlang.|pace, rhythm|
+=tenacious|/təˈneɪ.ʃəs/|🦁
+adjective|B2||qat'iyatli, maqsadidan qaytmaydigan|Tending to keep a firm hold of something; persistent in maintaining a purpose|Tenacious learners keep practicing even when progress feels slow.|O'sish sekin tuyulganda ham qat'iyatli o'rganuvchilar mashqni davom ettiradi.|persistent, determined|irresolute, quit-prone
+=tentative|/ˈten.tə.tɪv/|🤔
+adjective|B2||dastlabki, ehtiyotkorona va aniq emas|Not certain or fixed; provisional|We made a tentative plan and adjusted it after testing.|Biz dastlabki reja tuzdik va sinovdan keyin uni moslashtirdik.|provisional, hesitant|definite, firm
+=terminate|/ˈtɜː.mɪ.neɪt/|🛑
+verb|B2||yakunlamoq, to'xtatmoq|To bring to an end; terminate|Terminate the process if it hangs for too long.|Jarayon juda uzoq to'xtab qolsa, uni to'xtating.|end, halt|initiate, begin
+=terrain|/təˈreɪn/|⛰️
+noun|B2||yer relyefi, hudud|A stretch of land, especially with regard to its physical features|Rocky terrain made the mountain hike slower than expected.|Toshloq relyef tog' sayrini kutilganidan sekinroq qildi.|ground, topography|
+=terrestrial|/təˈres.tri.əl/|🌍
+adjective|B2||yer yuzidagi, quruqlikka oid|On or relating to the earth, or living on or in the land|Terrestrial ecosystems depend on clean soil and water.|Quruqlik ekotizimlari toza tuproq va suvga bog'liq.|earthly, land-based|aquatic, extraterrestrial
+=testimony|/ˈtes.tɪ.mə.ni/|📜
+noun|B2||guvohlik, dalil|A formal written or spoken statement, or evidence that something exists|Their steady progress is testimony to daily effort.|Ularning barqaror o'sishi kundalik mehnatning dalilidir.|evidence, proof|
+=threshold|/ˈθreʃ.həʊld/|🚪
+noun|B2||chegara, boshlang'ich nuqta|The magnitude or intensity that must be exceeded for a result to start|Crossing the B2 threshold lets you read articles much more smoothly.|B2 chegarasidan o'tish maqolalarni ancha ravon o'qish imkonini beradi.|limit, brink|
+=thrive|/θraɪv/|🌱
+verb|B2||rivojlanib gullamoq, barqaror o'smoq|To prosper and grow; flourish|Students thrive when they have clear goals and supportive feedback.|Aniq maqsad va qo'llab-quvvatlovchi fikr-mulohaza bo'lganda o'quvchilar gullab-yashnaydi.|flourish, prosper|wither, decline
+=thwart|/θwɔːt/|🚧
+verb|B2||to'sqinlik qilmoq, rejasini buzmoq|To prevent someone from accomplishing something; frustrate|Missing basic checks can thwart a smooth release.|Asosiy tekshiruvlarni o'tkazib yuborish ravon relizga to'sqinlik qilishi mumkin.|foil, obstruct|assist, facilitate
+=timid|/ˈtɪm.ɪd/|🐭
+adjective|B2||tortinchoq, uyatchan|Showing a lack of courage or confidence; easily frightened|Don't feel timid about speaking up during practice sessions.|Mashg'ulotlar paytida fikr bildirishdan tortinmang.|shy, fearful|bold, confident
+=token_n|/ˈtəʊ.kən/|🎟️
+noun|B2||belgi, ramziy narsa yoki ruxsat belgisi|A thing serving as a visible or tangible representation of a fact, quality, or feeling|A small note of thanks is a warm token of appreciation.|Kichik minnatdorchilik so'zi e'tibor va hurmatning samimiy belgisidir.|symbol, sign|
+=tolerate|/ˈtɒl.ər.eɪt/|🤝
+verb|B2||chidamoq, bardosh bermoq|To allow the existence, occurrence, or practice of without interference|Good systems tolerate minor typos without crashing.|Yaxshi tizimlar ishdan chiqmasdan kichik imlo xatolariga bardosh beradi.|endure, allow|intolerate, reject
+=topple|/ˈtɒp.əl/|🧱
+verb|B2||ag'darib tashlamoq, qulatmoq|To overbalance or become unsteady and fall over|Strong gusts toppled several weak branches in the park.|Kuchli shamol bog'dagi bir nechta zaif shoxlarni sindirib tushirdi.|overturn, topple|stabilize, upright
+=torment_v|/tɔːˈment/|😣
+verb|B2||qiynamoq, azob bermoq|To subject to severe physical or mental suffering|Do not let past mistakes torment you; learn from them and move on.|O'tmishdagi xatolar sizni qiynashiga yo'l qo'ymang; ulardan saboq oling va oldinga yuring.|torture, distress|comfort, soothe
+=torture_v|/ˈtɔː.tʃər/|⚠️
+verb|B2||qiynoqqa solmoq, qattiq qiynamoq|To inflict severe pain on, or cause great mental suffering to|Cramming five hundred words in one night only tortures your memory.|Bir kechada besh yuzta so'zni yodlash faqat xotirangizni qiynaydi.|torment, afflict|
+=trait|/treɪt/|🏷️
+noun|B2||xususiyat, o'ziga xos belgi|A distinguishing quality or characteristic, typically one belonging to a person|Curiosity is a helpful trait for any language learner.|Qiziquvchanlik har qanday til o'rganuvchi uchun foydali xususiyatdir.|characteristic, quality|
+=tranquil|/ˈtræŋ.kwɪl/|🌤️
+adjective|B2||tinch, osoyishta|Free from disturbance; tranquil|Morning hours at the library are calm and tranquil.|Kutubxonadagi ertalabki soatlar tinch va osoyishta.|serene, peaceful|turbulent, chaotic
+=transcend|/trænˈsend/|🚀
+verb|B2||chegaradan oshib o'tmoq, ustun bo'lmoq|To go beyond the range or limits of something abstract|Great stories transcend language barriers and touch everyone.|Ajoyib hikoyalar til to'siqlaridan oshib o'tib, har kimga ta'sir qiladi.|surpass, exceed|
+=transient|/ˈtræn.zi.ənt/|🌬️
+adjective|B2||o'tkinchi, vaqtinchalik|Lasting only for a short time; impermanent|Feelings of overwhelm are often transient once you start small.|Kichik qadam tashlaganingizda ortiqcha bosim hissi ko'pincha o'tkinchi bo'ladi.|temporary, fleeting|permanent, lasting
+=transition_n|/trænˈzɪʃ.ən/|🔄
+noun|B2||o'tish davri, o'zgarish|The process or a period of changing from one state or condition to another|Transition from B1 to B2 feels smoother with daily reading.|Kundalik o'qish bilan B1 dan B2 ga o'tish ancha silliq kechadi.|shift, change|stagnation
+=transmit|/trænzˈmɪt/|📡
+verb|B2||uzatmoq, tarqatmoq|To cause something to pass on from one person or place to another|Clear notes transmit ideas accurately to anyone reading them.|Aniq yozuvlar fikrlarni o'qiyotgan har bir kishiga aniq yetkazadi.|convey, broadcast|
+=transparent|/trænˈspær.ənt/|🔍
+adjective|B2||shaffof, tushunarli|Allowing light to pass through so that bodies behind can be distinctly seen, or easy to perceive|Transparent rules make teamwork fair and easy to follow.|Shaffof qoidalar jamoaviy ishni adolatli va tushunarli qiladi.|clear, open|opaque, obscure
+=trauma|/ˈtrɔː.mə/|🩹
+noun|B2||jiddiy shikast yoki ruhiy zarba|A deeply distressing or disturbing experience|Supportive communities help people recover after difficult trauma.|Qo'llab-quvvatlovchi jamoalar og'ir ruhiy zarbadan keyin tiklanishga yordam beradi.|shock, distress|
+=tremendous|/trɪˈmen.dəs/|🏔️
+adjective|B2||ulkan, nihoyatda katta|Very great in amount, scale, or intensity|Regular practice over months brings tremendous improvement.|Oylar davomidagi muntazam mashq ulkan o'sish olib keladi.|enormous, immense|tiny, negligible
+=trench|/trentʃ/|⛏️
+noun|B2||xandaq, chuqur ariq|A long, narrow ditch, especially one used for drainage or defense|Workers dug a narrow trench along the garden edge.|Ishchilar bog' cheti bo'ylab tor ariq qazidilar.|ditch, channel|
+=trend_n|/trend/|📈
+noun|B2||tendensiya, o'zgarish yo'nalishi|A general direction in which something is developing or changing|Track weekly trends rather than judging by a single day.|Bir kunga qarab xulosa chiqarmasdan, haftalik tendensiyalarni kuzating.|tendency, shift|
+=trigger_v|/ˈtrɪɡ.ər/|⚡
+verb|B2||qo'zg'atmoq, ishga tushirmoq|To cause a device to function, or initiate a reaction or series of events|Updating the version number triggers a fresh database sync.|Versiya raqamini yangilash bazani qayta sinxronlashni ishga tushiradi.|activate, spark|prevent, halt
+=trivial|/ˈtrɪv.i.əl/|🪶
+adjective|B2||arzimas, ahamiyatsiz|Of little value or importance|Don't waste hours debating a trivial detail when core features wait.|Asosiy funksiyalar kutib turgan paytda arzimas detalni muhokama qilib soatlar sarflamang.|insignificant, minor|crucial, vital
+=turbulent|/ˈtɜː.bjə.lənt/|🌪️
+adjective|B2||notinch, shiddatli o'zgaruvchan|Characterized by conflict, disorder, or confusion; not calm|A turbulent week can throw off routines unless you keep small habits.|Kichik odatlarni saqlab qolmasangiz, notinch hafta rejimni buzishi mumkin.|tumultuous, stormy|calm, tranquil
+=turnover|/ˈtɜːnˌəʊ.vər/|🔄
+noun|B2||aylanma mablag' yoki kadrlar almashinuvi|The amount of money taken by a business, or rate of replacement of staff|High staff turnover makes training a constant task.|Kadrlar almashinuvi yuqori bo'lsa, o'qitish doimiy vazifaga aylanadi.|revenue, replacement|
+=tutor_n|/ˈtjuː.tər/|🎓
+noun|B2||repetitor, o'qituvchi|A private teacher, typically one teaching a single student or small group|A good tutor spots blind spots you might miss on your own.|Yaxshi repetitor o'zingiz payqamay qoladigan bo'shliqlarni ko'radi.|instructor, mentor|
+=tyranny|/ˈtɪr.ə.ni/|⛓️
+noun|B2||zulm, istibdod|Cruel and oppressive government or rule|Fair rules protect people from arbitrary tyranny.|Adolatli qoidalar odamlarni o'zboshimcha zulmdan himoya qiladi.|oppression, despotism|freedom, justice
+=unanimous|/juːˈnæn.ɪ.məs/|🤝
+adjective|B2||bir ovozdan, yakdil|Fully in agreement|The team reached a unanimous decision on the release plan.|Jamoa reliz rejasi bo'yicha bir ovozdan qarorga keldi.|united, consensus|divided, split
+=unprecedented|/ʌnˈpres.ɪ.den.tɪd/|🌟
+adjective|B2||misli ko'rilmagan, avval uchramagan|Never done or known before|Unprecedented access to online courses changed self-study.|Onlayn kurslarga misli ko'rilmagan kirish imkoniyati mustaqil o'qishni o'zgartirdi.|unparalleled, novel|common, customary
+=undermine|/ˌʌn.dəˈmaɪn/|⚠️
+verb|B2||zaiflashtirmoq, tagiga suv quymoq|To lessen the effectiveness, power, or ability of, especially gradually|Skipping review sessions gradually undermines what you learned earlier.|Takrorlash mashqlarini o'tkazib yuborish avval o'rganganingizni asta-sekin zaiflashtiradi.|weaken, erode|strengthen, bolster
+=undertake|/ˌʌn.dəˈteɪk/|🚀
+verb|B2||zimmasiga olmoq, bajarishga kirishmoq|To commit oneself to and begin an enterprise or responsibility|Undertake one manageable milestone at a time.|Bir vaqtda bitta uddalab bo'ladigan bosqichni zimmasiga oling.|take on, embark on|avoid, shirk
+=unethical|/ʌnˈeθ.ɪ.kəl/|⛔
+adjective|B2||axloqsiz, odobga zid|Not morally correct|Copying someone else's work without credit is unethical.|Birovning ishini manbasiz ko'chirish axloqsizlikdir.|immoral, unscrupulous|ethical, principled
+=unfold|/ʌnˈfəʊld/|📖
+verb|B2||ochilmoq, rivojlanib bormoq|To open or spread out from a folded position, or gradually develop|Watch how the argument unfolds across each paragraph.|Dalil har bir paragraf davomida qanday ochilib borishini kuzating.|develop, reveal|fold, conceal
+=unify|/ˈjuː.nɪ.faɪ/|🔗
+verb|B2||birlashtirmoq, yagona tizimga keltirmoq|To make or become united or uniform|Use a consistent format to unify all extra word files.|Barcha qo'shimcha so'z fayllarini yagona tizimga keltirish uchun bir xil formatdan foydalaning.|unite, consolidate|divide, fragment
+=unilateral|/ˌjuː.nɪˈlæt.ər.əl/|1️⃣
+adjective|B2||bir tomonlama|Done by or relating to one side or party only|Unilateral changes without notice can surprise teammates.|Ogohlantirishsiz bir tomonlama o'zgarishlar jamoadoshlarni hayratda qoldirishi mumkin.|one-sided, independent|bilateral, mutual
+=unique|/juːˈniːk/|💎
+adjective|B2||noyob, o'xshashi yo'q|Being the only one of its kind; unlike anything else|Every learner has a unique pace and set of strengths.|Har bir o'rganuvchining o'ziga xos sur'ati va kuchli jihatlari bor.|distinctive, singular|common, ordinary
+=unleash|/ʌnˈliːʃ/|⚡
+verb|B2||erkin qo'yib yubormoq, kuchini ishga solmoq|To release a strong or destructive force or emotion|Clear routines unleash steady progress without constant stress.|Aniq tartib doimiy stresssiz barqaror o'sishni yuzaga chiqaradi.|release, let loose|restrain, contain
+=unprecedented_2|/ʌnˈpres.ɪ.den.tɪd/|✨
+adjective|B2||benazir, ilgari bo'lmagan|Having no previous example or precedent|They saw an unprecedented rise in daily active learners.|Ular kunlik faol o'rganuvchilarning ilgari bo'lmagan o'sishini ko'rdilar.|unmatched, rare|routine, familiar
+=unravel|/ʌnˈræv.əl/|🔍
+verb|B2||chigalini yechmoq, fosh bo'lmoq|To undo twisted threads, or investigate and solve or come apart|Careful debugging helped unravel a tricky timing issue.|Sinchkov xato izlash murakkab vaqt muammosining chigalini yechishga yordam berdi.|resolve, disentangle|tangle, complicate
+=unrest|/ʌnˈrest/|🚨
+noun|B2||notinchlik, norozilik harakati|A state of dissatisfaction, disturbance, and agitation|Economic strain can spark social unrest in hard times.|Qiyin paytlarda iqtisodiy bosim ijtimoiy notinchlikni keltirib chiqarishi mumkin.|turmoil, agitation|peace, calm
+=uphold|/ʌpˈhəʊld/|🛡️
+verb|B2||qo'llab-quvvatlamoq, qoidalarga sodiq qolmoq|To confirm or support something that has been questioned|The team upheld high quality standards on every release.|Jamoa har bir relizda yuqori sifat standartlariga sodiq qoldi.|maintain, support|overturn, abandon
+=upsurge|/ˈʌp.sɜːdʒ/|📈
+noun|B2||keskin ko'tarilish, to'lqin|An upward or forward surge, especially in demand or activity|There was an upsurge in interest after the new guide came out.|Yangi qo'llanma chiqqach, qiziqish keskin ko'tarildi.|surge, rise|drop, decline
+=urbane|/ɜːˈbeɪn/|🎩
+adjective|B2||madaniyatli, shaharlikka xos odobli|Courteous and refined in manner|He spoke in an urbane, calm tone during the interview.|U suhbat davomida madaniyatli va bosiq ohangda gapirdi.|suave, polished|boorish, unrefined
+=urge_v|/ɜːdʒ/|📣
+verb|B2||undamoq, qat'iy tavsiya qilmoq|To earnestly or persistently entreat someone to do something|Teachers urge students to review mistakes right after a test.|O'qituvchilar o'quvchilarni testdan darhol keyin xatolarni takrorlashga undaydi.|encourage, press|discourage, deter
+=utilize|/ˈjuː.tɪ.laɪz/|⚙️
+verb|B2||unumli foydalanmoq, ishga solmoq|To make practical and effective use of|Utilize short breaks to review five new words at a time.|Bir vaqtda beshta yangi so'zni takrorlash uchun qisqa tanaffuslardan unumli foydalaning.|use, employ|waste, neglect
+=utopia|/juːˈtəʊ.pi.ə/|🌅
+noun|B2||utopiya, mukammal xayoliy jamiyat|An imagined place or state of things in which everything is perfect|A bug-free app on the first try is nice, though real work takes testing.|Birinchi urinishda xatosiz ilova yaxshi, lekin haqiqiy ish sinov talab qiladi.|ideal world|dystopia
+=vague|/veɪɡ/|🌫️
+adjective|B2||noaniq, mavhum|Of uncertain, indefinite, or unclear character or meaning|Vague goals make it hard to know what to do today.|Noaniq maqsadlar bugun nima qilish kerakligini bilishni qiyinlashtiradi.|unclear, hazy|clear, explicit
+=valid|/ˈvæl.ɪd/|✅
+adjective|B2||haqiqiy, asosli va amalda o'tadigan|Having a sound basis in logic or fact; legally or officially acceptable|Make sure every word entry follows a valid structure.|Har bir so'z yozuvi to'g'ri tuzilmaga mos kelishiga ishonch hosil qiling.|sound, legitimate|invalid, void
+=validate|/ˈvæl.ɪ.deɪt/|✔️
+verb|B2||tasdiqlamoq, haqiqiyligini tekshirmoq|To check or prove the validity or accuracy of something|Validate your word file format before merging it into the dictionary.|Lug'atga qo'shishdan oldin so'z fayli formatini tekshirib tasdiqlang.|verify, confirm|invalidate, reject
+=vanish|/ˈvæn.ɪʃ/|💨
+verb|B2||g'oyib bo'lmoq, ko'rinmay qolmoq|To disappear suddenly and completely|Doubt vanished once we saw the green build badge.|Yashil yig'ish belgisini ko'rgach, shubha g'oyib bo'ldi.|disappear, fade|appear, emerge
+=variable_adj|/ˈveə.ri.ə.bəl/|🔄
+adjective|B2||o'zgaruvchan, beqaror|Not consistent or having a fixed pattern; liable to change|Study time can be variable on busy weeks, so keep a minimum floor.|Tig'iz haftalarda o'qish vaqti o'zgaruvchan bo'lishi mumkin, shuning uchun eng kam me'yorni saqlang.|changeable, fluctuating|constant, fixed
+=variance|/ˈveə.ri.əns/|📊
+noun|B2||farq, tafovut|The fact or quality of being different, divergent, or inconsistent|Check for variance between the expected count and actual entries.|Kutilgan son va haqiqiy yozuvlar o'rtasidagi tafovutni tekshiring.|discrepancy, divergence|conformity, agreement
+=vast|/vɑːst/|🌌
+adjective|B2||keng, ulkan|Of very great extent or quantity; immense|There is a vast amount of reading material available online.|Onlayn tarzda juda katta hajmdagi o'qish materiallari mavjud.|immense, expansive|tiny, limited
+=vehement|/ˈviː.ə.mənt/|🔥
+adjective|B2||shiddatli, jo'shqin va qat'iy|Showing strong feeling; forceful, passionate, or intense|He offered a vehement defense of clear documentation.|U aniq hujjatlashtirishni qat'iy va jo'shqin himoya qildi.|passionate, emphatic|mild, indifferent
+=veil_n|/veɪl/|🌫️
+noun|B2||parda, yopinchig'|A thing that covers, conceals, or obscures|A veil of mist covered the valley early in the morning.|Erta tongda vodiyni tuman pardasi qopladi.|shroud, cover|
+=venue|/ˈven.juː/|📍
+noun|B2||o'tkaziladigan joy|The place where something happens, especially an organized event|The organizers confirmed the venue for the speaking workshop.|Tashkilotchilar gapirish seminarining o'tkazilish joyini tasdiqladilar.|location, site|
+=verdict|/ˈvɜː.dɪkt/|⚖️
+noun|B2||xulosa, hukm|A decision on an issue or matter, or an opinion or judgment|The final verdict was that the new layout worked better.|Yakuniy xulosa shuki, yangi maket yaxshiroq ishladi.|judgment, ruling|
+=verify|/ˈver.ɪ.faɪ/|🔍
+verb|B2||tekshirib tasdiqlamoq|To make sure or demonstrate that something is true, accurate, or justified|Always verify the merged word count after running a build.|Yig'ishni bajargach, qo'shilgan so'zlar sonini har doim tekshiring.|confirm, check|disprove, question
+=versatile|/ˈvɜː.sə.taɪl/|🧰
+adjective|B2||ko'p qirrali, turli vazifalarga mos|Able to adapt or be adapted to many different functions or activities|A versatile notebook helps you track words, notes, and ideas in one place.|Ko'p qirrali daftar so'zlar, qaydlarni va g'oyalarni bir joyda yuritishga yordam beradi.|adaptable, multi-purpose|limited, specialized
+=vestige|/ˈves.tɪdʒ/|🏛️
+noun|B2||iz, qoldiq alomat|A trace of something that is disappearing or no longer exists|Only a vestige of the old habit remained after a month.|Bir oydan keyin eski odatning faqat kichik izi qoldi.|trace, remnant|
+=viable|/ˈvaɪ.ə.bəl/|✅
+adjective|B2||hayotiy, amalga oshirish mumkin bo'lgan|Capable of working successfully; feasible|Adding words in batches of two hundred proved a viable routine.|So'zlarni ikki yuztalik qismlarda qo'shish amaliy va ishlaydigan tartib bo'ldi.|feasible, workable|unworkable, impractical
+=vigorous|/ˈvɪɡ.ər.əs/|💪
+adjective|B2||baquvvat, shiddatli va faol|Strong, healthy, and full of energy|A vigorous morning walk clears the head before studying.|O'qishdan oldin ertalabki faol yurish boshni tetiklashtiradi.|energetic, brisk|feeble, lethargic
+=vindicate|/ˈvɪn.dɪ.keɪt/|🏆
+verb|B2||haqligini isbotlamoq, oqlamoq|To clear someone of blame or suspicion, or show a view to be right|Later tests vindicated our decision to keep the format strict.|Keyingi sinovlar formatni qat'iy saqlash qarorimiz to'g'ri ekanini isbotladi.|justify, exonerate|condemn, blame
+=violate|/ˈvaɪ.ə.leɪt/|⛔
+verb|B2||buzmoq, qoidaga zid ish tutmoq|To break or fail to comply with a rule or formal agreement|Extra pipes inside a field can violate the row structure.|Maydon ichidagi ortiqcha `|` belgilari qator tuzilmasini buzishi mumkin.|breach, infringe|comply, observe
+=virtual|/ˈvɜː.tʃu.əl/|💻
+adjective|B2||virtual, amalda deyarli bir xil|Almost or nearly as described, but not completely so, or simulated by computer|We held a virtual study session when weather kept us indoors.|Ob-havo uyda qolishga majbur qilganda virtual o'qish sessiyasini o'tkazdik.|simulated, near|actual, physical
+=virtue|/ˈvɜː.tʃuː/|💎
+noun|B2||fazilat, ijobiy sifat|Behavior showing high moral standards, or a good and beneficial quality|Consistency is a quiet virtue that compounds over time.|Izchillik vaqt o'tishi bilan ko'payib boradigan sokin fazilatdir.|merit, goodness|vice, flaw
+=visible|/ˈvɪz.ə.bəl/|👁️
+adjective|B2||ko'rinadigan, sezilarli|Able to be seen; clearly noticeable|Progress becomes visible when you compare notes from a month ago.|Bir oy oldingi yozuvlar bilan solishtirganingizda o'sish yaqqol ko'rinadi.|noticeable, apparent|invisible, hidden
+=vision|/ˈvɪʒ.ən/|🔭
+noun|B2||tasavvur, kelajak qarashi|The faculty or state of being able to see, or an idea of what could be|A clear vision helps you choose tasks that truly matter.|Aniq tasavvur haqiqatan muhim vazifalarni tanlashga yordam beradi.|foresight, sight|
+=vital|/ˈvaɪ.təl/|🔑
+adjective|B2||hayotiy muhim, zarur|Absolutely necessary; essential|Consistent review is vital if you want new words to stick.|Yangi so'zlar yodda qolishini xohlasangiz, muntazam takrorlash hayotiy muhim.|essential, crucial|trivial, unnecessary
+=vivid|/ˈvɪv.ɪd/|🎨
+adjective|B2||yorqin, aniq va jonli|Producing powerful feelings or strong, clear images in the mind|Vivid examples make abstract B2 words much easier to picture.|Jonli misollar mavhum B2 so'zlarini tasavvur qilishni ancha osonlashtiradi.|graphic, lively|vague, dull
+=void_adj|/vɔɪd/|🚫
+adjective|B2||bo'sh, haqiqiy kuchga ega bo'lmagan|Completely empty, or having no legal force|An invalid entry is void and ignored during import.|Yaroqsiz yozuv kuchsiz hisoblanadi va import paytida e'tiborga olinmaydi.|null, empty|valid, full
+=volatile|/ˈvɒl.ə.taɪl/|⚡
+adjective|B2||tez o'zgaruvchan, beqaror|Liable to change rapidly and unpredictably, especially for the worse|Keep critical data backed up in case conditions become volatile.|Sharoit keskin o'zgarib ketsa deb muhim ma'lumotlarning zaxira nusxasini saqlang.|unstable, unpredictable|stable, steady
+=voluntary|/ˈvɒl.ən.tər.i/|🤝
+adjective|B2||ixtiyoriy|Done, given, or acting of one's own free will|She joined the community tutoring program on a voluntary basis.|U jamoaviy repetitorlik dasturiga ixtiyoriy asosda qo'shildi.|optional, willing|compulsory, mandatory
+=vulnerable|/ˈvʌl.nər.ə.bəl/|🛡️
+adjective|B2||zaif, himoyasiz|Exposed to the possibility of being attacked or harmed, either physically or emotionally|Unchecked inputs leave a parser vulnerable to unexpected formatting.|Tekshirilmagan ma'lumotlar parserni kutilmagan formatga nisbatan zaif qilib qo'yadi.|susceptible, exposed|immune, protected
+=warrant_v|/ˈwɒr.ənt/|⚖️
+verb|B2||asoslamoq, talab qilmoq|To justify or necessitate a certain course of action|Small test cases warrant careful inspection before merging.|Birlashtirishdan oldin kichik sinov holatlari sinchkov tekshiruvga arziydi.|justify, call for|
+=wary|/ˈweə.ri/|👀
+adjective|B2||ehtiyotkor, shubha bilan qaraydigan|Feeling or showing caution about possible dangers or problems|Be wary of shortcuts that skip checking real output.|Haqiqiy natijani tekshirmasdan o'tadigan qisqa yo'llardan ehtiyot bo'ling.|cautious, guarded|heedless, trusting
+=widespread|/ˈwaɪd.spred/|🌐
+adjective|B2||keng tarqalgan|Found or distributed over a large area or number of people|There is widespread agreement on keeping study habits realistic.|O'qish odatlarini realistik tutish bo'yicha keng tarqalgan kelishuv bor.|prevalent, common|limited, rare
+=withdraw|/wɪðˈdrɔː/|↩️
+verb|B2||qaytarib olmoq, chekinmoq|To remove or take away something from a particular place or position, or leave|You can withdraw saved funds whenever you need them.|Kerak bo'lganda saqlangan mablag'ni qaytarib olishingiz mumkin.|remove, retreat|deposit, advance
+=withstand|/wɪðˈstænd/|🛡️
+verb|B2||bardosh bermoq, chidamoq|To remain undamaged or unaffected by; resist|Good structure helps a project withstand future changes.|Yaxshi tuzilma loyihaga kelajakdagi o'zgarishlarga bardosh berishga yordam beradi.|endure, resist|succumb, yield
+=witness_v|/ˈwɪt.nəs/|👁️
+verb|B2||guvohi bo'lmoq, ko'rmoq|To see an event, typically a crime or an accident, take place|We witnessed steady growth in vocabulary over two months.|Biz ikki oy davomida so'z boyligining barqaror o'sishiga guvoh bo'ldik.|observe, see|
+=yield_v|/jiːld/|🌾
+verb|B2||hosil bermoq, yon bermoq|To produce or provide a natural, agricultural, or industrial product, or give way|Steady daily practice yields strong results over time.|Izchil kundalik mashq vaqt o'tishi bilan kuchli natija beradi.|produce, concede|resist, withhold
+=zeal|/ziːl/|🔥
+noun|B2||g'ayrat, shijoat|Great energy or enthusiasm in pursuit of a cause or objective|She approached the new vocabulary goal with fresh zeal.|U yangi so'z boyligi maqsadiga yangi g'ayrat bilan kirishdi.|fervor, enthusiasm|apathy, indifference
+=zenith|/ˈzen.ɪθ/|🏔️
+noun|B2||zenit, eng yuqori nuqta|The time at which something is most powerful or successful|Her speaking confidence reached its zenith after months of practice.|Oylar davomidagi mashqdan keyin uning gapirish ishonchi eng yuqori nuqtaga chiqdi.|peak, apex|nadir, bottom
