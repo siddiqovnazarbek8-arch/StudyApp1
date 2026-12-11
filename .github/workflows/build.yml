@@ -48,7 +48,7 @@ jobs:
           words = {}
 
           def process_lines(lines):
-              nonlocal version_line
+              global version_line
               current = None
               for raw in lines:
                   line = raw.rstrip("\r\n")
@@ -81,7 +81,7 @@ jobs:
                               "phrases": []
                           }
                           order.append(word_key)
-                      current = words[word_key]
+                      current = word_key
 
                   elif line.startswith(">"):
                       if current is not None and line not in words[current]["phrases"]:
