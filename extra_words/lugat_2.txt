@@ -1,0 +1,445 @@
+=husband|/ˈhʌz.bənd/|🤵
+noun|A1||er, turmush o'rtog'i|A married man|Her husband works abroad.|Uning eri chet elda ishlaydi.||wife
+=wife|/waɪf/|👰
+noun|A1||xotin, turmush o'rtog'i|A married woman|His wife is a teacher.|Uning xotini o'qituvchi.||husband
+=son|/sʌn/|👦
+noun|A1||o'g'il|A male child of a parent|They have two sons.|Ularning ikkita o'g'li bor.||daughter
+=daughter|/ˈdɔː.tər/|👧
+noun|A1||qiz (farzand)|A female child of a parent|Their daughter is five years old.|Ularning qizi besh yoshda.||son
+=uncle|/ˈʌŋ.kəl/|👨
+noun|A1||amaki, tog'a|The brother of your mother or father|My uncle lives in Bukhara.|Amakim Buxoroda yashaydi.||aunt
+=aunt|/ɑːnt/|👩
+noun|A1||xola, amma|The sister of your mother or father|My aunt gave me a book.|Xolam menga kitob sovg'a qildi.||uncle
+=grandfather|/ˈɡræn.fɑː.ðər/|👴
+noun|A1||bobo|The father of your parent|My grandfather tells great stories.|Bobom ajoyib hikoyalar aytib beradi.|grandpa|grandmother
+=grandmother|/ˈɡræn.mʌð.ər/|👵
+noun|A1||buvi|The mother of your parent|My grandmother bakes delicious bread.|Buvim mazali non yopadi.|grandma|grandfather
+=neighbour|/ˈneɪ.bər/|🏘️
+noun|A2||qo'shni|A person who lives near you|Our neighbour is very friendly.|Qo'shnimiz juda xushmuomala.||
+=boy|/bɔɪ/|👦
+noun|A1||o'g'il bola|A male child|The boy is riding a bike.|O'g'il bola velosiped minyapti.||girl
+=girl|/ɡɜːl/|👧
+noun|A1||qiz bola|A female child|The girl is reading a book.|Qiz bola kitob o'qiyapti.||boy
+=baby|/ˈbeɪ.bi/|👶
+noun|A1||chaqaloq, go'dak|A very young child|The baby is sleeping.|Chaqaloq uxlayapti.|infant|
+=people|/ˈpiː.pəl/|👥
+noun|A1||odamlar, kishilar|Men, women and children|Many people came to the concert.|Konsertga ko'p odam keldi.|persons|
+noun|B1||xalq, millat|The members of a nation or community|The people voted for change.|Xalq o'zgarishga ovoz berdi.|nation|
+=boss|/bɒs/|👔
+noun|A2||boshliq, xo'jayin|The person in charge of workers|My boss is on holiday.|Boshlig'im ta'tilda.|manager|
+=customer|/ˈkʌs.tə.mər/|🛍️
+noun|A2||mijoz, xaridor|A person who buys goods or services|The shop has many customers.|Do'konda mijozlar ko'p.|client, buyer|
+=driver|/ˈdraɪ.vər/|🚕
+noun|A1||haydovchi|A person who drives a vehicle|The taxi driver was polite.|Taksi haydovchisi xushmuomala edi.||
+=farmer|/ˈfɑː.mər/|🚜
+noun|A2||dehqon, fermer|A person who grows crops or keeps animals|The farmer is in the field.|Dehqon dalada.||
+=worker|/ˈwɜː.kər/|👷
+noun|A2||ishchi, xodim|A person who works for a company|The factory has 200 workers.|Zavodda 200 ta ishchi bor.|employee|employer
+=player|/ˈpleɪ.ər/|🏀
+noun|A2||o'yinchi|A person who plays a game or sport|He is the best player in the team.|U jamoadagi eng yaxshi o'yinchi.||
+=guest|/ɡest/|🛎️
+noun|A2||mehmon|A person invited to your home or event|We have guests tonight.|Bugun kechqurun mehmonlarimiz bor.|visitor|host
+=village|/ˈvɪl.ɪdʒ/|🏘️
+noun|A1||qishloq|A small place to live in the countryside|He was born in a small village.|U kichik qishloqda tug'ilgan.||city
+=town|/taʊn/|🏙️
+noun|A1||shaharcha|A place with many houses, smaller than a city|There is a market in the town.|Shaharchada bozor bor.||
+=building|/ˈbɪl.dɪŋ/|🏢
+noun|A1||bino, imorat|A structure with walls and a roof|The building has ten floors.|Binoda o'nta qavat bor.||
+=floor|/flɔːr/|⬆️
+noun|A1||qavat|A level of a building|I live on the fifth floor.|Men beshinchi qavatda yashayman.|storey|
+noun|A1||pol|The surface you walk on indoors|The floor is wet.|Pol ho'l.|ground|
+=wall|/wɔːl/|🧱
+noun|A1||devor|A side of a room or a barrier|There is a picture on the wall.|Devorda rasm osilgan.||
+=roof|/ruːf/|🏠
+noun|A2||tom|The top covering of a building|The roof is covered with snow.|Tom qor bilan qoplangan.||
+=bathroom|/ˈbɑːθ.ruːm/|🛁
+noun|A1||hammom, vannaxona|A room with a bath or shower|The bathroom is next to the kitchen.|Hammom oshxona yonida.||
+=bedroom|/ˈbed.ruːm/|🛏️
+noun|A1||yotoqxona|A room for sleeping|Her bedroom is upstairs.|Uning yotoqxonasi yuqorida.||
+=sofa|/ˈsəʊ.fə/|🛋️
+noun|A1||divan|A long soft seat for several people|He fell asleep on the sofa.|U divanda uxlab qoldi.|couch|
+=lamp|/læmp/|🪔
+noun|A2||chiroq, lampa|A device that gives light|Turn on the lamp, please.|Iltimos, chiroqni yoqing.|light|
+=mirror|/ˈmɪr.ər/||
+noun|A2||ko'zgu, oyna|A glass in which you can see yourself|She looked in the mirror.|U ko'zguga qaradi.||
+=camera|/ˈkæm.rə/|📸
+noun|A2||fotoapparat, kamera|A device for taking photos or videos|I bought a new camera.|Men yangi fotoapparat sotib oldim.||
+=bicycle|/ˈbaɪ.sɪ.kəl/|🚲
+noun|A1||velosiped|A vehicle with two wheels and pedals|He goes to school by bicycle.|U maktabga velosipedda boradi.|bike|
+=plane|/pleɪn/|🛩️
+noun|A1||samolyot|A vehicle that flies in the air|The plane lands at noon.|Samolyot tushda qo'nadi.|aeroplane|
+=taxi|/ˈtæk.si/|🚕
+noun|A1||taksi|A car with a driver you pay to take you somewhere|Let's take a taxi to the airport.|Keling, aeroportga taksida boraylik.|cab|
+=ship|/ʃɪp/|🚢
+noun|A2||kema|A large boat for carrying people or goods|The ship sails tomorrow.|Kema ertaga suzib ketadi.|vessel|
+=station|/ˈsteɪ.ʃən/|🚉
+noun|A1||bekat, vokzal|A place where trains or buses stop|The station is near the hotel.|Vokzal mehmonxona yonida.||
+=supermarket|/ˈsuː.pəˌmɑː.kɪt/|🛒
+noun|A1||supermarket, katta do'kon|A large shop selling food and goods|I buy fruit at the supermarket.|Men mevani supermarketdan olaman.||
+=cinema|/ˈsɪn.ə.mə/|🎞️
+noun|A1||kinoteatr|A place where films are shown|Let's go to the cinema tonight.|Bu kecha kinoga boraylik.||
+=theatre|/ˈθɪə.tər/|🎭
+noun|A2||teatr|A place where plays are performed|The theatre is full tonight.|Bu kecha teatr to'la.||
+=stadium|/ˈsteɪ.di.əm/|🏟️
+noun|A2||stadion|A large place for sports events|The stadium holds 50,000 people.|Stadionga 50 000 kishi sig'adi.||
+=farm|/fɑːm/|🌾
+noun|A2||ferma, dehqon xo'jaligi|Land used for growing crops or keeping animals|They have a farm in the valley.|Ularning vodiyda fermasi bor.||
+=factory|/ˈfæk.tər.i/|🏭
+noun|A2||zavod, fabrika|A building where goods are made|He works in a car factory.|U avtomobil zavodida ishlaydi.|plant|
+=park|/pɑːk/|🏕️
+noun|A1||bog', park|A public green area in a town|We walk in the park every day.|Biz har kuni parkda sayr qilamiz.|garden|
+verb|A2||to'xtatmoq (mashinani)|To leave a vehicle in a place|You can't park here.|Bu yerda to'xtash mumkin emas.||
+=zoo|/zuː/|🦒
+noun|A1||hayvonot bog'i|A place where wild animals are kept|The children loved the zoo.|Bolalarga hayvonot bog'i yoqdi.||
+=square|/skweər/|⬜
+noun|A2||maydon|An open area in a town|The festival is held in the main square.|Bayram asosiy maydonda o'tkaziladi.||
+noun|A2||kvadrat|A shape with four equal sides|Draw a square on the paper.|Qog'ozga kvadrat chizing.||
+=corner|/ˈkɔː.nər/|📐
+noun|A2||burchak|The place where two lines or walls meet|The shop is on the corner.|Do'kon burchakda.||
+=juice|/dʒuːs/|🧃
+noun|A1||sharbat|A drink made from fruit or vegetables|I'd like a glass of orange juice.|Men bir stakan apelsin sharbati istardim.||
+=cake|/keɪk/|🍰
+noun|A1||tort, pirog|A sweet baked food|She baked a birthday cake.|U tug'ilgan kun torti pishirdi.||
+=chocolate|/ˈtʃɒk.lət/|🍫
+noun|A1||shokolad|A sweet brown food made from cocoa|Children love chocolate.|Bolalar shokoladni yaxshi ko'radi.||
+=ice cream|/ˌaɪs ˈkriːm/|🍦
+noun|A1||muzqaymoq|A frozen sweet food|We ate ice cream in the park.|Biz parkda muzqaymoq yedik.||
+=honey|/ˈhʌn.i/|🍯
+noun|A2||asal|A sweet sticky food made by bees|I put honey in my tea.|Men choyimga asal solaman.||
+=butter|/ˈbʌt.ər/||
+noun|A1||sariyog'|A soft yellow food made from cream|Spread butter on the bread.|Nonga sariyog' surting.||
+=oil|/ɔɪl/|🛢️
+noun|A2||yog' (ovqat uchun)|A liquid fat used for cooking|Fry the onions in a little oil.|Piyozni ozgina yog'da qovuring.||
+noun|B1||neft|A thick liquid found under the ground|The country exports oil.|Mamlakat neft eksport qiladi.|petroleum|
+=pepper|/ˈpep.ər/|🌶️
+noun|A2||qalampir|A hot-tasting powder or vegetable|Add salt and pepper.|Tuz va qalampir qo'shing.||
+=salad|/ˈsæl.əd/|🥗
+noun|A1||salat|A mixture of raw vegetables|She made a fresh salad.|U yangi salat tayyorladi.||
+=sandwich|/ˈsæn.wɪdʒ/|🥪
+noun|A1||sendvich|Two slices of bread with food between them|I had a cheese sandwich for lunch.|Men tushlikka pishloqli sendvich yedim.||
+=pizza|/ˈpiːt.sə/|🍕
+noun|A1||pitsa|A flat round Italian food with a topping|Let's order a pizza.|Keling, pitsa buyurtma qilaylik.||
+=banana|/bəˈnɑː.nə/|🍌
+noun|A1||banan|A long curved yellow fruit|He eats a banana every morning.|U har ertalab banan yeydi.||
+=orange|/ˈɒr.ɪndʒ/|🍊
+noun|A1||apelsin|A round juicy citrus fruit|She peeled an orange.|U apelsinni archdi.||
+adjective|A1||to'q sariq (rang)|Of the colour between red and yellow|He wore an orange T-shirt.|U to'q sariq futbolka kiygan edi.||
+=lemon|/ˈlem.ən/|🍋
+noun|A1||limon|A sour yellow citrus fruit|Add a slice of lemon to your tea.|Choyingizga bir bo'lak limon qo'shing.||
+=grape|/ɡreɪp/|🍇
+noun|A2||uzum|A small round fruit that grows in bunches|The grapes are very sweet.|Uzum juda shirin.||
+=watermelon|/ˈwɔː.təˌmel.ən/|🍉
+noun|A2||tarvuz|A large green fruit with red juicy inside|We ate watermelon in summer.|Biz yozda tarvuz yedik.||
+=carrot|/ˈkær.ət/|🥕
+noun|A1||sabzi|A long orange root vegetable|Add two carrots to the soup.|Sho'rvaga ikkita sabzi qo'shing.||
+=cucumber|/ˈkjuː.kʌm.bər/|🥒
+noun|A2||bodring|A long green vegetable eaten in salads|I put cucumber in the salad.|Men salatga bodring soldim.||
+=shoes|/ʃuːz/|👟
+noun|A1|[plural]|poyabzal, tufli|Things worn on your feet|I need new shoes.|Menga yangi poyabzal kerak.|footwear|
+=coat|/kəʊt/|🧥
+noun|A1||palto|A long warm piece of outer clothing|Put on your coat; it's cold.|Paltongizni kiying, havo sovuq.||
+=jacket|/ˈdʒæk.ɪt/|🧥
+noun|A1||kurtka, pidjak|A short coat|He wore a leather jacket.|U charm kurtka kiygan edi.||
+=trousers|/ˈtraʊ.zəz/|👖
+noun|A1|[plural]|shim|Clothing that covers each leg separately|These trousers are too long.|Bu shim juda uzun.|pants|
+=skirt|/skɜːt/|👗
+noun|A1||yubka|A piece of clothing hanging from the waist|She bought a blue skirt.|U ko'k yubka sotib oldi.||
+=hat|/hæt/|🎩
+noun|A1||shlyapa, bosh kiyim|A covering worn on the head|He wore a hat in the sun.|U quyoshda shlyapa kiygan edi.|cap|
+=socks|/sɒks/|🧦
+noun|A1|[plural]|paypoq|Soft coverings for your feet|I need a pair of warm socks.|Menga bir juft issiq paypoq kerak.||
+=today|/təˈdeɪ/|📅
+adverb|A1||bugun|On this day|It's sunny today.|Bugun havo ochiq.||
+=tomorrow|/təˈmɒr.əʊ/|⏭️
+adverb|A1||ertaga|On the day after today|See you tomorrow!|Ertagacha ko'rishguncha!||yesterday
+=yesterday|/ˈjes.tə.deɪ/|⏮️
+adverb|A1||kecha|On the day before today|I met him yesterday.|Men uni kecha uchratdim.||tomorrow
+=evening|/ˈiːv.nɪŋ/|🌇
+noun|A1||kech, oqshom|The end of the day before night|We watch TV in the evening.|Biz oqshomda televizor ko'ramiz.||morning
+=afternoon|/ˌɑːf.təˈnuːn/|🌤️
+noun|A1||tushdan keyin|The time between noon and evening|I have a meeting this afternoon.|Bugun tushdan keyin yig'ilishim bor.||
+=hour|/aʊər/|🕒
+noun|A1||soat (60 daqiqa)|A period of sixty minutes|The film lasts two hours.|Film ikki soat davom etadi.||
+=minute|/ˈmɪn.ɪt/|⏲️
+noun|A1||daqiqa|A period of sixty seconds|Wait a minute, please.|Bir daqiqa kuting, iltimos.|moment|
+=second|/ˈsek.ənd/|⏱️
+noun|A2||soniya|A very short period of time|Just a second!|Bir soniya!||
+adjective|A1||ikkinchi|Coming after the first|This is my second visit.|Bu mening ikkinchi tashrifim.||
+=Monday|/ˈmʌn.deɪ/|📆
+noun|A1||dushanba|The day after Sunday|The shop opens on Monday.|Do'kon dushanba kuni ochiladi.||
+=Tuesday|/ˈtjuːz.deɪ/|📆
+noun|A1||seshanba|The day after Monday|We have English on Tuesday.|Bizda seshanba kuni ingliz tili bor.||
+=Wednesday|/ˈwenz.deɪ/|📆
+noun|A1||chorshanba|The day after Tuesday|The meeting is on Wednesday.|Yig'ilish chorshanba kuni.||
+=Thursday|/ˈθɜːz.deɪ/|📆
+noun|A1||payshanba|The day after Wednesday|I'll call you on Thursday.|Men sizga payshanba kuni qo'ng'iroq qilaman.||
+=Friday|/ˈfraɪ.deɪ/|📆
+noun|A1||juma|The day after Thursday|We go to the mosque on Friday.|Biz juma kuni masjidga boramiz.||
+=Saturday|/ˈsæt.ə.deɪ/|📆
+noun|A1||shanba|The day after Friday|I sleep late on Saturday.|Men shanba kuni kech turaman.||
+=Sunday|/ˈsʌn.deɪ/|📆
+noun|A1||yakshanba|The day after Saturday|We visit my parents on Sunday.|Biz yakshanba kuni ota-onamnikiga boramiz.||
+=back|/bæk/|🔙
+noun|A1||orqa, bel|The part of the body behind your chest|My back hurts.|Belim og'riyapti.||
+adverb|A1||orqaga, qaytib|In the direction you came from|He came back at five.|U soat beshda qaytib keldi.||
+adjective|B1||orqadagi|At the rear|Sit in the back seat.|Orqa o'rindiqqa o'tiring.||front
+=neck|/nek/||
+noun|A2||bo'yin|The part between the head and the body|She wore a scarf around her neck.|U bo'yniga ro'mol o'ragan edi.||
+=finger|/ˈfɪŋ.ɡər/|☝️
+noun|A1||barmoq|One of the parts at the end of the hand|I cut my finger.|Men barmog'imni kesib oldim.||
+=tooth|/tuːθ/|🦷
+noun|A1||tish|One of the hard white parts in your mouth|Brush your teeth twice a day.|Tishlaringizni kuniga ikki marta yuving.||
+=stomach|/ˈstʌm.ək/|🤢
+noun|A2||oshqozon, qorin|The organ where food goes after eating|My stomach hurts.|Qornim og'riyapti.|belly|
+=skin|/skɪn/||
+noun|A2||teri|The outer layer of the body|She has soft skin.|Uning terisi yumshoq.||
+=blood|/blʌd/|🩸
+noun|A2||qon|The red liquid in the body|The doctor took a blood test.|Shifokor qon tahlili oldi.||
+=health|/helθ/|💚
+noun|A1||sog'liq|The condition of your body|Health is more important than money.|Sog'liq puldan muhimroq.|wellbeing|illness
+=pain|/peɪn/|😣
+noun|A2||og'riq|An unpleasant feeling in the body|I have a pain in my leg.|Oyog'imda og'riq bor.|ache|
+=medicine|/ˈmed.ɪ.sɪn/|💊
+noun|A2||dori|A substance used to treat illness|Take this medicine twice a day.|Bu dorini kuniga ikki marta iching.|drug|
+noun|B1||tibbiyot|The science of treating illness|She studies medicine.|U tibbiyotda o'qiydi.||
+=fever|/ˈfiː.vər/|🤒
+noun|B1||isitma, harorat|A high body temperature|The child has a fever.|Bolaning isitmasi bor.|temperature|
+=headache|/ˈhed.eɪk/|🤕
+noun|A2||bosh og'rig'i|A pain in your head|I have a terrible headache.|Boshim qattiq og'riyapti.||
+=cough|/kɒf/|😷
+noun|B1||yo'tal|The sound of forcing air out of the throat|He has a bad cough.|Uning qattiq yo'tali bor.||
+verb|B1||yo'talmoq|To force air out of your throat noisily|She coughed all night.|U tun bo'yi yo'taldi.||
+=grass|/ɡrɑːs/|🌿
+noun|A1||o't, maysa|A green plant that covers the ground|The children sat on the grass.|Bolalar maysada o'tirishdi.||
+=stone|/stəʊn/||
+noun|A2||tosh|A hard piece of rock|He threw a stone into the river.|U daryoga tosh otdi.|rock|
+=fire|/faɪər/|🔥
+noun|A1||olov, yong'in|Heat and light from burning|They sat around the fire.|Ular olov atrofida o'tirishdi.|flame|
+=earth|/ɜːθ/|🌍
+noun|A2||Yer (sayyora)|The planet we live on|The Earth goes round the Sun.|Yer Quyosh atrofida aylanadi.|world|
+noun|B1||tuproq, yer|The soil|The farmer dug the earth.|Dehqon yerni kovladi.|soil|
+=air|/eər/|🌬️
+noun|A2||havo|The mixture of gases we breathe|The air is fresh in the mountains.|Tog'larda havo toza.||
+=cloud|/klaʊd/|☁️
+noun|A1||bulut|A white or grey mass in the sky|There wasn't a cloud in the sky.|Osmonda birorta ham bulut yo'q edi.||
+=storm|/stɔːm/|⛈️
+noun|B1||bo'ron, momaqaldiroq|Very bad weather with strong wind or rain|A storm is coming.|Bo'ron yaqinlashyapti.||
+=ice|/aɪs/||
+noun|A1||muz|Frozen water|The lake is covered with ice.|Ko'l muz bilan qoplangan.||
+=desert|/ˈdez.ət/|🏜️
+noun|B1||cho'l|A dry area with little rain|The Kyzylkum is a desert.|Qizilqum — cho'l.||
+=lake|/leɪk/|🏞️
+noun|A2||ko'l|A large area of water surrounded by land|We swam in the lake.|Biz ko'lda cho'milib oldik.||
+=hill|/hɪl/|⛰️
+noun|A2||tepalik, past tog'|A raised area of land, lower than a mountain|The house is on a hill.|Uy tepalikda joylashgan.||
+=sand|/sænd/|🏖️
+noun|A2||qum|Tiny grains of rock on beaches and deserts|The children played in the sand.|Bolalar qumda o'ynashdi.||
+=life|/laɪf/|🌱
+noun|A1||hayot, umr|The state of being alive; the time you live|Life is short.|Hayot qisqa.|existence|death
+noun|B1||turmush tarzi, hayot|The way people live|Life in the city is busy.|Shahar hayoti gavjum.||
+=world|/wɜːld/|🌍
+noun|A1||dunyo, olam|The Earth and everything on it|She wants to travel around the world.|U dunyo bo'ylab sayohat qilmoqchi.|globe|
+=idea|/aɪˈdɪə/|💡
+noun|A1||g'oya, fikr|A thought or plan|That's a good idea!|Bu yaxshi g'oya!|thought, plan|
+=problem|/ˈprɒb.ləm/|❗
+noun|A1||muammo, masala|Something difficult that needs a solution|We have a big problem.|Bizda katta muammo bor.|trouble, difficulty|solution
+=question|/ˈkwes.tʃən/|❓
+noun|A1||savol|A sentence that asks for information|Can I ask you a question?|Sizga savol bersam bo'ladimi?||answer
+noun|B1||masala, muammo|A matter to be discussed|The question is how to pay for it.|Masala — buning uchun qanday to'lash.|issue|
+=reason|/ˈriː.zən/|🤔
+noun|A2||sabab|Why something happens or is done|What is the reason for the delay?|Kechikishning sababi nima?|cause|
+=way|/weɪ/|🛤️
+noun|A1||yo'l|A road or path to a place|Which way is the station?|Vokzal qaysi tomonda?|route, path|
+noun|A2||usul, tarz|A method of doing something|This is the best way to learn.|Bu o'rganishning eng yaxshi usuli.|method|
+=thing|/θɪŋ/|📦
+noun|A1||narsa, buyum|An object or something not named|What is that thing on the table?|Stol ustidagi o'sha narsa nima?|object|
+=place|/pleɪs/|📍
+noun|A1||joy, o'rin|A particular area or position|This is a nice place to live.|Bu yashash uchun yaxshi joy.|location, spot|
+verb|B1||qo'ymoq, joylashtirmoq|To put something in a position|Place the book on the shelf.|Kitobni javonga qo'ying.|put|
+=part|/pɑːt/|🧩
+noun|A2||qism, bo'lak|One of the pieces of something|This is the best part of the film.|Bu filmning eng yaxshi qismi.|piece, section|whole
+=story|/ˈstɔː.ri/|🧙
+noun|A1||hikoya, ertak|A description of events, real or imagined|She told the children a story.|U bolalarga ertak aytib berdi.|tale|
+=word|/wɜːd/|🔤
+noun|A1||so'z|A unit of language with meaning|I don't know this word.|Men bu so'zni bilmayman.||
+=language|/ˈlæŋ.ɡwɪdʒ/|🗣️
+noun|A1||til|A system of words used by people|How many languages do you speak?|Siz nechta tilda gapirasiz?|tongue|
+=age|/eɪdʒ/|🎂
+noun|A1||yosh|How old someone is|What is your age?|Yoshingiz nechada?||
+noun|B1||asr, davr|A period of history|We live in the digital age.|Biz raqamli asrda yashayapmiz.|era|
+=luck|/lʌk/|🍀
+noun|A2||omad, baxt|Good things that happen by chance|Good luck with your exam!|Imtihonda omad!|fortune|
+=dream|/driːm/|💭
+noun|A2||tush, orzu|Images in your mind while sleeping; a wish|I had a strange dream last night.|Kecha g'alati tush ko'rdim.|wish, vision|
+verb|B1||orzu qilmoq, tush ko'rmoq|To imagine or wish for something|She dreams of becoming a doctor.|U shifokor bo'lishni orzu qiladi.|imagine|
+=fear|/fɪər/|😱
+noun|B1||qo'rquv|The feeling of being afraid|He has a fear of heights.|Uning balandlikdan qo'rquvi bor.|fright|courage
+=mistake|/mɪˈsteɪk/|❌
+noun|A2||xato, adashish|Something done wrongly|I made a mistake in the test.|Men testda xato qildim.|error|
+=example|/ɪɡˈzɑːm.pəl/|📎
+noun|A2||misol, namuna|A thing that shows what others are like|Can you give me an example?|Menga bir misol keltira olasizmi?|instance|
+=truth|/truːθ/|✔️
+noun|B1||haqiqat, rost|Something that is true|Tell me the truth.|Menga haqiqatni ayting.||lie
+=rule|/ruːl/|📏
+noun|A2||qoida|An instruction about what you must do|You must follow the rules.|Siz qoidalarga amal qilishingiz kerak.|regulation|
+=law|/lɔː/|⚖️
+noun|B1||qonun|A rule made by a government|It is against the law.|Bu qonunga zid.|regulation|
+=power|/ˈpaʊ.ər/|⚡
+noun|B1||kuch, qudrat|Strength or ability to do something|The wind has great power.|Shamolning kuchi katta.|strength|
+noun|B2||hokimiyat, vakolat|Control over people or a country|The president has a lot of power.|Prezidentning hokimiyati katta.|authority|
+=peace|/piːs/|🕊️
+noun|B1||tinchlik|A situation without war or noise|Everyone wants peace.|Hamma tinchlikni xohlaydi.|calm|war
+=war|/wɔːr/|⚔️
+noun|B1||urush|A fight between countries with armies|The war ended in 1945.|Urush 1945-yilda tugadi.|conflict|peace
+=secret|/ˈsiː.krət/|🤐
+noun|A2||sir|Something known by few people|Can you keep a secret?|Siz sir saqlay olasizmi?||
+adjective|B1||maxfiy|Kept hidden from others|It's a secret plan.|Bu maxfiy reja.|hidden|
+=trouble|/ˈtrʌb.əl/|😟
+noun|B1||tashvish, muammo|Difficulty or problems|I'm in trouble!|Men muammoga duch keldim!|difficulty|
+=difference|/ˈdɪf.ər.əns/|↔️
+noun|A2||farq|The way two things are not the same|What's the difference between these two?|Bu ikkisi o'rtasida qanday farq bor?||similarity
+=history|/ˈhɪs.tər.i/|🏺
+noun|A1||tarix|The study of past events|He teaches history at school.|U maktabda tarix o'qitadi.||
+=science|/ˈsaɪ.əns/|🔬
+noun|A2||fan, ilm|Knowledge about the natural world|She is good at science.|U fanlardan yaxshi o'qiydi.||
+=nature|/ˈneɪ.tʃər/|🌿
+noun|A2||tabiat|Plants, animals and the natural world|I love walking in nature.|Men tabiatda sayr qilishni yaxshi ko'raman.||
+=future|/ˈfjuː.tʃər/|🔮
+noun|A2||kelajak|The time that will come|What are your plans for the future?|Kelajak uchun rejalaringiz qanday?||past
+=past|/pɑːst/|⏪
+noun|A2||o'tmish|The time before now|He doesn't like talking about the past.|U o'tmish haqida gapirishni yoqtirmaydi.|history|future
+=hobby|/ˈhɒb.i/|🎨
+noun|A2||hobbi, qiziqish|An activity you do for pleasure|My hobby is photography.|Mening hobbim — fotosurat.|pastime|
+=sport|/spɔːt/|🏅
+noun|A1||sport|A physical activity done for fun or competition|Football is my favourite sport.|Futbol — mening sevimli sportim.||
+=journey|/ˈdʒɜː.ni/|🧳
+noun|B1||safar, yo'l|The act of travelling to a place|It was a long journey.|Bu uzoq safar edi.|trip|
+=voice|/vɔɪs/|🎙️
+noun|A2||ovoz|The sound you make when you speak|She has a beautiful voice.|Uning ovozi chiroyli.||
+=group|/ɡruːp/|👥
+noun|A2||guruh|A number of people or things together|A group of students waited outside.|Bir guruh talabalar tashqarida kutib turdi.|team|
+=team|/tiːm/|🤼
+noun|A2||jamoa|A group working or playing together|Our team won the match.|Bizning jamoa o'yinda g'alaba qozondi.|squad|
+=class|/klɑːs/|🏫
+noun|A1||sinf|A group of students taught together|There are 25 students in my class.|Mening sinfimda 25 ta o'quvchi bor.||
+noun|A1||dars|A period of teaching|I have a class at nine.|Soat to'qqizda darsim bor.|lesson|
+=lesson|/ˈles.ən/|📘
+noun|A1||dars|A period of learning or teaching|The lesson starts at eight.|Dars soat sakkizda boshlanadi.|class|
+noun|B1||saboq|Something learned from experience|He learned a hard lesson.|U qattiq saboq oldi.||
+=exam|/ɪɡˈzæm/|📝
+noun|A2||imtihon|A formal test of knowledge|She passed her exam.|U imtihondan o'tdi.|test|
+=homework|/ˈhəʊm.wɜːk/|📚
+noun|A1||uy vazifasi|Schoolwork done at home|Have you done your homework?|Uy vazifangizni qildingizmi?||
+=test|/test/|🧪
+noun|A2||test, sinov|A short exam or check|We have a grammar test tomorrow.|Ertaga bizda grammatika testi bor.|quiz|
+verb|B1||sinab ko'rmoq, tekshirmoq|To check how good something is|They tested the new phone.|Ular yangi telefonni sinab ko'rishdi.|try|
+=put|/pʊt/|📥
+verb|A1||qo'ymoq, joylamoq|To place something somewhere|Put the milk in the fridge.|Sutni muzlatgichga qo'ying.|place|take
+=sit|/sɪt/|🪑
+verb|A1||o'tirmoq|To rest on your bottom|Please sit down.|Iltimos, o'tiring.||stand
+=stand|/stænd/|🧍
+verb|A1||turmoq (tik)|To be on your feet|He stood by the door.|U eshik yonida turardi.||sit
+=wake|/weɪk/|⏰
+verb|A2||uyg'onmoq, uyg'otmoq|To stop sleeping|I wake up at six.|Men soat oltida uyg'onaman.||sleep
+=turn|/tɜːn/|↪️
+verb|A2||burilmoq, aylantirmoq|To change direction|Turn left at the corner.|Burchakdan chapga buriling.|rotate|
+noun|B1||navbat|A chance to do something in order|It's your turn.|Sizning navbatingiz.||
+=move|/muːv/|🚚
+verb|A2||qimirlamoq, ko'chmoq|To change position or place|Don't move!|Qimirlamang!|shift|
+verb|A2||ko'chib o'tmoq|To go to live in another place|They moved to Tashkent.|Ular Toshkentga ko'chib o'tishdi.|relocate|
+=stop|/stɒp/|🛑
+verb|A1||to'xtamoq, to'xtatmoq|To end movement or action|The bus stopped at the corner.|Avtobus burchakda to'xtadi.|halt|start
+noun|A1||bekat, to'xtash joyi|A place where a bus or train stops|Get off at the next stop.|Keyingi bekatda tushing.||
+=start|/stɑːt/|▶️
+verb|A1||boshlamoq, boshlanmoq|To begin|The film starts at eight.|Film soat sakkizda boshlanadi.|begin|finish
+=keep|/kiːp/|🗝️
+verb|A2||saqlamoq, olib qolmoq|To have something and not give it away|You can keep the book.|Siz kitobni olib qolishingiz mumkin.|retain|lose
+verb|A2||davom ettirmoq|To continue doing something|Keep going!|Davom eting!|continue|
+=hold|/həʊld/|✊
+verb|A2||ushlab turmoq|To have something in your hands|Hold my bag, please.|Sumkamni ushlab turing, iltimos.|grip|
+=show|/ʃəʊ/|👁️
+verb|A1||ko'rsatmoq|To let someone see something|Show me your photos.|Menga suratlaringizni ko'rsating.|display|hide
+noun|B1||shou, tomosha|A performance or programme|We watched a TV show.|Biz teleko'rsatuv ko'rdik.|programme|
+=tell|/tel/|🗨️
+verb|A1||aytmoq, gapirib bermoq|To give information to someone in words|Tell me your name.|Menga ismingizni ayting.|inform|
+=say|/seɪ/|💬
+verb|A1||demoq, aytmoq|To speak words|What did she say?|U nima dedi?|state|
+=hear|/hɪər/|👂
+verb|A1||eshitmoq|To notice a sound with your ears|I can't hear you.|Men sizni eshitmayapman.||
+=feel|/fiːl/|🤲
+verb|A1||his qilmoq, o'zini his qilmoq|To experience an emotion or sensation|I feel happy today.|Bugun o'zimni xursand his qilyapman.|sense|
+=taste|/teɪst/|👅
+verb|B1||ta'm bilmoq, tatib ko'rmoq|To try the flavour of food|Taste this soup.|Mana bu sho'rvani tatib ko'ring.|try|
+noun|B1||ta'm|The flavour of food|I like the taste of lemon.|Menga limon ta'mi yoqadi.|flavour|
+=touch|/tʌtʃ/|🖐️
+verb|A2||tegmoq, tegib ko'rmoq|To put your hand on something|Don't touch the paint.|Bo'yoqqa tegmang.||
+=pick|/pɪk/|🍎
+verb|A2||terib olmoq|To take fruit or flowers from a plant|We picked apples in the garden.|Biz bog'da olma terdik.|gather|
+verb|B1||tanlamoq|To choose something|Pick a card.|Bitta kartani tanlang.|choose|
+=mean|/miːn/|🔤
+verb|A2||anglatmoq|To have a particular meaning|What does this word mean?|Bu so'z nimani anglatadi?|signify|
+=seem|/siːm/|👀
+verb|B1||ko'rinmoq, tuyulmoq|To appear to be|She seems tired.|U charchagan ko'rinadi.|appear|
+=happen|/ˈhæp.ən/|🎯
+verb|A2||yuz bermoq, sodir bo'lmoq|To take place|What happened to him?|Unga nima bo'ldi?|occur|
+=become|/bɪˈkʌm/|🦋
+verb|A2||bo'lmoq, aylanmoq|To start to be|She became a doctor.|U shifokor bo'ldi.|turn into|
+=return|/rɪˈtɜːn/|↩️
+verb|B1||qaytmoq|To go or come back|He returned home late.|U uyga kech qaytdi.|come back|
+verb|B1||qaytarmoq|To give something back|Please return the book on Friday.|Iltimos, kitobni juma kuni qaytaring.|give back|
+=hurry|/ˈhʌr.i/|🏃
+verb|B1||shoshilmoq|To move or act quickly|Hurry up, we're late!|Shoshiling, kechikyapmiz!|rush|
+=hide|/haɪd/|🙈
+verb|B1||yashirmoq, yashirinmoq|To put something where it can't be seen|The child hid under the bed.|Bola karavot tagiga yashirindi.|conceal|show
+=hit|/hɪt/|🥊
+verb|B1||urmoq|To strike with your hand or an object|He hit the ball hard.|U to'pni kuchli urdi.|strike|
+=pass|/pɑːs/|🎟️
+verb|A2||o'tmoq, o'tib ketmoq|To go past something|The bus passed our house.|Avtobus uyimiz yonidan o'tdi.||
+verb|A2||uzatmoq|To give something to someone|Pass me the salt, please.|Tuzni uzating, iltimos.|hand|
+verb|B1||topshirmoq (imtihon)|To succeed in a test|She passed her driving test.|U haydovchilik imtihonini topshirdi.||fail
+=check|/tʃek/|✅
+verb|B1||tekshirmoq|To make sure something is correct|Please check your answers.|Iltimos, javoblaringizni tekshiring.|verify|
+=count|/kaʊnt/|🔢
+verb|A2||sanamoq|To say numbers in order|Count from one to ten.|Birdan o'ngacha sanang.|number|
+=add|/æd/|➕
+verb|A2||qo'shmoq|To put something together with something else|Add a little salt.|Ozgina tuz qo'shing.||remove
+=mix|/mɪks/|🥣
+verb|B1||aralashtirmoq|To combine things together|Mix the flour and eggs.|Un va tuxumni aralashtiring.|blend|separate
+=fix|/fɪks/|🔨
+verb|B1||tuzatmoq|To repair something|Can you fix my phone?|Telefonimni tuzata olasizmi?|repair|break
+=serve|/sɜːv/|🍽️
+verb|B1||ovqat tortmoq, xizmat ko'rsatmoq|To give food or help to someone|The waiter served us tea.|Ofitsiant bizga choy tortdi.||
+=rent|/rent/|🔑
+verb|B1||ijaraga olmoq, ijaraga bermoq|To pay to use something that belongs to someone else|We rent a flat in the city.|Biz shaharda kvartira ijaraga olamiz.|lease|
+noun|B1||ijara haqi|Money paid to use something|The rent is very high.|Ijara haqi juda baland.||
+=fill|/fɪl/|🫗
+verb|B1||to'ldirmoq|To make something full|Fill the glass with water.|Stakanni suv bilan to'ldiring.||empty
+=pour|/pɔːr/|🫖
+verb|B1||quymoq|To make liquid flow out of a container|She poured tea into the cups.|U piyolalarga choy quydi.||
+=ride|/raɪd/|🐴
+verb|A2||minmoq (ot, velosiped)|To sit on and control a bike or horse|He rides his bike to school.|U maktabga velosipedda boradi.||
+=climb|/klaɪm/|🧗
+verb|A2||chiqmoq, ko'tarilmoq|To go up something|They climbed the mountain.|Ular tog'ga chiqishdi.|ascend|descend
+=drop|/drɒp/|💧
+verb|B1||tushirib yubormoq|To let something fall|Careful, don't drop the glass!|Ehtiyot bo'ling, stakanni tushirib yubormang!||
+=lift|/lɪft/|🏋️
+verb|B1||ko'tarmoq|To raise something to a higher place|He lifted the heavy box.|U og'ir qutini ko'tardi.|raise|lower
+=rise|/raɪz/|🌅
+verb|B1||ko'tarilmoq, oshmoq|To go up|The sun rises in the east.|Quyosh sharqdan chiqadi.|go up|fall
+=marry|/ˈmær.i/|💍
+verb|B1||turmushga chiqmoq, uylanmoq|To become husband or wife|They married in June.|Ular iyunda turmush qurishdi.||divorce
+=die|/daɪ/|🥀
+verb|A2||o'lmoq, vafot etmoq|To stop living|The flowers died in the cold.|Gullar sovuqda nobud bo'ldi.|pass away|live
+=hurt|/hɜːt/|🤕
+verb|A2||og'rimoq, og'ritmoq|To feel or cause pain|My leg hurts.|Oyog'im og'riyapti.|ache|
+=worry|/ˈwʌr.i/|😟
+verb|A2||xavotirlanmoq|To feel anxious about something|Don't worry about it.|Bu haqda xavotir olmang.|fret|
+=thank|/θæŋk/|🙏
+verb|A1||minnatdorchilik bildirmoq|To tell someone you are grateful|I want to thank you for your help.|Yordamingiz uchun sizga minnatdorchilik bildirmoqchiman.||
+=wish|/wɪʃ/|🌠
+verb|B1||tilamoq, orzu qilmoq|To want something to happen|I wish you all the best.|Sizga barcha yaxshiliklarni tilayman.|hope|
+noun|B1||tilak, orzu|A desire for something|Make a wish!|Tilak tiling!||
+=lie|/laɪ/|🛌
+verb|A2||yotmoq|To be in a flat position|The cat lay on the sofa.|Mushuk divanda yotardi.||
+verb|B1||yolg'on gapirmoq|To say something untrue|Don't lie to me.|Menga yolg'on gapirmang.|fib|
+noun|B1||yolg'on|A statement that is not true|That's a lie!|Bu yolg'on!||truth
