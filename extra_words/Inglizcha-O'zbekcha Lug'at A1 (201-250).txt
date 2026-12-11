@@ -1,0 +1,136 @@
+=date|/deɪt/|📅
+noun|A1||sana|A particular day of the month or year|What is the date today?|Bugun sana necha?||
+noun|A1||uchrashuv|A romantic meeting with someone|He took her out on a romantic date.|U uni romantik uchrashuvga taklif qildi.|appointment|
+noun|A2||xurmo (meva)|A sweet brown sticky fruit|Dates grow on palm trees in hot countries.|Xurmo issiq mamlakatlarda palma daraxtlarida o'sadi.||
+>up to date||zamonaviy, eng so'nggi|We keep our software up to date.|Biz dasturiy ta'minotimizni eng so'nggi holatda saqlaymiz.
+=daughter|/ˈdɔːtə(r)/|👧
+noun|A1||qiz (farzand)|A female child|Their youngest daughter is five years old.|Ularning eng kichik qizi besh yoshda.||son
+=day|/deɪ/|☀️
+noun|A1||kun|A period of 24 hours|There are seven days in a week.|Bir haftada yetti kun bor.||night
+>call it a day||ishni tugatmoq|We have done enough work, let's call it a day.|Yetarlicha ish qildik, keling, bugunga tugatamiz.
+=dear|/dɪə(r)/|💌
+adjective|A1||aziz, qadrli|Used at the beginning of a letter before the name|Dear Mom, I miss you very much.|Aziz onajon, sizni juda sog'indim.|beloved, precious|
+adjective|A2||qimmat|Expensive|Everything in that shop is too dear.|O'sha do'kondagi hamma narsa juda qimmat.|expensive|cheap
+=December|/dɪˈsembə(r)/|❄️
+noun|A1||dekabr|The twelfth and last month of the year|It often snows in December.|Dekabrda tez-tez qor yog'adi.||
+=decide|/dɪˈsaɪd/|🤔
+verb|A1||qaror qilmoq|To choose something after thinking about the possibilities|We decided to go to Samarkand by train.|Biz Samarqandga poyezdda borishga qaror qildik.|choose, determine|hesitate
+=delicious|/dɪˈlɪʃəs/|😋
+adjective|A1||mazali, shirin|Having a very pleasant taste or smell|This homemade plov is really delicious.|Uyda tayyorlangan bu palov juda mazali.|tasty, yummy|tasteless, disgusting
+=describe|/dɪˈskraɪb/|📝
+verb|A1||tasvirlamoq, ta'riflamoq|To say or write what someone or something is like|Can you describe the man you saw?|Ko'rgan odamingizni tasvirlab bera olasizmi?|explain, depict|
+=description|/dɪˈskrɪpʃn/|📄
+noun|A1||ta'rif, tasvir|A statement that tells you what something or someone is like|She gave a clear description of the house.|U uyning aniq ta'rifini berdi.|account, explanation|
+=design|/dɪˈzaɪn/|📐
+noun|A1||dizayn, loyiha, naqsh|The way something is planned and made|I really like the modern design of this phone.|Menga bu telefonning zamonaviy dizayni juda yoqadi.|pattern, plan|
+verb|A1||loyihalamoq, yaratmoq|To plan and make drawings of how something will be built|She designs beautiful traditional dresses.|U chiroyli milliy liboslar dizaynini yaratadi.|plan, create|
+=desk|/desk/|🖥️
+noun|A1||yozuv stoli, parta|A table that you sit at to write or work|There is a lamp and a computer on my desk.|Yozuv stolim ustida chiroq va kompyuter bor.|table|
+=detail|/ˈdiːteɪl/|🔍
+noun|A1||tafsilot, detal|A single small fact or piece of information|Tell me every detail of your trip.|Menga sayohatingizning har bir tafsilotini aytib bering.|particular, fact|
+>in detail||batafsil|We will discuss the plan in detail tomorrow.|Rejani ertaga batafsil muhokama qilamiz.
+=dialogue|/ˈdaɪəlɒɡ/|🗣️
+noun|A1||dialog, suhbat|A conversation between two or more people|Read the short dialogue and answer the questions.|Qisqa dialogni o'qing va savollarga javob bering.|conversation, talk|monologue
+=dictionary|/ˈdɪkʃənri/|📖
+noun|A1||lug'at|A book or website that gives the meanings of words|Look up new words in an English dictionary.|Yangi so'zlarni inglizcha lug'atdan qidirib toping.|lexicon|
+=die|/daɪ/|🥀
+verb|A1||vafot etmoq, o'lmoq|To stop living|Flowers will die without water and sunlight.|Gullar suv va quyosh nurisiz nobud bo'ladi.|perish, pass away|live, survive
+>die out||yo'qolib ketmoq, qirilib ketmoq|Many rare animals are in danger of dying out.|Ko'plab noyob hayvonlar yo'qolib ketish xavfi ostida.
+=diet|/ˈdaɪət/|🥗
+noun|A1||parhez, ovqatlanish tartibi|The food and drink that a person or animal usually consumes|A healthy diet includes plenty of vegetables.|Sog'lom ovqatlanish tartibi ko'p sabzavotlarni o'z ichiga oladi.|nutrition|
+>go on a diet||parhez tutmoq|He decided to go on a diet to lose weight.|U vazn yo'qotish uchun parhez tutishga qaror qildi.
+=difference|/ˈdɪfrəns/|↔️
+noun|A1||farq, tafovut|The way in which two people or things are not the same|What is the difference between these two words?|Bu ikki so'z o'rtasida qanday farq bor?|distinction, contrast|similarity
+>make a difference||ijobiy ta'sir ko'rsatmoq, o'zgarish qilmoq|Even a small donation can make a big difference.|Hatto kichik xayriya ham katta o'zgarish qilishi mumkin.
+=different|/ˈdɪfrənt/|🎭
+adjective|A1||boshqacha, turli, har xil|Not the same|They wear different colours every day.|Ular har kuni har xil rangdagi kiyim kiyishadi.|distinct, diverse|same, similar
+=difficult|/ˈdɪfɪkəlt/|😓
+adjective|A1||qiyin, murakkab|Not easy to do or understand|This math problem is too difficult for me.|Bu matematika masalasi men uchun juda qiyin.|hard, tough|easy, simple
+=dinner|/ˈdɪnə(r)/|🍽️
+noun|A1||kechki ovqat|The main meal of the day, usually eaten in the evening|We usually have dinner at seven o'clock.|Biz odatda soat yettida kechki ovqat yeymiz.|supper|breakfast
+=dirty|/ˈdɜːti/|💩
+adjective|A1||kir, iflos|Not clean|Take off your dirty shoes before coming inside.|Ichkariga kirishdan oldin kir poyabzalingizni yeching.|filthy, messy|clean, spotless
+=discuss|/dɪˈskʌs/|💬
+verb|A1||muhokama qilmoq|To talk about a subject with someone|Let's discuss this problem at the meeting.|Keling, bu muammoni yig'ilishda muhokama qilamiz.|debate, talk over|
+=dish|/dɪʃ/|🍲
+noun|A1||taom|Food prepared in a particular way as part of a meal|Plov is the most famous Uzbek dish.|Palov eng mashhur o'zbek taomidir.|meal|
+noun|A1||idish, tarelka|A flat container for serving food|Please put the fruit on a large dish.|Iltimos, mevalarni katta idishga soling.|plate, bowl|
+>do the dishes||idishlarni yuvmoq|It's my turn to do the dishes tonight.|Bugun kechqurun idishlarni yuvish mening navbatim.
+=do|/duː/|🛠️
+verb|A1||qilmoq, bajarmoq|To perform an action or activity|I always do my homework in the evening.|Men uy vazifamni har doim kechqurun bajaraman.|perform, execute|
+>do without||...siz amallamoq, ...siz kun ko'rmoq|We cannot do without clean water.|Biz toza suvsiz yashay olmaymiz.
+=doctor|/ˈdɒktə(r)/|🩺
+noun|A1||shifokor|A person whose job is to treat people who are ill or injured|You should see a doctor about that cough.|O'sha yo'tal bo'yicha shifokorga ko'rinishingiz kerak.|physician|patient
+=dog|/dɒɡ/|🐕
+noun|A1||it|A common animal with four legs kept as a pet or for work|Our dog barks whenever someone comes to the door.|Eshikka kimdir kelsa, itimiz har doim huradi.|hound, puppy|
+>rain cats and dogs||chelaklab yomg'ir yog'moq|Take an umbrella, it's raining cats and dogs outside.|Soyabon ol, tashqarida chelaklab yomg'ir yog'yapti.
+=dollar|/ˈdɒlə(r)/|💵
+noun|A1||dollar|The unit of money used in the US, Canada, Australia, and other countries|This shirt costs twenty dollars.|Bu ko'ylak yigirma dollar turadi.||
+=door|/dɔː(r)/|🚪
+noun|A1||eshik|A flat piece of wood or glass that opens and closes an entrance|Please knock on the door before entering.|Kirishdan oldin iltimos eshikni taqillating.|entrance, gate|
+>next door||qo'shni xonada yoki uyda|Our new neighbours live right next door.|Yangi qo'shnilarimiz shundoqqina yonimizdagi uyda yashaydilar.
+=down|/daʊn/|👇
+adverb|A1||pastga|Towards or in a lower place|Please sit down and relax.|Iltimos, pastga o'tiring va dam oling.|downward|up
+preposition|A1||bo'ylab, pastga|From a higher to a lower point of something|She walked carefully down the stairs.|U zinadan ehtiyotkorlik bilan pastga tushdi.||up
+>ups and downs||past-balandliklar, yaxshi-yomon kunlar|Every life has its ups and downs.|Har bir hayotda yaxshi va yomon kunlar bo'ladi.
+=downstairs|/ˌdaʊnˈsteəz/|🪜
+adverb|A1||pastki qavatga, pastki qavatda|To or on a lower floor of a building|Go downstairs and open the front door.|Pastki qavatga tushib, kirish eshigini och.|below|upstairs
+adjective|A1||pastki qavatdagi|Located on a lower floor|The downstairs bathroom is very small.|Pastki qavatdagi yuvinish xonasi juda kichik.||upstairs
+=draw|/drɔː/|✏️
+verb|A1||chizmoq (rasm)|To make a picture using a pencil or pen|My daughter loves to draw animals.|Qizim hayvonlarning rasmini chizishni yaxshi ko'radi.|sketch, illustrate|
+verb|B1||tortmoq, sug'urmoq|To pull something gently|She drew the curtains to let the light in.|U yorug'lik tushishi uchun pardalarni tortdi.|pull|push
+>draw a conclusion||xulosa chiqarmoq|It is too early to draw a conclusion.|Xulosa chiqarishga hali juda erta.
+=dress|/dres/|👗
+noun|A1||ko'ylak (ayollar kiyimi)|A piece of clothing for a woman or girl that covers the body and legs|She wore a red dress to the party.|U bazmga qizil ko'ylak kiyib bordi.|gown, frock|
+verb|A1||kiyinmoq, kiyintirmoq|To put clothes on yourself or someone else|Get dressed quickly, or we'll be late.|Tezroq kiyin, aks holda kech qolamiz.|clothe|undress
+=drink|/drɪŋk/|🥤
+noun|A1||ichimlik|A liquid that you can swallow|Would you like a cold drink?|Sovuq ichimlik xohlaysizmi?|beverage|food
+verb|A1||ichmoq|To take liquid into your mouth and swallow it|You should drink plenty of water every day.|Har kuni ko'p suv ichishingiz kerak.|sip, gulp|eat
+=drive|/draɪv/|🚗
+verb|A1||haydamoq (mashina)|To operate and control a vehicle|Can you drive a car?|Mashina hayday olasizmi?|steer, operate|
+noun|A2||sayohat (mashinada)|A journey in a car|It is a two-hour drive from here to the mountains.|Bu yerdan tog'largacha mashinada ikki soatlik yo'l.|ride, journey|
+>drive someone crazy||kimnidir aqldan ozdirmoq, jonga tegmoq|That loud music is driving me crazy!|O'sha baland musiqa jonimga tegib ketdi!
+=driver|/ˈdraɪvə(r)/|🚕
+noun|A1||haydovchi|Someone who drives a vehicle|The taxi driver knew the shortest way.|Taksi haydovchisi eng qisqa yo'lni bilar edi.|chauffeur|passenger
+=during|/ˈdjʊərɪŋ/|⏳
+preposition|A1||davomida, mobaynida|All through a period of time|Please do not use your phone during the lesson.|Iltimos, dars davomida telefoningizdan foydalanmang.|throughout, amid|
+=DVD|/ˌdiː viː ˈdiː/|📀
+noun|A1||DVD disk|A disc on which films or music are recorded|We watched a classic film on DVD last night.|Kecha kechqurun DVD diskda klassik film ko'rdik.|disc|
+=each|/iːtʃ/|1️⃣
+determiner|A1||har bir|Every single one of two or more things or people|Each student has a personal laptop.|Har bir talabaning shaxsiy noutbuki bor.|every|
+pronoun|A1||har biri|Every one individually|The tickets cost ten dollars each.|Chiptalarning har biri o'n dollar turadi.||
+>each other||bir-birini, bir-biriga|Good friends always help each other.|Yaxshi do'stlar har doim bir-biriga yordam beradilar.
+=ear|/ɪə(r)/|👂
+noun|A1||quloq|One of the two organs on your head that you hear with|Rabbits have very long ears.|Quyonlarning quloqlari juda uzun bo'ladi.||
+>all ears||diqqat bilan tinglamoq|Tell me your story, I'm all ears.|Hikoyangni aytib ber, diqqat bilan tinglayapman.
+=early|/ˈɜːli/|🌅
+adjective|A1||erta, barvaqt|Near the beginning of a period of time|We caught the early morning train.|Biz erta tonggi poyezdga ulgurdik.|initial|late
+adverb|A1||erta, vaqtli|Before the usual or expected time|I always wake up early on weekdays.|Men ish kunlari har doim erta uyg'onaman.|soon|late
+=east|/iːst/|🧭
+noun|A1||sharq|The direction from which the sun rises|The sun rises in the east.|Quyosh sharqdan chiqadi.||west
+adjective|A1||sharqiy|In or towards the east|They live on the east coast of the country.|Ular mamlakatning sharqiy sohilida yashaydilar.|eastern|west
+adverb|A1||sharqqa tomon|Towards the east|Drive east for about ten miles.|Sharqqa tomon taxminan o'n mil yuring.|eastward|west
+=easy|/ˈiːzi/|👌
+adjective|A1||oson, yengil|Not difficult to do or understand|The English exam was very easy.|Ingliz tili imtihoni juda oson bo'ldi.|simple, effortless|difficult, hard
+>take it easy||xotirjam bo'lmoq, dam olmoq|Take it easy and don't worry too much.|Xotirjam bo'l va unchalik ko'p xavotir olma.
+=eat|/iːt/|🍴
+verb|A1||yemoq, ovqatlanmoq|To put food into your mouth, chew it, and swallow it|We usually eat dinner together as a family.|Biz odatda oilaviy birga kechki ovqat yeymiz.|consume, dine|starve, fast
+>eat out||restoran yoki kafeda ovqatlanmoq|We like to eat out on Friday evenings.|Biz juma oqshomlarida restoranda ovqatlanishni yoqtiramiz.
+=egg|/eɡ/|🥚
+noun|A1||tuxum|An oval object laid by a female bird, often eaten as food|I had two boiled eggs for breakfast.|Nonushtaga ikkita qaynatilgan tuxum yedim.||
+=eight|/eɪt/|8️⃣
+number|A1||sakkiz|The number 8|She works eight hours a day.|U kuniga sakkiz soat ishlaydi.||
+=eighteen|/ˌeɪˈtiːn/|🔞
+number|A1||o'n sakkiz|The number 18|In many countries, you can drive at eighteen.|Ko'p mamlakatlarda o'n sakkiz yoshda mashina haydash mumkin.||
+=eighty|/ˈeɪti/|8️⃣
+number|A1||sakson|The number 80|My grandfather is eighty years old.|Bobom sakson yoshda.||
+=elephant|/ˈelɪfənt/|🐘
+noun|A1||fil|A very large grey animal with a long trunk|An elephant never forgets.|Fil hech qachon unutmaydi.||
+=eleven|/ɪˈlevn/|🕚
+number|A1||o'n bir|The number 11|A football team has eleven players.|Futbol jamoasida o'n bir nafar o'yinchi bo'ladi.||
+=else|/els/|➕
+adverb|A1||yana, boshqa|In addition; besides|Would you like anything else?|Yana biror narsa xohlaysizmi?|more, besides|
+>or else||aks holda|Hurry up, or else we will miss the bus.|Shoshil, aks holda avtobusga kech qolamiz.
+=email|/ˈiːmeɪl/|📧
+noun|A1||elektron pochta, xat|Messages sent electronically between computers|I sent you an email this morning.|Bugun ertalab sizga elektron xat yubordim.|message|
+verb|A1||elektron xat yubormoq|To send a message by email|Please email me the document today.|Iltimos, hujjatni menga bugun elektron pochta orqali yuboring.|send|

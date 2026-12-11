@@ -1,0 +1,141 @@
+=a|/ə/|1️⃣
+indefinite article|A1||bir, bitta|Used before singular countable nouns|I have a cat.|Mening bitta mushugim bor.|one|
+=about|/əˈbaʊt/|💬
+preposition|A1||haqida, to'g'risida|On the subject of|Tell me about your day.|Menga kuning haqida gapirib ber.|concerning, regarding|
+adverb|A1||taxminan, deyarli|Approximately|It is about five o'clock.|Soat taxminan besh bo'ldi.|approximately, around|
+>how about||...ga nima deysiz|How about a cup of tea?|Bir piyola choyga nima deysiz?
+=above|/əˈbʌv/|⬆️
+preposition|A1||ustida, yuqorisida|In a higher position than|The lamp is above the table.|Chiroq stolning ustida.|over|below, under
+adverb|A1||yuqorida|In a higher place|See the text above.|Yuqoridagi matnga qarang.|overhead|below
+=across|/əˈkrɒs/|↔️
+preposition|A1||narigi tomoniga, kesib|From one side to the other|He walked across the street.|U ko'chani kesib o'tdi.|over|
+adverb|A1||narigi tomonda|On the other side|She lives just across.|U shundoqqina narigi tomonda yashaydi.|opposite|
+>come across||duch kelmoq, tasodifan topmoq|I came across an old photo.|Men eski rasmga duch keldim.
+=action|/ˈækʃn/|🎬
+noun|A1||harakat, amal|The process of doing something|We must take action now.|Biz hozir harakat qilishimiz kerak.|deed, act|inaction
+noun|A2||jang, voqea|Exciting events in a film or story|I love action movies.|Men jangari filmlarni yaxshi ko'raman.|adventure|
+>out of action||ishdan chiqqan|The lift is out of action today.|Bugun lift ishlamayapti.
+=activity|/ækˈtɪvəti/|🏃
+noun|A1||faoliyat, mashg'ulot|Something that you do for interest or pleasure|Swimming is my favorite activity.|Suzish mening sevimli mashg'ulotim.|pastime, hobby|inactivity
+=actor|/ˈæktə(r)/|🎭
+noun|A1||aktyor|A person who performs in plays or films|He is a famous actor.|U mashhur aktyor.|performer|
+=actress|/ˈæktrəs/|👩‍🎤
+noun|A1||aktrisa|A female actor|She is a talented actress.|U iste'dodli aktrisa.|performer|
+=add|/æd/|➕
+verb|A1||qo'shmoq|To put something with something else|Add some salt to the soup.|Sho'rvaga biroz tuz qo'shing.|include, attach|remove, subtract
+verb|A2||qo'shimcha qilmoq|To say something more|"I'm ready," she added.|"Men tayyorman," deb qo'shimcha qildi u.|continue|
+>add up||to'g'ri kelmoq, mantiqan mos tushmoq|His story doesn't add up.|Uning gapi mantiqqa to'g'ri kelmayapti.
+=address|/əˈdres/|🏠
+noun|A1||manzil|Details of where someone lives or works|What is your home address?|Uy manzilingiz qayerda?|location|
+verb|B2|[formal]|murojaat qilmoq|To speak or write to someone|He addressed the crowd.|U olomonga murojaat qildi.|speak to|
+=adult|/ˈædʌlt/|🧑
+noun|A1||katta yoshli odam, balog'atga yetgan kishi|A fully grown person|Tickets are ten dollars for adults.|Kattalar uchun chipta o'n dollar.|grown-up|child
+adjective|A1||katta yoshli, voyaga yetgan|Fully grown|An adult lion is very strong.|Voyaga yetgan sher juda kuchli.|mature|young
+=advice|/ədˈvaɪs/|💡
+noun|A1||maslahat|An opinion or suggestion about what to do|Thank you for your good advice.|Yaxshi maslahatingiz uchun rahmat.|guidance, tip|
+=afraid|/əˈfreɪd/|😨
+adjective|A1||qo'rqqan, cho'chigan|Feeling fear|Don't be afraid of the dog.|Itdan qo'rqma.|scared, frightened|brave, fearless
+>I'm afraid||afsuski|I'm afraid I can't help you.|Afsuski, sizga yordam bera olmayman.
+=after|/ˈɑːftə(r)/|⏭️
+preposition|A1||keyin, so'ng|Later than something|Let's meet after lunch.|Tushlikdan keyin uchrashaylik.|following|before
+conjunction|A1||...dan keyin|Following the time when|I went home after the film ended.|Film tugaganidan keyin uyga ketdim.||before
+adverb|A1||keyinroq|Later in time|They arrived soon after.|Ular ko'p o'tmay yetib kelishdi.|afterwards|before
+>after all||axir, har holda|You should go; after all, she is your friend.|Borishing kerak, axir u sening do'sting.
+=afternoon|/ˌɑːftəˈnuːn/|🌤️
+noun|A1||peshin, tushdan keyingi vaqt|The time from noon until evening|Good afternoon, everyone!|Xayrli kun, hammaga!||morning
+=again|/əˈɡen/|🔄
+adverb|A1||yana, qaytadan|One more time|Please say that again.|Iltimos, buni yana bir bor ayting.|once more|
+>time and again||qayta-qayta, ko'p marta|I told him time and again to be careful.|Men unga ehtiyot bo'lishni qayta-qayta aytdim.
+=age|/eɪdʒ/|🎂
+noun|A1||yosh|The number of years someone has lived|What is your age?|Yoshingiz nechada?||
+noun|B1||davr, asr|A particular period of history|We live in the digital age.|Biz raqamli asrda yashayapmiz.|era, period|
+>act your age||yoshiga mos ish tutmoq|Stop crying and act your age!|Yig'lashni bas qil va yoshingga mos ish tut!
+=ago|/əˈɡəʊ/|⏪
+adverb|A1||avval, oldin|In the past from now|She left two hours ago.|U ikki soat oldin ketdi.|previously|
+=agree|/əˈɡriː/|🤝
+verb|A1||rozi bo'lmoq, fikriga qo'shilmoq|To have the same opinion|I completely agree with you.|Men sizning fikringizga to'liq qo'shilaman.|consent, concur|disagree
+verb|A2||kelishmoq|To say yes to something|They agreed to meet on Monday.|Ular dushanba kuni uchrashishga kelishib olishdi.|accept|refuse
+=air|/eə(r)/|🌬️
+noun|A1||havo|The mixture of gases we breathe|Let's go outside for some fresh air.|Toza havo olish uchun tashqariga chiqaylik.|atmosphere|
+>by air||samolyotda, havo yo'li orqali|We traveled to London by air.|Biz Londonga havo yo'li orqali sayohat qildik.
+=airport|/ˈeəpɔːt/|✈️
+noun|A1||aeroport|A place where planes land and take off|We arrived at the airport early.|Biz aeroportga ertaroq yetib keldik.||
+=all|/ɔːl/|🌐
+determiner|A1||hamma, barcha|The whole number or amount|All students must pass the test.|Barcha talabalar testdan o'tishi kerak.|every|none
+pronoun|A1||hammasi, barchasi|Everything or everyone|That is all I know.|Men bilgan narsa shu hammasi.|everything|nothing
+adverb|A1||butunlay, tamoman|Completely|She was dressed all in white.|U boshdan-oyoq oq kiyingan edi.|completely, entirely|partially
+>all in all||umuman olganda|All in all, it was a great trip.|Umuman olganda, bu ajoyib sayohat bo'ldi.
+=also|/ˈɔːlsəʊ/|➕
+adverb|A1||ham, shuningdek|In addition|She speaks English and also French.|U ingliz va shuningdek fransuz tilida gapiradi.|too, as well|
+=always|/ˈɔːlweɪz/|♾️
+adverb|A1||doimo, har doim|At all times|He is always late for work.|U ishga har doim kech qoladi.|forever, constantly|never
+=amazing|/əˈmeɪzɪŋ/|🤩
+adjective|A1||ajoyib, hayratlanarli|Very surprising or very good|The view from the mountain is amazing.|Tog'dan ko'rinish hayratlanarli darajada ajoyib.|wonderful, fantastic|ordinary, boring
+=and|/ənd/|🔗
+conjunction|A1||va, hamda|Used to join words or sentences|Tom and Jerry are famous characters.|Tom va Jerri mashhur qahramonlardir.|plus|
+=angry|/ˈæŋɡri/|😠
+adjective|A1||jahli chiqqan, g'azablangan|Having a strong feeling of displeasure|My father was angry with me.|Otamning mendan jahli chiqdi.|mad, furious|calm, happy
+=animal|/ˈænɪml/|🐾
+noun|A1||hayvon|A living creature that is not a plant or human|The lion is a wild animal.|Sher yovvoyi hayvondir.|creature, beast|
+=another|/əˈnʌðə(r)/|2️⃣
+determiner|A1||boshqa, yana bir|One more; a different one|Would you like another cup of coffee?|Yana bir finjon qahva xohlaysizmi?|one more|
+pronoun|A1||boshqasi, yana biri|An additional or different person or thing|This pen is broken; give me another.|Bu ruchka singan, menga boshqasini bering.||
+=answer|/ˈɑːnsə(r)/|🗣️
+noun|A1||javob|Something you say or write when asked a question|I don't know the answer.|Men javobni bilmayman.|reply, response|question
+verb|A1||javob bermoq|To say or write something as a reply|Please answer my question.|Iltimos, savolimga javob bering.|reply, respond|ask
+=any|/ˈeni/|❓
+determiner|A1||biror, hech qanday|Some, or even the smallest amount|Do you have any questions?|Sizda biror savol bormi?|some|no
+pronoun|A1||birortasi, hech biri|Any amount or number|I wanted some milk, but there wasn't any.|Men biroz sut xohlagan edim, lekin umuman yo'q ekan.||
+>at any rate||har holda, nima bo'lganda ham|At any rate, we must try our best.|Nima bo'lganda ham, qo'limizdan kelganini qilishimiz kerak.
+=anyone|/ˈeniwʌn/|👤
+pronoun|A1||kimdir, hech kim|Any person|Is anyone at home?|Uyda kimdir bormi?|anybody|no one
+=anything|/ˈeniθɪŋ/|📦
+pronoun|A1||biror narsa, hech narsa|Any thing, event, or situation|I didn't buy anything at the shop.|Men do'kondan hech narsa sotib olmadim.||nothing
+>anything but||aslo, sira ham emas|The test was anything but easy.|Test aslo oson emas edi.
+=apartment|/əˈpɑːtmənt/|🏢
+noun|A1||kvartira, xonadon|A set of rooms for living in|They live in a small apartment.|Ular kichik kvartirada yashaydilar.|flat|
+=apple|/ˈæpl/|🍎
+noun|A1||olma|A round fruit with red, yellow, or green skin|She eats an apple every morning.|U har kuni ertalab bitta olma yeydi.||
+=April|/ˈeɪprəl/|📅
+noun|A1||aprel|The fourth month of the year|My birthday is in April.|Mening tug'ilgan kunim aprelda.||
+=area|/ˈeəriə/|🗺️
+noun|A1||hudud, maydon|A particular part of a place, town, or country|This is a very quiet area.|Bu juda tinch hudud.|region, zone|
+noun|B1||soha, yo'nalish|A subject or activity|He is an expert in this area.|U bu sohada mutaxassis.|field|
+=arm|/ɑːm/|💪
+noun|A1||qo'l|The part of the body between the shoulder and hand|He broke his right arm.|U o'ng qo'lini sindirib oldi.||
+verb|B2||qurollantirmoq|To provide weapons|The soldiers were armed with rifles.|Askarlar miltiqlar bilan qurollangan edi.|equip|disarm
+>arm in arm||qo'ltiqlashib|They walked down the street arm in arm.|Ular ko'chada qo'ltiqlashib ketishardi.
+=around|/əˈraʊnd/|🔄
+preposition|A1||atrofida|On all sides of something|The earth moves around the sun.|Yer quyosh atrofida aylanadi.|round|
+adverb|A1||atrofda, taxminan|In a circle; approximately|Look around and tell me what you see.|Atrofga qara va nima ko'rayotganingni ayt.|about|
+>around the clock||kecha-yu kunduz, tinimsiz|Doctors worked around the clock.|Shifokorlar kecha-yu kunduz ishlashdi.
+=arrive|/əˈraɪv/|🛬
+verb|A1||yetib kelmoq|To reach a place|The train will arrive at six.|Poyezd soat oltida yetib keladi.|reach, come|depart, leave
+=art|/ɑːt/|🎨
+noun|A1||san'at|The creation of beautiful things like paintings|She is studying modern art.|U zamonaviy san'atni o'rganmoqda.||
+=article|/ˈɑːtɪkl/|📰
+noun|A1||maqola|A piece of writing in a newspaper or magazine|I read an interesting article today.|Men bugun qiziqarli maqola o'qidim.|story, report|
+noun|B1||artikl (grammatika)|A word used before a noun, like a, an, or the|"The" is a definite article.|"The" aniq artikldir.||
+=artist|/ˈɑːtɪst/|👩‍🎨
+noun|A1||rassom, san'atkor|Someone who creates art, especially paintings|Picasso was a great artist.|Pikasso buyuk rassom bo'lgan.|painter|
+=as|/əz/|⚖️
+preposition|A1||sifatida|In the role or function of|He works as a teacher.|U o'qituvchi sifatida ishlaydi.||
+conjunction|A1||...dek, paytida|While; in the same way|Do as I say.|Men aytganimdek qil.|while, like|
+adverb|A1||bir xil darajada|Used in comparisons|She is as tall as her brother.|U akasi bilan teng bo'yli.|equally|
+>as a matter of fact||aslida, to'g'risini aytganda|As a matter of fact, I know him well.|Aslida, men uni yaxshi bilaman.
+=ask|/ɑːsk/|🙋
+verb|A1||so'ramoq|To say a question to get information|May I ask you a question?|Sizga bitta savol bersam maylimi?|inquire|answer
+verb|A1||iltimos qilmoq|To request someone to do something|Ask him to call me.|Undan menga qo'ng'iroq qilishini iltimos qil.|request|
+>ask for trouble||o'ziga muammo orttirmoq|Driving so fast is just asking for trouble.|Bunchalik tez haydash shunchaki o'ziga muammo orttirishdir.
+=at|/ət/|📍
+preposition|A1||da, ga (joy va vaqt)|Used to show a specific place or time|Meet me at the station at noon.|Men bilan tushda vokzalda uchrash.||
+>at least||kamida, hech bo'lmaganda|It will take at least two hours.|Bu kamida ikki soat vaqt oladi.
+=August|/ˈɔːɡəst/|📅
+noun|A1||avgust|The eighth month of the year|School holidays end in August.|Maktab ta'tillari avgustda tugaydi.||
+=aunt|/ɑːnt/|👩
+noun|A1||xola, amma|The sister of your father or mother|My aunt lives in Tashkent.|Mening xolam Toshkentda yashaydi.||uncle
+=autumn|/ˈɔːtəm/|🍂
+noun|A1||kuz|The season between summer and winter|Leaves fall from trees in autumn.|Kuzda daraxtlardan barglar to'kiladi.|fall|spring
+=away|/əˈweɪ/|🏃‍♂️
+adverb|A1||nariga, uzoqqa|To or at a distance from a place|Please go away!|Iltimos, nariga keting!|off, apart|here, near
+>right away||darhol, hoziroq|I will do it right away.|Men buni hoziroq bajaraman.

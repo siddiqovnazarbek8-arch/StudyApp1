@@ -1,0 +1,119 @@
+=boy|/bɔɪ/|👦
+noun|A1||o'g'il bola|A male child or young man|The little boy is playing with a ball.|Kichkina o'g'il bola koptok o'ynayapti.|lad, youth|girl
+=boyfriend|/ˈbɔɪfrend/|💑
+noun|A1||yigit, sevgili (yigit)|A man or boy that someone is having a romantic relationship with|She is going to the cinema with her boyfriend.|U yigiti bilan kinoteatrga ketyapti.|partner|girlfriend
+=bread|/bred/|🍞
+noun|A1||non|A food made from flour, water, and yeast|I eat fresh bread with butter for breakfast.|Men nonushtaga sariyog' bilan yangi non yeyman.|loaf|
+>bread and butter||tirikchilik manbai, asosiy daromad|Teaching is my bread and butter.|O'qituvchilik mening asosiy tirikchilik manbaim.
+=break|/breɪk/|💔
+verb|A1||sindirmoq, sinmoq|To separate into two or more pieces|Be careful not to break that glass.|O'sha stakanni sindirib qo'ymaslik uchun ehtiyot bo'l.|shatter, smash|fix, mend, repair
+noun|A1||tanaffus|A short period of rest between work or lessons|Let's take a ten-minute break.|Keling, o'n daqiqalik tanaffus qilamiz.|rest, pause|
+>break the ice||noqulaylikni yo'qotmoq, suhbat boshlamoq|He told a joke to break the ice.|U noqulay sukunatni buzish uchun hazil aytdi.
+=breakfast|/ˈbrekfəst/|🍳
+noun|A1||nonushta|The first meal of the day|What do you usually have for breakfast?|Odatda nonushtaga nima yeysiz?||dinner, supper
+=bring|/brɪŋ/|🤲
+verb|A1||olib kelmoq|To take or carry someone or something to a place|Please bring me a glass of water.|Iltimos, menga bir stakan suv olib keling.|fetch, carry|take
+>bring up||tarbiyalamoq; mavzu ochmoq|She brought up three children on her own.|U uchta bolani yolg'iz o'zi tarbiyaladi.
+=brother|/ˈbrʌðə(r)/|👦
+noun|A1||aka, uka|A boy or man who has the same parents as you|My older brother lives in Samarkand.|Mening akam Samarqandda yashaydi.|sibling|sister
+=brown|/braʊn/|🤎
+adjective|A1||jigarrang|Having the color of earth or wood|He has dark brown eyes.|Uning ko'zlari to'q jigarrang.||
+noun|A1||jigarrang (rang)|The color of chocolate or soil|Brown is a warm autumn color.|Jigarrang kuzning iliq rangidir.||
+=build|/bɪld/|🏗️
+verb|A1||qurmoq|To make something by putting parts together|They are building a new school here.|Ular bu yerda yangi maktab qurishmoqda.|construct, erect|demolish, destroy
+=building|/ˈbɪldɪŋ/|🏢
+noun|A1||bino, inshoot|A structure with walls and a roof|That tall building is a modern hotel.|Anavi baland bino zamonaviy mehmonxona.|structure, edifice|
+=bus|/bʌs/|🚌
+noun|A1||avtobus|A large road vehicle that carries passengers|I go to work by bus every morning.|Men har kuni ertalab ishga avtobusda boraman.|coach|
+>miss the bus||imkoniyatni qo'ldan boy bermoq|If you don't apply today, you'll miss the bus.|Agar bugun ariza bermasang, imkoniyatni qo'ldan boy berasan.
+=business|/ˈbɪznəs/|💼
+noun|A1||biznes, tadbirkorlik|The activity of making, buying, or selling goods or services|She wants to start her own business.|U o'z biznesini boshlamoqchi.|commerce, trade|
+noun|A2||ish, yumush|Work that is part of your job|He is in London on business.|U Londonda ish safari bilan yuribdi.|affair, matter|
+>mind your own business||o'z ishing bilan shug'ullan|Don't ask about his salary; mind your own business.|Uning maoshini so'rama, o'z ishing bilan shug'ullan.
+=busy|/ˈbɪzi/|🐝
+adjective|A1||band, ishi ko'p|Having a lot to do|I am very busy today.|Bugun mening ishim juda ko'p.|occupied, active|free, idle
+adjective|A2||gavjum|Full of people or traffic|This is a very busy street.|Bu juda gavjum ko'cha.|crowded, lively|quiet
+=but|/bʌt/|⚡
+conjunction|A1||lekin, ammo, biroq|Used to introduce an added statement that is different|I tried hard, but I didn't win.|Men qattiq harakat qildim, lekin yuta olmadim.|however, yet|
+preposition|A2||...dan tashqari|Except|Everyone came to the party but Tom.|Tomdan tashqari hamma bazmga keldi.|except|
+=butter|/ˈbʌtə(r)/|🧈
+noun|A1||sariyog'|A soft yellow food made from cream|Put some butter on your toast.|Qovurilgan nonga biroz sariyog' surting.||
+=buy|/baɪ/|🛒
+verb|A1||sotib olmoq|To get something by paying money for it|I want to buy a new phone.|Men yangi telefon sotib olmoqchiman.|purchase|sell
+=by|/baɪ/|🚶
+preposition|A1||orqali, bilan (vosita)|Showing how something is done|We traveled to Bukhara by train.|Biz Buxoroga poyezdda sayohat qildik.|via, through|
+preposition|A1||yonida|Near or at the side of|Come and sit by me.|Kel, mening yonimga o'tir.|beside, near|
+preposition|A1||...gacha (vaqt)|Not later than|Please finish this work by Friday.|Iltimos, bu ishni jumagacha tugating.|before|
+>by the way||aytgancha|By the way, did you call your mother?|Aytgancha, onangga qo'ng'iroq qildingmi?
+=bye|/baɪ/|👋
+exclamation|A1||xayr|Used when saying goodbye|Bye! See you tomorrow!|Xayr! Ertagacha ko'rishguncha!|goodbye|hello, hi
+=cafe|/ˈkæfeɪ/|☕
+noun|A1||kafe, qahvaxona|A small restaurant selling light meals and drinks|Let's meet at the cafe near the park.|Bog' yaqinidagi kafeda uchrashaylik.|coffee shop|
+=cake|/keɪk/|🍰
+noun|A1||tort, pirojniy|A sweet baked food made from flour, sugar, and eggs|My mother made a delicious chocolate cake.|Onam mazali shokoladli tort pishirdi.|pastry|
+>a piece of cake||juda oson ish|The English test was a piece of cake.|Ingliz tili testi juda oson bo'ldi.
+=call|/kɔːl/|📞
+verb|A1||qo'ng'iroq qilmoq|To telephone someone|I will call you tonight.|Men senga bugun kechqurun qo'ng'iroq qilaman.|phone, ring|
+verb|A1||deb atamoq, chaqirmoq|To give a name to someone or something|Everyone calls him Bob.|Hamma uni Bob deb chaqiradi.|name|
+noun|A1||qo'ng'iroq|The act of telephoning someone|I missed a call from my boss.|Men boshlig'imning qo'ng'irog'ini o'tkazib yubordim.|ring|
+>call it a day||ishni tugatmoq|We've worked enough; let's call it a day.|Yetarlicha ishladik, keling, bugunga ishni tugatamiz.
+=camera|/ˈkæmrə/|📷
+noun|A1||kamera, fotoapparat|A piece of equipment for taking photographs or videos|He bought an expensive digital camera.|U qimmat raqamli fotoapparat sotib oldi.||
+=can|/kæn/|💪
+modal verb|A1||qila olmoq, mumkin bo'lmoq|To be able to|She can speak three languages.|U uchta tilda gapira oladi.|be able to|cannot
+noun|A1||konserva bankasi|A metal container for food or drink|Please buy a can of tomatoes.|Iltimos, bir banka pomidor sotib oling.|tin|
+=cannot|/ˈkænɒt/|🚫
+modal verb|A1||qila olmaslik|Negative form of can|I cannot swim very well.|Men unchalik yaxshi suza olmayman.|can't|can
+=capital|/ˈkæpɪtl/|🏛️
+noun|A1||poytaxt|The most important city of a country|Tashkent is the capital of Uzbekistan.|Toshkent O'zbekistonning poytaxti.||
+noun|A1||bosh harf|A large letter of the alphabet|Write your name in capital letters.|Ismingizni bosh harflar bilan yozing.|uppercase|lowercase
+noun|B1||kapital, sarmoya|Money used to start a business|You need a lot of capital to open a factory.|Zavod ochish uchun katta sarmoya kerak.|funds, wealth|
+=car|/kɑː(r)/|🚗
+noun|A1||avtomobil, mashina|A road vehicle with an engine and four wheels|He drives a red car.|U qizil mashina haydaydi.|automobile, vehicle|
+=card|/kɑːd/|💳
+noun|A1||karta (bank, o'yin, tabrik)|A small stiff piece of paper or plastic|Can I pay by credit card?|Kredit karta orqali to'lasam bo'ladimi?||
+>on the cards||ehtimoli bor, kutilayotgan|A promotion is on the cards for her.|Uning lavozimi ko'tarilishi kutilmoqda.
+=career|/kəˈrɪə(r)/|📈
+noun|A1||karyera, kasbiy faoliyat|The series of jobs that a person has in a particular area of work|She has a successful career in medicine.|Uning tibbiyotda muvaffaqiyatli karyerasi bor.|profession, vocation|
+=carrot|/ˈkærət/|🥕
+noun|A1||sabzi|A long pointed orange root vegetable|Carrots are used to make traditional plov.|An'anaviy palov tayyorlash uchun sabzi ishlatiladi.||
+=carry|/ˈkæri/|🎒
+verb|A1||ko'tarib yurmoq, tashimoq|To hold something in your hands or arms and take it somewhere|Can you help me carry this heavy bag?|Bu og'ir sumkani ko'tarishga yordam bera olasizmi?|transport, bear|drop
+>carry on||davom ettirmoq|Please carry on with your work.|Iltimos, ishingizni davom ettiring.
+=cat|/kæt/|🐈
+noun|A1||mushuk|A small furry animal with a tail kept as a pet|Our cat loves sleeping on the sofa.|Bizning mushugimiz divanda uxlashni yaxshi ko'radi.|kitten, feline|
+>let the cat out of the bag||sirni ochib qo'ymoq|Don't let the cat out of the bag about the surprise party.|Kutilmagan bazm haqidagi sirni ochib qo'yma.
+=CD|/ˌsiː ˈdiː/|💿
+noun|A1||kompakt-disk|A small plastic disc on which music or information is recorded|I found an old music CD in the car.|Men mashinadan eski musiqiy kompakt-disk topib oldim.|disc|
+=cent|/sent/|🪙
+noun|A1||sent (pul birligi)|A small unit of money worth one hundredth of a dollar or euro|There are one hundred cents in a dollar.|Bir dollarda yuz sent bor.||
+=centre|/ˈsentə(r)/|🎯
+noun|A1||markaz|The middle point or part of something|The hotel is in the city centre.|Mehmonxona shahar markazida joylashgan.|middle, hub|edge
+=century|/ˈsentʃəri/|⏳
+noun|A1||asr, yuz yillik|A period of 100 years|We live in the twenty-first century.|Biz yigirma birinchi asrda yashayapmiz.||
+=chair|/tʃeə(r)/|🪑
+noun|A1||stul, kursi|A piece of furniture for one person to sit on|Please sit down on that chair.|Iltimos, anavi stulga o'tiring.|seat|
+=change|/tʃeɪndʒ/|🔄
+verb|A1||o'zgartirmoq, o'zgarmoq|To become different or make something different|Leaves change color in autumn.|Kuzda barglar rangini o'zgartiradi.|alter, modify|remain, stay
+noun|A1||o'zgarish|The act or result of becoming different|There are many positive changes in our city.|Shahrimizda ko'plab ijobiy o'zgarishlar bor.|shift, transformation|
+noun|A2||qaytim (pul)|The money returned to you when you pay more than the price|Here is your change, sir.|Mana qaytimingiz, janob.||
+>for a change||o'zgarish uchun, xilma-xillik uchun|Let's eat at a restaurant tonight for a change.|O'zgarish uchun bugun kechqurun restoranda ovqatlanaylik.
+=chart|/tʃɑːt/|📊
+noun|A1||jadval, diagramma|A drawing that shows information in a clear way|Look at the chart on page ten.|O'ninchi sahifadagi diagrammaga qarang.|graph, table|
+=cheap|/tʃiːp/|🏷️
+adjective|A1||arzon|Costing little money|Fruits and vegetables are cheap in summer.|Yozda meva va sabzavotlar arzon bo'ladi.|inexpensive|expensive
+=check|/tʃek/|✅
+verb|A1||tekshirmoq|To examine something to see if it is correct or safe|Please check your answers carefully.|Iltimos, javoblaringizni diqqat bilan tekshiring.|examine, inspect|ignore
+noun|A1||tekshiruv|An examination to make sure something is right|The mechanic did a quick check of the engine.|Mexanik dvigatelni tezda tekshirib chiqdi.|inspection|
+=cheese|/tʃiːz/|🧀
+noun|A1||pishloq|A yellow or white solid food made from milk|I like cheese sandwiches.|Men pishloqli buterbrodlarni yoqtiraman.||
+=chicken|/ˈtʃɪkɪn/|🐔
+noun|A1||tovuq, tovuq go'shti|A domestic bird kept for its eggs or meat|We had roast chicken for dinner.|Biz kechki ovqatga qovurilgan tovuq yedik.|hen, poultry|
+=child|/tʃaɪld/|🧒
+noun|A1||bola|A young human who is not yet an adult|Every child needs love and care.|Har bir bola mehr va g'amxo'rlikka muhtoj.|kid, youngster|adult
+=chocolate|/ˈtʃɒklət/|🍫
+noun|A1||shokolad|A sweet brown food made from cocoa beans|Do you prefer dark or milk chocolate?|Qora shokoladni afzal ko'rasizmi yoki sutlisini?||
+=choose|/tʃuːz/|🤔
+verb|A1||tanlamoq|To decide which thing or person you want out of the ones available|You can choose any book you like.|O'zingizga yoqqan istalgan kitobni tanlashingiz mumkin.|select, pick|reject
+=cinema|/ˈsɪnəmə/|🍿
+noun|A1||kinoteatr|A building in which films are shown|We go to the cinema every weekend.|Biz har dam olish kuni kinoteatrga boramiz.|movie theater|

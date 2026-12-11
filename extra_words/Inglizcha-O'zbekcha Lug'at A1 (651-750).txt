@@ -1,0 +1,432 @@
+=sleep|/sliːp/|😴
+verb|A1||uxlamoq|To rest with your eyes closed and mind inactive|I usually sleep for seven hours every night.|Men odatda har kecha yetti soat uxlayman.|doze, slumber|wake, stay awake
+noun|A1||uyqu|The natural state of rest when your eyes are closed|Getting enough sleep is important for health.|Yetarli uyqu olish sog'liq uchun muhim.|rest, slumber|wakefulness
+>go to sleep||uxlamoq, uxlashga yotmoq|The baby went to sleep an hour ago.|Chaqaloq bir soat oldin uxlab qoldi.
+=slow|/sləʊ/|🐢
+adjective|A1||sekin, asta|Moving or happening at a low speed|Traffic is very slow during rush hour.|Tig'iz paytda transport harakati juda sekin.|gradual, unhurried|fast, quick
+adverb|A2||sekin, asta|Not quickly|Please speak more slowly so I can understand.|Tushunishim uchun iltimos sekinroq gapiring.|slowly, gradually|fast, quickly
+=small|/smɔːl/|🤏
+adjective|A1||kichik, kichkina|Not large in size, amount, or degree|They live in a small house near the river.|Ular daryo yaqinidagi kichkina uyda yashaydilar.|little, tiny|big, large
+=snake|/sneɪk/|🐍
+noun|A1||ilon|A long reptile with no legs and a scaly skin|A green snake moved quietly through the grass.|Yashil ilon o'tlar orasidan jimgina o'tib ketdi.|serpent|
+=snow|/snəʊ/|❄️
+noun|A1||qor|Soft white pieces of frozen water that fall from the sky|Children love playing in the fresh snow.|Bolalar yangi yoqqan qorda o'ynashni yaxshi ko'radilar.||
+verb|A1||qor yog'moq|When snow falls from the sky|It often snows in January in the mountains.|Tog'larda yanvarda tez-tez qor yog'adi.||
+=so|/səʊ/|👉
+adverb|A1||shunchalik, juda|To such a great degree; very|Thank you so much for your help today!|Bugungi yordamingiz uchun katta rahmat!|very, extremely|
+conjunction|A1||shuning uchun, shu bois|For that reason; therefore|It was raining, so we stayed indoors.|Yomg'ir yog'ayotgan edi, shuning uchun ichkarida qoldik.|therefore, thus|
+>so far||hozircha, shu paytgacha|So far, we have finished three chapters.|Hozircha uchta bobni tugatdik.
+=some|/səm/|🛍️
+determiner|A1||biroz, ozgina, bir nechta|An amount or number that is not stated or exact|Could you buy some apples on your way home?|Uyga qaytishda bir nechta olma ola olasizmi?|a few, a little|no, none
+pronoun|A1||ba'zilari, biroz|An unspecified number or amount of people or things|Some of the students arrived early.|Talabalarning ba'zilari erta kelishdi.||none
+=somebody|/ˈsʌmbədi/|👤
+pronoun|A1||kimdir, allakim|An unspecified person; someone|Somebody left their umbrella near the door.|Kimdir eshik oldida soyabonini qoldirib ketibdi.|someone|nobody, no one
+=someone|/ˈsʌmwʌn/|🧑
+pronoun|A1||kimdir, biror kishi|An unspecified person; somebody|Someone is knocking on the front door.|Kimdir kirish eshigini taqillatyapti.|somebody|nobody, no one
+=something|/ˈsʌmθɪŋ/|📦
+pronoun|A1||biror narsa, nimadir|An unspecified thing, event, or idea|I need to tell you something important.|Senga muhim biror narsa aytishim kerak.||nothing
+=sometimes|/ˈsʌmtaɪmz/|🔁
+adverb|A1||ba'zan, goh-gohida|Occasionally, rather than all the time|Sometimes we have dinner at our grandparents'.|Ba'zan buvam va buvimnikida kechki ovqat yeymiz.|occasionally, now and then|always, never
+=son|/sʌn/|👦
+noun|A1||o'g'il (farzand)|A male child of a person|Their eldest son is studying medicine.|Ularning to'ng'ich o'g'li tibbiyotni o'rganyapti.||daughter
+=song|/sɒŋ/|🎵
+noun|A1||qo'shiq, ashula|A short piece of music with words that you sing|She sang a traditional folk song.|U an'anaviy xalq qo'shig'ini kuyladi.|tune, melody|
+=soon|/suːn/|⏳
+adverb|A1||tez orada, yaqin fursatda|In a short time; before long|The train will arrive soon.|Poyezd tez orada yetib keladi.|shortly, before long|later
+>as soon as possible||iloji boricha tezroq|Please reply to my email as soon as possible.|Iltimos, xatimga iloji boricha tezroq javob bering.
+=sorry|/ˈsɒri/|🙏
+adjective|A1||afsusda, uzr so'raydigan|Feeling sad or sympathetic; apologetic|I am sorry I am late for the class.|Darsga kech qolganim uchun uzr.|apologetic, regretful|
+=sound|/saʊnd/|🔊
+noun|A1||tovush, ovoz|Something that you can hear|I heard the sound of footsteps outside.|Tashqarida qadam tovushlarini eshitdim.|noise, audio|silence
+verb|A2||tuyulmoq, eshitilmoq|To seem when heard or read|That sounds like a great idea!|Bu juda zo'r g'oyaga o'xshayapti!|seem, appear|
+=soup|/suːp/|🍲
+noun|A1||sho'rva|A liquid food made by cooking meat, fish, or vegetables in water|Hot soup is great on a cold winter day.|Sovuq qish kunida issiq sho'rva juda mazali.|broth, stew|
+=south|/saʊθ/|🧭
+noun|A1||janub|The direction towards the bottom of a map or to your right when facing east|Samarkand is south-west of Tashkent.|Samarqand Toshkentdan janubi-g'arbda joylashgan.||north
+adjective|A1||janubiy|In or towards the south|They spent winter on the south coast.|Ular qishni janubiy sohilda o'tkazishdi.|southern|north
+adverb|A1||janubga tomon|Towards the south|Birds fly south when winter comes.|Qish kelganda qushlar janubga uchib ketadilar.|southward|north
+=speak|/spiːk/|🗣️
+verb|A1||gapirmoq, so'zlamoq|To talk to someone or use a language|Can you speak English fluently?|Ingliz tilida ravon gapira olasizmi?|talk, converse|
+>generally speaking||umuman olganda|Generally speaking, people here are very friendly.|Umuman olganda, bu yerdagi odamlar juda do'stona.
+=special|/ˈspeʃl/|⭐
+adjective|A1||maxsus, alohida|Different from what is usual; better or more important|We made special plans for her birthday.|Uning tug'ilgan kuni uchun maxsus rejalar tuzdik.|particular, unique|ordinary, common
+=spell|/spel/|✍️
+verb|A1||harflab aytmoq, imlo qilmoq|To say or write the letters of a word in the correct order|How do you spell your last name?|Familiyangizni harflab aytib bera olasizmi?||
+=spelling|/ˈspelɪŋ/|🔤
+noun|A1||imlo, to'g'ri yozish|The way a word is spelled|English spelling can be tricky at times.|Inglizcha imlo ba'zan murakkab bo'lishi mumkin.|orthography|
+=spend|/spend/|💸
+verb|A1||sarflamoq, o'tkazmoq (vaqt yoki pul)|To use money to pay for things; to pass time|We spent the weekend in the mountains.|Dam olish kunlarini tog'larda o'tkazdik.|pass, expend|save
+=spoon|/spuːn/|🥄
+noun|A1||qoshiq|A tool with a small bowl used for eating or stirring food|Stir the tea with a teaspoon.|Choyni choy qoshiq bilan aralashtiring.||
+=sport|/spɔːt/|⚽
+noun|A1||sport|Physical games and activities done for exercise or competition|Football is my favorite sport.|Futbol mening sevimli sport turim.|athletics, game|
+=spring|/sprɪŋ/|🌸
+noun|A1||bahor|The season between winter and summer when plants grow|Flowers bloom in the garden in spring.|Bahorda bog'da gullar ochiladi.||autumn, winter
+=stand|/stænd/|🧍
+verb|A1||turmoq, tik turmoq|To be in or move into a vertical position on your feet|Please stand up when the teacher enters.|O'qituvchi kirganda iltimos o'rnidan turing.|be upright|sit, lie
+>stand up||o'rnidan turmoq|Everyone stood up to welcome the guest.|Mehmonni kutib olish uchun hamma o'rnidan turdi.
+=start|/stɑːt/|🚀
+verb|A1||boshlamoq, boshlanmoq|To begin doing something or happen|The movie starts at eight o'clock.|Film soat sakkizda boshlanadi.|begin, commence|end, finish
+noun|A1||boshlanish, start|The beginning of something|We left early at the start of the day.|Biz kun boshida erta yo'lga chiqdik.|beginning, onset|end, finish
+=statement|/ˈsteɪtmənt/|📄
+noun|A1||bayonot, gap, fikr|Something that you state or say, especially officially|Read the statement and answer true or false.|Bayonotni o'qing va to'g'ri yoki noto'g'riligini belgilang.|declaration, remark|
+=station|/ˈsteɪʃn/|🚉
+noun|A1||bekat, vokzal, stansiya|A place where trains or buses stop for passengers|We met at the railway station at noon.|Biz tushda temir yo'l vokzalida uchrashdik.|depot, stop|
+=stay|/steɪ/|🏨
+verb|A1||qolmoq, to'xtamoq|To remain in a place or situation|We are staying at a hotel near the park.|Biz bog' yaqinidagi mehmonxonada qolyapmiz.|remain, reside|leave, go
+noun|A2||qolish, turar joy|A period of time spent in a place|Thank you for a wonderful stay in your city.|Shahringizdagi ajoyib turar joy uchun rahmat.|visit, sojourn|departure
+>stay at home||uyda qolmoq|It's raining, so let's stay at home today.|Yomg'ir yog'yapti, shuning uchun bugun uyda qolaylik.
+=still|/stɪl/|⏳
+adverb|A1||hali ham, hamon|Continuing to happen or exist up to now|Is it still raining outside?|Tashqarida hali ham yomg'ir yog'yaptimi?|yet, even now|no longer
+adjective|A2||harakatsiz, tinch|Not moving; quiet and calm|Please keep still while I take the photo.|Rasmga olayotganimda iltimos qimirlamay turing.|motionless, calm|moving, active
+=stop|/stɒp/|🛑
+verb|A1||to'xtamoq, to'xtatmoq|To no longer move or do something|The bus stopped right in front of the school.|Avtobus aynan maktab oldida to'xtadi.|halt, cease|go, start, continue
+noun|A1||bekat, to'xtash joyi|A place where a bus or train stops regularly|Get off at the next bus stop.|Keyingi avtobus bekatida tushing.|station, halt|
+=story|/ˈstɔːri/|📖
+noun|A1||hikoya, voqea, ertak|A description of real or imaginary events|My grandfather told us a funny story.|Bobom bizga kulgili voqea aytib berdi.|tale, narrative|
+=street|/striːt/|🛣️
+noun|A1||ko'cha|A public road in a city or town with buildings on one or both sides|Our apartment is on a quiet street.|Kvartiramiz tinch ko'chada joylashgan.|road, avenue|
+=strong|/strɒŋ/|💪
+adjective|A1||kuchli, mustahkam|Having great physical power or strength|He is strong enough to lift that box.|U o'sha qutini ko'tarishga yetarlicha kuchli.|powerful, sturdy|weak, fragile
+=student|/ˈstjuːdənt/|🎓
+noun|A1||talaba, o'quvchi|A person who is studying at a school, college, or university|She is a university student in Tashkent.|U Toshkentdagi universitet talabasi.|pupil, scholar|teacher
+=study|/ˈstʌdi/|📚
+verb|A1||o'qimoq, o'rganmoq|To learn about a subject through reading and research|I study English and computer science.|Men ingliz tili va kompyuter fanini o'rganaman.|learn, research|
+noun|A1||o'qish, o'rganish|The activity of learning about a subject|His main area of study is economics.|Uning asosiy o'rganish sohasi iqtisodiyot.|research, learning|
+=style|/staɪl/|👗
+noun|A1||uslub, tarz|A particular way of doing something or dressing|I really like the modern style of this house.|Menga bu uyning zamonaviy uslubi juda yoqadi.|manner, fashion|
+=subject|/ˈsʌbdʒɪkt/|📘
+noun|A1||fan, mavzu|An area of knowledge studied in school; a topic of discussion|Mathematics is my favorite school subject.|Matematika mening sevimli maktab fanim.|topic, course|
+=success|/səkˈses/|🏆
+noun|A1||muvaffaqiyat, yutuq|Achieving a goal or doing well in something|Hard work is the key to success.|Astoydil ishlash muvaffaqiyat kalitidir.|achievement, triumph|failure
+=sugar|/ˈʃʊɡə(r)/|🍬
+noun|A1||shakar|A sweet substance used to make food and drinks sweet|Would you like sugar in your tea?|Choyingizga shakar solaymi?||
+=summer|/ˈsʌmə(r)/|☀️
+noun|A1||yoz|The warmest season of the year between spring and autumn|We usually travel to the mountains in summer.|Biz odatda yozda tog'larga sayohat qilamiz.||winter
+=sun|/sʌn/|☀️
+noun|A1||quyosh|The star that gives light and heat to the Earth|The sun rises in the east every morning.|Quyosh har kuni ertalab sharqdan chiqadi.||
+=Sunday|/ˈsʌndeɪ/|📅
+noun|A1||yakshanba|The day of the week after Saturday and before Monday|We relax at home with family on Sunday.|Yakshanba kuni oilamiz bilan uyda dam olamiz.||
+=supermarket|/ˈsuːpəmɑːkɪt/|🛒
+noun|A1||supermarket|A large self-service store selling food and household goods|I need to go to the supermarket for milk and bread.|Sut va non olish uchun supermarketga borishim kerak.|grocery store|
+=sure|/ʃɔː(r)/|✅
+adjective|A1||ishonchli, amin|Certain and having no doubt about something|Are you sure the train leaves at nine?|Poyezd soat to'qqizda jo'nashiga ishonchingiz komilmi?|certain, confident|unsure, doubtful
+>make sure||ishonch hosil qilmoq, tekshirmoq|Make sure you lock the door before leaving.|Ketishdan oldin eshikni qulflaganingizga ishonch hosil qiling.
+=sweater|/ˈswetə(r)/|🧶
+noun|A1||sviter, jemper|A warm knitted piece of clothing worn on the upper body|Put on a sweater; it is cool in the evening.|Sviter kiyib ol, kechqurun salqin bo'ladi.|pullover, jumper|
+=swim|/swɪm/|🏊‍♂️
+verb|A1||suzmoq|To move through water using your arms and legs|Can you swim in the deep pool?|Chuqur basseynda suza olasizmi?|bathe, float|
+=swimming|/ˈswɪmɪŋ/|🏊‍♀️
+noun|A1||suzish|The sport or activity of moving through water|Swimming is great exercise in hot weather.|Issiq havoda suzish ajoyib mashqdir.||
+=table|/ˈteɪbl/|🪑
+noun|A1||stol|A piece of furniture with a flat top and legs|Please put the plates on the dining table.|Iltimos, tarelkalarini ovqatlanish stoliga qo'ying.|desk|
+=take|/teɪk/|🤲
+verb|A1||olmoq, olib ketmoq|To reach for and hold something; to carry away|Take an umbrella with you in case it rains.|Yomg'ir yog'ib qolsa, o'zing bilan soyabon ol.|grab, carry|give, bring
+verb|A1||vaqt olmoq|To require a particular amount of time|It takes twenty minutes to walk to school.|Maktabgacha piyoda borish yigirma daqiqa vaqt oladi.|require, need|
+>take care||ehtiyot bo'lmoq; g'amxo'rlik qilmoq|Take care and have a safe journey home!|Ehtiyot bo'ling va uyga sog'-omon boring!
+=talk|/tɔːk/|💬
+verb|A1||gaplashmoq, suhbatlashmoq|To speak in order to give information or express ideas|We talked about our plans for the weekend.|Biz dam olish kunlari uchun rejalarimiz haqida gaplashdik.|speak, chat|
+noun|A2||suhbat, nutq|A conversation or a speech to a group|We had a long talk over coffee.|Biz qahva ustida uzoq suhbatlashdik.|conversation, lecture|silence
+=tall|/tɔːl/|🦒
+adjective|A1||baland bo'yli|Having a greater height than average|He is very tall for his age.|U yoshiga nisbatan juda baland bo'yli.|high, lofty|short
+=taxi|/ˈtæksi/|🚕
+noun|A1||taksi|A car with a driver that you pay to take you where you want to go|Let's take a taxi to the airport.|Keling, aeroportga taksida boramiz.|cab|
+=tea|/tiː/|🍵
+noun|A1||choy|A hot drink made by pouring boiling water onto dried leaves|Green tea is very popular in Uzbekistan.|Ko'k choy O'zbekistonda juda mashhur.||
+=teach|/tiːtʃ/|👩‍🏫
+verb|A1||o'qitmoq, dars bermoq|To help someone learn how to do something or give lessons|She teaches English to young learners.|U yosh o'rganuvchilarga ingliz tilidan dars beradi.|instruct, educate|learn
+=teacher|/ˈtiːtʃə(r)/|🧑‍🏫
+noun|A1||o'qituvchi, ustoz|Someone whose job is to teach in a school or college|Our English teacher is very patient and helpful.|Ingliz tili o'qituvchimiz juda sabrli va yordamchi.|instructor, educator|student
+=team|/tiːm/|🏆
+noun|A1||jamoa, komanda|A group of people who play a sport or work together|Our team won the championship final.|Jamoamiz chempionat finalida g'alaba qozondi.|squad, crew|
+=teenager|/ˈtiːneɪdʒə(r)/|🧑
+noun|A1||o'smir (13–19 yoshli)|A young person between 13 and 19 years old|Teenagers spend a lot of time on their phones.|O'smirlar telefonlarida ko'p vaqt o'tkazadilar.|adolescent, youth|adult
+=telephone|/ˈtelɪfəʊn/|☎️
+noun|A1||telefon|A device used for speaking to someone at a distance|The telephone is ringing in the office.|Ofisda telefon jiringlayapti.|phone|
+=television|/ˈtelɪvɪʒn/|📺
+noun|A1||televizor, televideniye|An electronic device with a screen that receives broadcast programs|We don't watch television much on weekdays.|Biz ish kunlari televizorni unchalik ko'p ko'rmaymiz.|TV|
+=tell|/tel/|🗣️
+verb|A1||aytmoq, gapirib bermoq|To give information to someone by speaking or writing|Please tell me the truth about what happened.|Iltimos, nima bo'lgani haqida menga rostini ayting.|inform, notify|hide, conceal
+=ten|/ten/|🔟
+number|A1||o'n|The number 10|The bank is open from nine to ten in the morning.|Bank ertalab soat to'qqizdan o'ngacha ochiq.||
+=tennis|/ˈtenɪs/|🎾
+noun|A1||tennis|A game played by two or four players hitting a ball over a net|They play tennis at the local sports club.|Ular mahalliy sport klubida tennis o'ynashadi.||
+=terrible|/ˈterəbl/|😫
+adjective|A1||dahshatli, juda yomon|Very bad or unpleasant|The traffic was terrible this morning.|Bugun ertalab yo'llarda tirbandlik juda yomon edi.|awful, dreadful|wonderful, great
+=test|/test/|📝
+noun|A1||test, sinov|An examination of someone's knowledge or ability|We have a vocabulary test every Friday.|Bizda har juma kuni so'z boyligi bo'yicha test bo'ladi.|exam, quiz|
+verb|A2||sinab ko'rmoq, tekshirmoq|To examine something to see if it works or is of good quality|The engineers tested the new system.|Muhandislar yangi tizimni sinovdan o'tkazishdi.|check, trial|
+=text|/tekst/|💬
+noun|A1||matn, SMS xabar|Written words in a book or article; a text message|Send me a text when you get home.|Uyga borganingda menga SMS yubor.|message, passage|
+=than|/ðæn/|⚖️
+conjunction|A1||...ga qaraganda|Used to introduce the second element in a comparison|This car is faster than my old one.|Bu mashina mening eski mashinamdan tezroq.||
+preposition|A2||...dan ko'ra|Used after comparative adjectives or adverbs|She is taller than her brother.|U akasidan balandroq.||
+=thank|/θæŋk/|🙏
+verb|A1||rahmat aytmoq, minnatdorlik bildirmoq|To tell someone you are grateful for something they did|I want to thank you for your kindness.|Mehribonligingiz uchun sizga rahmat aytmoqchiman.|appreciate, gratitude|
+>thank you||rahmat, tashakkur|Thank you for helping me today.|Bugun menga yordam berganingiz uchun rahmat.
+=thanks|/θæŋks/|🙌
+exclamation|A1||rahmat|Used to express gratitude|Thanks a lot for your help!|Yordamingiz uchun katta rahmat!||
+=that|/ðæt/|👉
+determiner|A1||o'sha, anavi|Used to refer to a person or thing not near you|Look at that tall building over there.|Anavi yerdagi baland binoga qarang.||this
+pronoun|A1||o'sha, u|Used to identify a specific person or thing observed or heard|That is a great idea!|Bu juda zo'r g'oya!||this
+conjunction|A1||ki (ergash gap bog'lovchisi)|Used to introduce a clause explaining a fact, thought, or feeling|I know that she will arrive on time.|Uning o'z vaqtida yetib kelishini bilaman.||
+=the|/ðə/|📌
+definite article|A1||shu, o'sha (aniq artikl)|Used before nouns to refer to something specific or already known|Please close the door behind you.|Iltimos, ortingizdagi eshikni yoping.||
+=theatre|/ˈθɪətə(r)/|🎭
+noun|A1||teatr|A building or outdoor area where plays and shows are performed|We have tickets for the theatre tonight.|Bugun kechqurun teatrga chiptalarimiz bor.|playhouse|
+=their|/ðeə(r)/|👥
+determiner|A1||ularning|Belonging to or relating to people, animals, or things already mentioned|The students opened their books.|Talabalar kitoblarini ochishdi.||
+=them|/ðəm/|👥
+pronoun|A1||ularni, ularga|Used as the object of a verb or preposition for people or things|I invited them to our dinner party.|Men ularni kechki ovqat ziyofatimizga taklif qildim.||
+=then|/ðen/|⏭️
+adverb|A1||keyin, so'ngra|Next, after that; at that time|We had dinner, and then we went for a walk.|Biz kechki ovqat yedik, keyin sayrga chiqdik.|next, afterwards|
+=there|/ðeə(r)/|📍
+adverb|A1||u yerda, u yerga|In, at, or to that place or position|Put your bag over there on the chair.|Sumkangni anavi yerdagi stulga qo'y.||here
+>there is / there are||bor (mavjudlikni bildirish)|There are many trees in our park.|Bog'imizda ko'plab daraxtlar bor.
+=they|/ðeɪ/|👥
+pronoun|A1||ular|Used to refer to two or more people, animals, or things|They live in a quiet neighborhood.|Ular tinch mahallada yashaydilar.||
+=thing|/θɪŋ/|📦
+noun|A1||narsa, buyum, ish|An object, action, or situation that is not named specifically|What is that strange thing on the table?|Stol ustidagi o'sha g'alati narsa nima?|object, item|
+=think|/θɪŋk/|💭
+verb|A1||o'ylamoq, fikrlamoq|To have a particular opinion, belief, or idea about someone or something|I think it will be sunny tomorrow.|Menimcha, ertaga quyoshli bo'ladi.|believe, consider|
+>think about||o'ylab ko'rmoq, haqida fikrlamoq|I need some time to think about your offer.|Taklifingiz haqida o'ylab ko'rish uchun menga biroz vaqt kerak.
+=third|/θɜːd/|🥉
+ordinal number|A1||uchinchi|Coming after second in time or order|Our office is on the third floor.|Ofisim uchinchi qavatda joylashgan.||first, second
+=thirteen|/ˌθɜːˈtiːn/|🔢
+number|A1||o'n uch|The number 13|She turned thirteen last week.|U o'tgan hafta o'n uch yoshga to'ldi.||
+=thirty|/ˈθɜːti/|🔢
+number|A1||o'ttiz|The number 30|There are thirty days in April.|Aprelda o'ttiz kun bor.||
+=this|/ðɪs/|👇
+determiner|A1||bu|Used to refer to a person or thing close to you|This coffee is still very hot.|Bu qahva hali ham juda issiq.||that
+pronoun|A1||bu|Used to identify someone or something close to you|This is my friend Jasur.|Bu mening do'stim Jasur.||that
+=those|/ðəʊz/|👉
+determiner|A1||anavilar, o'shalar|Plural form of that|Those shoes look very comfortable.|Anavi poyabzallar juda qulay ko'rinyapti.||these
+pronoun|A1||anavilar, o'shalar|Plural of that, referring to things or people further away|I like those paintings on the wall.|Menga devordagi o'sha rasmlar yoqyapti.||these
+=thousand|/ˈθaʊzn/|🔢
+number|A1||ming|The number 1,000|The stadium can hold twenty thousand people.|Stadion yigirma ming odamni sig'dira oladi.||
+=three|/θriː/|3️⃣
+number|A1||uch|The number 3|I have three brothers.|Mening uchta akam bor.||
+=Thursday|/ˈθɜːzdeɪ/|📅
+noun|A1||payshanba|The day of the week after Wednesday and before Friday|Our English class is on Thursday afternoon.|Ingliz tili darsimiz payshanba tushdan keyin bo'ladi.||
+=time|/taɪm/|⏰
+noun|A1||vaqt, soat|What is measured in seconds, minutes, hours, days, and years|What time does the train leave?|Poyezd soat nechada jo'naydi?|duration, hour|
+noun|A1||marta, safar|An occasion when something happens|I visited Samarkand two times last year.|O'tgan yili Samarqandga ikki marta bordim.|occasion, instance|
+>on time||o'z vaqtida|Please try to arrive on time tomorrow.|Ertaga o'z vaqtida yetib kelishga harakat qiling.
+=to|/tuː/|➡️
+preposition|A1||ga, tomon (yo'nalish yoki maqsad)|In the direction of; used before a verb to form an infinitive|I am going to the library now.|Men hozir kutubxonaga ketyapman.||from
+=today|/təˈdeɪ/|📅
+adverb|A1||bugun|On or during this present day|Today is Friday, December eleventh.|Bugun juma, o'n birinchi dekabr.||yesterday, tomorrow
+noun|A1||bugungi kun|This present day|We have a lot of work to do today.|Bugun bajarishimiz kerak bo'lgan ishlarimiz ko'p.||
+=together|/təˈɡeðə(r)/|🤝
+adverb|A1||birga, birgalikda|With each other; in one group|We usually have lunch together at noon.|Biz odatda tushda birga tushlik qilamiz.|jointly, combined|apart, separately
+=tomorrow|/təˈmɒrəʊ/|⏭️
+adverb|A1||ertaga|On the day after today|I will call you tomorrow morning.|Senga ertaga ertalab qo'ng'iroq qilaman.||today, yesterday
+noun|A1||ertangi kun|The day after today|Tomorrow is going to be a busy day.|Ertaga ish ko'p bo'ladigan kun bo'ladi.||
+=tonight|/təˈnaɪt/|🌙
+adverb|A1||bugun kechqurun, bu tun|On or during this present evening or night|Are you staying home tonight?|Bugun kechqurun uyda qolyapsizmi?||
+noun|A1||bugungi oqshom|This present evening or night|We have tickets for the concert tonight.|Bugun kechqurun konsertga chiptalarimiz bor.||
+=too|/tuː/|➕
+adverb|A1||ham, shuningdek|In addition; also|She speaks French and Spanish too.|U fransuz va ispan tillarida ham gapiradi.|also, as well|
+adverb|A1||haddan tashqari, juda|More than is wanted, needed, or possible|This bag is too heavy for me.|Bu sumka men uchun haddan tashqari og'ir.|excessively, overly|
+=tooth|/tuːθ/|🦷
+noun|A1||tish|One of the hard white objects in the mouth used for biting and chewing|Brush your teeth twice a day.|Tishlaringizni kuniga ikki marta yuving.||
+=topic|/ˈtɒpɪk/|💬
+noun|A1||mavzu|A subject that is discussed, written about, or studied|Climate change is an important topic today.|Iqlim o'zgarishi bugungi kunda muhim mavzu.|subject, theme|
+=tourist|/ˈtʊərɪst/|🧳
+noun|A1||sayyoh, turist|Someone who visits a place for pleasure and interest|Many tourists visit Registan every day.|Har kuni ko'plab sayyohlar Registonga tashrif buyuradi.|visitor, traveler|local
+=town|/taʊn/|🏘️
+noun|A1||shahar, shaharcha|A place with many houses, shops, and buildings, smaller than a city|They live in a quiet mountain town.|Ular tinch tog' shaharchasida yashaydilar.|municipality|village, countryside
+=traffic|/ˈtræfɪk/|🚗
+noun|A1||transport harakati, tirbandlik|Vehicles moving on a road or street|There is heavy traffic on the main road.|Asosiy yo'lda transport harakati juda tig'iz.|congestion|
+=train|/treɪn/|🚆
+noun|A1||poyezd|A railway engine pulling carriages for passengers or goods|We took the high-speed train to Samarkand.|Biz Samarqandga tezyurar poyezdda bordik.||
+verb|A2||mashq qildirmoq, o'rgatmoq|To teach someone a skill or prepare for a sport|She trains at the gym every morning.|U har kuni ertalab sport zalida mashq qiladi.|practice, coach|
+=training|/ˈtreɪnɪŋ/|🏋️
+noun|A1||tayyorgarlik, o'quv mashg'uloti|The process of learning the skills needed for a particular job or sport|New staff receive two weeks of training.|Yangi xodimlar ikki haftalik o'quv mashg'ulotidan o'tadilar.|instruction, coaching|
+=travel|/ˈtrævl/|✈️
+verb|A1||sayohat qilmoq, safar qilmoq|To go from one place to another, especially over a long distance|I love to travel to new countries.|Men yangi mamlakatlarga sayohat qilishni yaxshi ko'raman.|journey, tour|stay
+noun|A1||sayohat, safar|The activity of travelling|Air travel has become much faster.|Havo sayohati ancha tezlashdi.|voyage, trip|
+=tree|/triː/|🌳
+noun|A1||daraxt|A tall plant with a wooden trunk and branches|There are tall walnut trees in the garden.|Bog'da baland yong'oq daraxtlari bor.||
+=trip|/trɪp/|🧳
+noun|A1||sayohat, safar, sayr|A journey to a place and back again, usually for a short time|We had a wonderful weekend trip to the mountains.|Dam olish kunlari tog'ga ajoyib sayohat qildik.|journey, excursion|
+=trouble|/ˈtrʌbl/|⚠️
+noun|A1||muammo, tashvish, qiyinchilik|Problems, difficulties, or worries|Let me know if you have any trouble with the app.|Ilovada biror muammo bo'lsa, menga xabar bering.|difficulty, problem|ease, comfort
+=true|/truː/|✔️
+adjective|A1||to'g'ri, haqiqiy, rost|Based on facts; not false or imaginary|Is it true that you are moving to London?|Londonga ko'chib o'tayotganingiz rostmi?|real, accurate|false, untrue
+=try|/traɪ/|🎯
+verb|A1||harakat qilmoq, urinib ko'rmoq|To make an effort to do something; to test|I will try to finish the report before noon.|Hisobotni tushgacha tugatishga harakat qilaman.|attempt, endeavor|give up
+noun|A2||urinish|An attempt to do something|Give it another try; you can do it!|Yana bir bor urinib ko'r, uddalaysan!|attempt, effort|
+=T-shirt|/ˈtiː ʃɜːt/|👕
+noun|A1||futbolka|A casual shirt with short sleeves and no collar|He wears a cotton T-shirt in summer.|U yozda paxtali futbolka kiyadi.||
+=Tuesday|/ˈtjuːzdeɪ/|📅
+noun|A1||seshanba|The day of the week after Monday and before Wednesday|We have a team meeting on Tuesday morning.|Seshanba ertalab jamoa yig'ilishimiz bor.||
+=turn|/tɜːn/|🔄
+verb|A1||burilmoq, aylantirmoq|To move in a circle or change direction|Turn left at the next traffic light.|Keyingi svetofordan chapga buriling.|rotate, pivot|
+noun|A1||navbat|A chance or time to do something in a sequence|It is your turn to choose a movie.|Film tanlash navbati sizniki.||
+>turn on||yoqmoq (chiroq, televizor, kompyuter)|Please turn on the air conditioner; it is warm.|Iltimos, konditsionerni yoqing, issiq bo'lyapti.
+>turn off||o'chirmoq|Don't forget to turn off the lights before bed.|Uxlashdan oldin chiroqlarni o'chirishni unutma.
+=twelve|/twelv/|🕛
+number|A1||o'n iki|The number 12|There are twelve months in a year.|Bir yilda o'n ikki oy bor.||
+=twenty|/ˈtwenti/|🔢
+number|A1||yigirma|The number 20|There are twenty students in our class.|Sinfimizda yigirmata o'quvchi bor.||
+=two|/tuː/|2️⃣
+number|A1||ikki|The number 2|I have two cups of coffee in the morning.|Men ertalab ikki piyola qahva ichaman.||
+=umbrella|/ʌmˈbrelə/|☔
+noun|A1||soyabon|A folding frame covered in cloth held above your head to protect from rain|Take an umbrella because it looks like rain.|Yomg'ir yog'adiganga o'xshayapti, soyabon ol.|parasol|
+=uncle|/ˈʌŋkl/|👨
+noun|A1||amaki, tog'|The brother of your mother or father, or your aunt's husband|My uncle visited us from Bukhara yesterday.|Kecha amakim biznikiga Buxorodan keldi.||aunt
+=under|/ˈʌndə(r)/|⬇️
+preposition|A1||ostida, tagida|In or to a lower position than something; below|The cat is sleeping under the table.|Mushuk stolning tagida uxlayapti.|below, beneath|over, above
+=understand|/ˌʌndəˈstænd/|💡
+verb|A1||tushunmoq, anglamoq|To know the meaning of something or how someone feels|Do you understand the instructions clearly?|Ko'rsatmalarni aniq tushundingizmi?|comprehend, grasp|misunderstand
+=university|/ˌjuːnɪˈvɜːsəti/|🎓
+noun|A1||universitet, oliy o'quv yurti|An institution where students study for degrees and do research|She studies computer science at university.|U universitetda kompyuter fanini o'rganadi.|college, academy|
+=until|/ənˈtɪl/|⏳
+preposition|A1||...gacha (vaqt)|Up to the point in time mentioned|The shop is open until eight in the evening.|Do'kon kechki sakkizgacha ochiq.|till, up to|
+conjunction|A1||...gacha (biror voqea yuz berguncha)|Up to the time when something happens|Wait here until I come back.|Men qaytgunimcha shu yerda kutib tur.|till|
+=up|/ʌp/|⬆️
+adverb|A1||yuqoriga, yuqorida|Towards or in a higher place; out of bed|Stand up and stretch your legs.|O'rningdan tur va oyoqlaringni yoz.|upward|down
+preposition|A1||bo'ylab, yuqoriga|Along or towards the higher part of something|They walked up the hill together.|Ular birgalikda tepalikka ko'tarilishdi.||down
+>wake up||uyg'onmoq, uyg'otmoq|I usually wake up at seven o'clock.|Men odatda soat yettida uyg'onaman.
+=upstairs|/ˌʌpˈsteəz/|🪜
+adverb|A1||yuqori qavatga, yuqori qavatda|To or on a higher floor of a building|Go upstairs and bring my coat.|Yuqori qavatga chiqib paltomni olib kel.|above|downstairs
+adjective|A1||yuqori qavatdagi|Located on a higher floor|The bedrooms are all upstairs.|Yotoqxonalarning barchasi yuqori qavatda.||downstairs
+=us|/ʌs/|👥
+pronoun|A1||bizni, bizga|Used as the object of a verb or preposition by the speaker and others|Can you show us the way to the station?|Bizga vokzalga boradigan yo'lni ko'rsata olasizmi?||
+=use|/juːz/|🛠️
+verb|A1||foydalanmoq, ishlatmoq|To do something with a tool, machine, or idea for a purpose|Can I use your phone for a quick call?|Qisqa qo'ng'iroq uchun telefoningizdan foydalansam maylimi?|utilize, employ|
+noun|A2||foydalanish, qo'llash|The act of using something; purpose|This tool has many practical uses.|Bu asbobning ko'plab amaliy qo'llanilishi bor.|usage, utility|
+=useful|/ˈjuːsfl/|👍
+adjective|A1||foydali, kerakli|Helpful and able to do something useful|A good dictionary is very useful for learners.|Yaxshi lug'at o'rganuvchilar uchun juda foydali.|helpful, practical|useless, pointless
+=usually|/ˈjuːʒəli/|🔁
+adverb|A1||odatda, ko'pincha|In the way that happens most often; normally|We usually have dinner around seven.|Biz odatda soat yettilar atrofida kechki ovqat yeymiz.|normally, generally|rarely, seldom
+=vacation|/vəˈkeɪʃn/|🏖️
+noun|A1||ta'til, dam olish safar|A holiday, especially in the US, spent away from home|They went to the beach for their summer vacation.|Ular yozgi ta'tilga plyajga borishdi.|holiday, break|work
+=vegetable|/ˈvedʒtəbl/|🥦
+noun|A1||sabzavot|A plant or part of a plant eaten as food, like carrots or cabbage|Eat fresh vegetables every day to stay healthy.|Sog'lom bo'lish uchun har kuni yangi sabzavotlar yeng.|greens, produce|fruit
+=very|/ˈveri/|✨
+adverb|A1||juda, g'oyat|Used to emphasize an adjective or adverb|The weather is very nice today.|Bugun ob-havo juda yoqimli.|extremely, really|
+=video|/ˈvɪdiəʊ/|🎥
+noun|A1||video|A recording of moving pictures and sound|She recorded a short video of the sunset.|U quyosh botishining qisqa videosini yozib oldi.|clip, film|
+=village|/ˈvɪlɪdʒ/|🏡
+noun|A1||qishloq|A group of houses and buildings in the country, smaller than a town|My grandparents live in a peaceful village.|Buvim va bobom tinch qishloqda yashaydilar.|hamlet, settlement|city, town
+=visit|/ˈvɪzɪt/|👋
+verb|A1||tashrif buyurmoq, mehmonga bormoq|To go to see a person or place for a period of time|We visit our relatives in Samarkand every month.|Biz har oy Samarqanddagi qarindoshlarimiznikiga boramiz.|see, call on|
+noun|A2||tashrif, borish|An occasion when someone visits a person or place|We enjoyed our short visit to the museum.|Muzeyga qisqa tashrifimiz bizga yoqdi.|trip, stay|
+=visitor|/ˈvɪzɪtə(r)/|🧳
+noun|A1||mehmon, tashrif buyuruvchi|Someone who visits a person or place|The museum welcomes thousands of visitors each week.|Muzey har hafta minglab mehmonlarni kutib oladi.|guest, tourist|host
+=wait|/weɪt/|⏳
+verb|A1||kutmoq|To stay in one place or delay doing something until something happens|Please wait here for five minutes.|Iltimos, besh daqiqa shu yerda kuting.|hold on, linger|
+>can't wait||sabrsizlik bilan kutmoq|I can't wait to see you on Friday!|Juma kuni seni ko'rishni sabrsizlik bilan kutyapman!
+=waiter|/ˈweɪtə(r)/|🍽️
+noun|A1||ofitsiant|A man whose job is to serve food and drink in a restaurant|The waiter brought us two menus.|Ofitsiant bizga ikkita menyu olib keldi.|server|
+=wake|/weɪk/|⏰
+verb|A1||uyg'onmoq, uyg'otmoq|To stop sleeping or make someone stop sleeping|I usually wake up before the alarm rings.|Men odatda budilnik jiringlashidan oldin uyg'onaman.|awaken, rouse|sleep
+=walk|/wɔːk/|🚶
+verb|A1||yurmoq, piyoda bormoq|To move forward by putting one foot in front of the other|We walked through the park in the evening.|Biz kechqurun bog' bo'ylab piyoda yurdik.|stroll, pace|run, drive
+noun|A1||sayr, piyoda yurish|A journey on foot, especially for pleasure|Let's go for a short walk after lunch.|Keling, tushlikdan keyin qisqa sayrga chiqamiz.|stroll, hike|
+=wall|/wɔːl/|🧱
+noun|A1||devor|A vertical structure of brick or stone that encloses or divides a space|There is a world map hanging on the wall.|Devorda jahon xaritasi ilingan.|partition, barrier|
+=want|/wɒnt/|🎯
+verb|A1||xohlamoq, istamoq|To have a desire or wish for something|I want a cup of hot tea, please.|Iltimos, bir piyola issiq choy xohlayman.|desire, wish|
+=warm|/wɔːm/|☀️
+adjective|A1||iliq, issiq|Having a pleasant temperature that is comfortably high|The sun feels nice and warm today.|Bugun quyosh yoqimli va iliq.|mild, cozy|cool, cold
+=wash|/wɒʃ/|🧼
+verb|A1||yuvmoq, yuvinmoq|To clean something or yourself with water and soap|Wash your hands before sitting down to eat.|Ovqatlanishga o'tirishdan oldin qo'llaringizni yuving.|clean, rinse|dirty, soil
+=watch|/wɒtʃ/|📺
+verb|A1||tomosha qilmoq, kuzatmoq|To look at someone or something for a period of time|We watched a documentary film last night.|Kecha kechqurun hujjatli film tomosha qildik.|view, observe|ignore
+noun|A1||qo'l soati|A small clock worn on your wrist|He checked the time on his wristwatch.|U qo'l soatidagi vaqtni tekshirdi.|timepiece|
+=water|/ˈwɔːtə(r)/|💧
+noun|A1||suv|A clear liquid without color or taste that falls as rain and is in rivers|Drink plenty of water during hot days.|Issiq kunlarda ko'p suv iching.||
+verb|A2||sug'ormoq|To pour water on plants or soil|Don't forget to water the garden in the evening.|Kechqurun bog'ni sug'orishni unutma.|irrigate, hydrate|
+=way|/weɪ/|🛤️
+noun|A1||yo'l, usul, tarz|A path or route; a method or manner of doing something|Can you tell me the way to the station?|Menga vokzalga boradigan yo'lni aytib bera olasizmi?|path, method|
+>by the way||aytgancha|By the way, did you finish the report?|Aytgancha, hisobotni tugatdingizmi?
+=we|/wiː/|👥
+pronoun|A1||biz|Used by a speaker to refer to himself or herself and one or more others|We are planning a trip to Bukhara next month.|Biz keyingi oy Buxoroga sayohat rejalashtiryapmiz.||
+=wear|/weə(r)/|👔
+verb|A1||kiymoq, kiyib yurmoq|To have clothing, jewelry, or glasses on your body|She wears glasses for reading.|U o'qish uchun ko'zoynak taqadi.|have on, sport|take off
+=weather|/ˈweðə(r)/|🌤️
+noun|A1||ob-havo|The state of the air and atmosphere at a particular time and place|The weather is sunny and mild today.|Bugun ob-havo quyoshli va mo'tadil.|climate, forecast|
+=website|/ˈwebsaɪt/|🌐
+noun|A1||veb-sayt, sayt|A set of web pages on the internet belonging to a person or organization|You can find the schedule on our website.|Jadvalni veb-saytimizdan topishingiz mumkin.|site, web page|
+=Wednesday|/ˈwenzdeɪ/|📅
+noun|A1||chorshanba|The day of the week after Tuesday and before Thursday|Our library is open until eight on Wednesday.|Kutubxonamiz chorshanba kuni sakkizgacha ochiq.||
+=week|/wiːk/|📅
+noun|A1||hafta|A period of seven days|There are seven days in a week.|Bir haftada yetti kun bor.||
+=weekend|/ˌwiːkˈend/|🎉
+noun|A1||dam olish kunlari (shanba va yakshanba)|Saturday and Sunday, or the end of the week|We usually visit our parents at the weekend.|Biz odatda dam olish kunlari ota-onamiznikiga boramiz.|break, rest|weekday
+=well|/wel/|👍
+adverb|A1||yaxshi, durust|In a good or satisfactory way|She speaks English very well.|U ingliz tilida juda yaxshi gapiradi.|nicely, properly|badly, poorly
+adjective|A1||sog'-salomat, yaxshi|In good health; not ill|I hope you are feeling well today.|Bugun o'zingizni yaxshi his qilyapsiz deb umid qilaman.|healthy, fine|ill, sick
+=west|/west/|🧭
+noun|A1||g'arb|The direction where the sun sets|The sun sets in the west.|Quyosh g'arbga botadi.||east
+adjective|A1||g'arbiy|In or towards the west|They traveled along the west coast.|Ular g'arbiy sohil bo'ylab sayohat qilishdi.|western|east
+adverb|A1||g'arbga tomon|Towards the west|The road leads west towards the mountains.|Yo'l g'arbga, tog'lar tomon olib boradi.|westward|east
+=what|/wɒt/|❓
+pronoun|A1||nima, qanday|Used to ask for information about something|What is your favorite book?|Sevimli kitobingiz nima?||
+determiner|A1||qanday, qaysi|Used before a noun to ask about a choice or type|What time is the meeting starting?|Yig'ilish soat nechada boshlanyapti?||
+=when|/wen/|⏰
+adverb|A1||qachon|At what time or on what occasion|When did you arrive in Tashkent?|Toshkentga qachon yetib keldingiz?||
+conjunction|A1||...ganda, paytda|At or during the time that|Call me when you get home.|Uyga borganingda menga qo'ng'iroq qil.||
+=where|/weə(r)/|📍
+adverb|A1||qayerda, qayerga|In, at, or to what place or position|Where do you live in the city?|Shaharning qayerida yashaysiz?||
+conjunction|A2||...da, joyda|In or to the place that|This is the cafe where we first met.|Bu biz ilk bor uchrashgan kafe.||
+=which|/wɪtʃ/|🔀
+determiner|A1||qaysi|Used to ask for information about one or more people or things from a limited set|Which bus goes to the city center?|Shahar markaziga qaysi avtobus boradi?||
+pronoun|A1||qaysi biri, qaysiki|Used to refer to something previously mentioned|I bought two books, which are both about history.|Men ikkita kitob oldim, ularning ikkalasi ham tarix haqida.||
+=white|/waɪt/|⬜
+adjective|A1||oq|Having the color of snow or milk|He is wearing a clean white shirt.|U toza oq ko'ylak kiygan.||black
+noun|A1||oq rang|The color of snow or milk|White looks bright and clean.|Oq rang yorqin va toza ko'rinadi.||black
+=who|/huː/|👤
+pronoun|A1||kim|Used to ask about a person's identity|Who is knocking at the door?|Eshikni kim taqillatyapti?||
+=why|/waɪ/|❓
+adverb|A1||nega, nima uchun|For what reason or purpose|Why are you laughing so hard?|Nega bunchalik qattiq kulyapsiz?||
+=wife|/waɪf/|👰
+noun|A1||xotin, rafiqasi|The woman that a man is married to|His wife works as a doctor.|Uning rafiqasi shifokor bo'lib ishlaydi.|spouse|husband
+=will|/wɪl/|🔮
+modal verb|A1||...adi, ...ajak (kelasi zamon ko'rsatkich)|Used to talk about the future, make promises, or express willingness|I will call you later this evening.|Men senga bugun kechqurun keyinroq qo'ng'iroq qilaman.||
+=win|/wɪn/|🏆
+verb|A1||yutmoq, g'alaba qozonmoq|To be the first or best in a competition, race, or game|Our team won the match two-one.|Jamoamiz o'yinda ikki-bir hisobida g'alaba qozondi.|triumph, prevail|lose
+=window|/ˈwɪndəʊ/|🪟
+noun|A1||deraza, oyna|An opening in a wall or vehicle fitted with glass to let in light and air|Please open the window; it's stuffy in here.|Iltimos, derazani oching, bu yer dim ekan.||
+=wine|/waɪn/|🍷
+noun|A1||vino|An alcoholic drink made from fermented grapes|They served local wine with dinner.|Ular kechki ovqat bilan mahalliy vino tortishdi.||
+=winter|/ˈwɪntə(r)/|❄️
+noun|A1||qish|The coldest season of the year between autumn and spring|It often snows in winter in Tashkent.|Toshkentda qishda tez-tez qor yog'adi.||summer
+=with|/wɪð/|🤝
+preposition|A1||bilan, birga|Accompanied by; having or using something|I went to the park with my friends.|Men do'stlarim bilan bog'ga bordim.||without
+=without|/wɪˈðaʊt/|🚫
+preposition|A1||...siz, holda|Not having or doing something|I cannot drink coffee without sugar.|Men shakarsiz qahva icha olmayman.||with
+=woman|/ˈwʊmən/|👩
+noun|A1||ayol, xotin-qiz|An adult female human being|The woman standing next to him is his sister.|Uning yonida turgan ayol singlisi.|lady, female|man
+=word|/wɜːd/|📝
+noun|A1||so'z|A single unit of language that has meaning and can be spoken or written|Look up any unfamiliar word in the dictionary.|Notanish so'zni lug'atdan qidirib toping.|term, expression|
+>in a word||bir so'z bilan aytganda|In a word, the trip was unforgettable.|Bir so'z bilan aytganda, sayohat unutilmas bo'ldi.
+=work|/wɜːk/|💼
+verb|A1||ishlamoq|To do a job or activity to earn money or achieve a result|She works at a software company.|U dasturiy ta'minot kompaniyasida ishlaydi.|labor, operate|rest
+noun|A1||ish, mehnat|Activity involving mental or physical effort done to achieve a purpose|I have a lot of work to finish today.|Bugun tugatishim kerak bo'lgan ishlarim ko'p.|job, task|rest, leisure
+>at work||ishda, ish ustida|He is still at work and will be home late.|U hali ham ishda va uyga kech qaytadi.
+=world|/wɜːld/|🌍
+noun|A1||dunyo, jahon|The earth and all the people, places, and things on it|English is spoken all over the world.|Ingliz tilida butun dunyoda gapirishadi.|earth, globe|
+=would|/wʊd/|🤔
+modal verb|A1||...ardi, ...moqchi bo'lardi|Used to talk about imaginary situations, polite requests, or past habits|Would you like a cup of tea?|Bir piyola choy xohlaysizmi?||
+=write|/raɪt/|✍️
+verb|A1||yozmoq|To form letters, words, or symbols on a surface or screen|Please write your name at the top of the page.|Iltimos, sahifa yuqorisiga ismingizni yozing.|compose, draft|read
+=writer|/ˈraɪtə(r)/|✒️
+noun|A1||yozuvchi, muallif|A person who writes books, stories, or articles|She is a famous contemporary writer.|U mashhur zamonaviy yozuvchi.|author, novelist|
+=year|/jɪə(r)/|📅
+noun|A1||yil|A period of 365 days (or 366 in a leap year)|There are twelve months in a year.|Bir yilda o'n ikki oy bor.||
+=yellow|/ˈjeləʊ/|🟡
+adjective|A1||sariq|Having the color of lemons, gold, or the sun|Sunflowers have bright yellow petals.|Kungaboqarlarning gulbarglari yorqin sariq rangda.||
+noun|A1||sariq rang|The color of ripe lemons or gold|Yellow is a cheerful and bright color.|Sariq quvnoq va yorqin rang.||
+=yes|/jes/|✅
+exclamation|A1||ha|Used to give a positive answer or agree|Yes, I would love to join you.|Ha, sizga qo'shilishdan mamnun bo'laman.|yeah, yep|no
+=yesterday|/ˈjestədeɪ/|⏮️
+adverb|A1||kecha|On or during the day before today|I met him at the library yesterday.|Men u bilan kecha kutubxonada uchrashdim.||today, tomorrow
+noun|A1||kechagi kun|The day before today|Yesterday was a very busy day for me.|Kecha men uchun juda band kun bo'ldi.||
+=you|/juː/|👉
+pronoun|A1||siz, sen|Used to refer to the person or people being spoken to|Where are you going this weekend?|Shu dam olish kunlari qayerga ketyapsiz?||
+=young|/jʌŋ/|🌱
+adjective|A1||yosh, navqiron|Having lived or existed for only a short time|He is a young and talented engineer.|U yosh va iste'dodli muhandis.|youthful, junior|old, elderly

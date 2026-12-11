@@ -1,0 +1,119 @@
+=city|/ˈsɪti/|🏙️
+noun|A1||shahar|A large and important town|Tashkent is a big and beautiful city.|Toshkent katta va chiroyli shahar.|metropolis|village
+=class|/klɑːs/|🏫
+noun|A1||dars, mashg'ulot|A period of time in which students are taught|Our English class starts at nine.|Ingliz tili darsimiz soat to'qqizda boshlanadi.|lesson|
+noun|A1||sinf|A group of students who are taught together|There are twenty students in my class.|Sinfimda yigirmata o'quvchi bor.|grade, form|
+>in a class of its own||tengsiz, o'ziga xos|This restaurant is in a class of its own.|Bu restoran o'ziga xos va tengsizdir.
+=classroom|/ˈklɑːsruːm/|🧑‍🏫
+noun|A1||sinf xonasi|A room where classes are taught in a school|The students are waiting in the classroom.|O'quvchilar sinf xonasida kutishmoqda.||
+=clean|/kliːn/|✨
+adjective|A1||toza, ozoda|Free from dirt or marks|Make sure your hands are clean before eating.|Ovqatlanishdan oldin qo'llaringiz toza ekanligiga ishonch hosil qiling.|spotless, tidy|dirty
+verb|A1||tozalamoq|To remove dirt from something|I clean my room every Saturday.|Men har shanba xonamni tozalayman.|wash, tidy|dirty, soil
+>come clean||bor haqiqatni tan olmoq|He finally came clean about breaking the window.|U nihoyat derazani sindirganini tan oldi.
+=climb|/klaɪm/|🧗
+verb|A1||tirmashib chiqmoq, ko'tarilmoq|To go up something towards the top|They climbed the mountain together.|Ular toqqa birgalikda ko'tarilishdi.|ascend, scale|descend
+=clock|/klɒk/|🕰️
+noun|A1||soat (devor yoki stol soati)|An instrument for measuring and showing time|The clock on the wall says five o'clock.|Devordagi soat beshni ko'rsatyapti.|timepiece|
+>against the clock||vaqt bilan poygalashib, shoshilinch|Doctors worked against the clock to save him.|Shifokorlar uni qutqarish uchun vaqt bilan poygalashib ishlashdi.
+=close|/kləʊz/|🚪
+verb|A1||yopmoq, yopilmoq|To move something so that an opening is covered|Please close the door when you leave.|Chiqayotganingizda iltimos eshikni yoping.|shut|open
+adjective|A2||yaqin|Near in space or time|Our house is close to the park.|Uyimiz bog'ga yaqin joylashgan.|near|far, distant
+>close call||xavfdan arang qutulish|That was a close call, we almost crashed!|Xavfdan arang qutuldik, deyarli to'qnashib ketayozdik!
+=clothes|/kləʊðz/|👕
+noun|A1|[plural]|kiyim-kechak|Things that people wear to cover their bodies|She bought some new summer clothes.|U yangi yozgi kiyimlar sotib oldi.|garments, attire|
+=club|/klʌb/|♣️
+noun|A1||klub, to'garak|An organization for people who share an interest|He joined a local chess club.|U mahalliy shaxmat klubiga a'zo bo'ldi.|society, association|
+=coat|/kəʊt/|🧥
+noun|A1||palto, kamzul|An outer piece of clothing worn to keep warm|Put on your warm coat; it's cold outside.|Issiq paltongni kiy, tashqarida sovuq.|jacket, overcoat|
+=coffee|/ˈkɒfi/|☕
+noun|A1||qahva|A hot dark drink made from roasted beans|Would you like tea or coffee?|Choy xohlaysizmi yoki qahva?||
+=cold|/kəʊld/|🥶
+adjective|A1||sovuq|Having a low temperature|The water in the river is very cold.|Daryodagi suv juda sovuq.|chilly, freezing|hot, warm
+noun|A1||shamollash|A common illness affecting the nose and throat|I stayed in bed because I had a bad cold.|Qattiq shamollaganim uchun yotoqda yotdim.|flu|
+>in cold blood||shafqatsizlarcha, sovuqqonlik bilan|The crime was committed in cold blood.|Jinoyat sovuqqonlik bilan sodir etilgan.
+=college|/ˈkɒlɪdʒ/|🎓
+noun|A1||kollej, oliygoh|A place where students study after leaving school|My sister is studying art at college.|Singlim kollejda san'at yo'nalishida o'qiyapti.|university, institute|
+=colour|/ˈkʌlə(r)/|🎨
+noun|A1||rang|The appearance that things have resulting from light|What is your favorite colour?|Sevimli rangingiz qaysi?|hue, shade|
+verb|A1||bo'yamoq|To put colour on something|The children are colouring pictures.|Bolalar rasmlarni bo'yashyapti.|paint, tint|
+>with flying colours||juda muvaffaqiyatli, a'lo darajada|She passed all her exams with flying colours.|U barcha imtihonlardan a'lo darajada o'tdi.
+=come|/kʌm/|🚶‍♂️
+verb|A1||kelmoq|To move towards the speaker or a place|Please come here for a minute.|Iltimos, bir daqiqaga bu yerga keling.|arrive, approach|go, leave
+>come true||amalga oshmoq, ro'yobga chiqmoq|I hope all your dreams come true.|Barcha orzularingiz ro'yobga chiqishiga umid qilaman.
+=common|/ˈkɒmən/|🤝
+adjective|A1||umumiy, keng tarqalgan|Happening often or found in many places|Smith is a very common surname in Britain.|Smit Britaniyada juda keng tarqalgan familiya.|usual, widespread|rare, uncommon
+>in common||umumiy jihat|We have a lot of interests in common.|Bizning umumiy qiziqishlarimiz juda ko'p.
+=company|/ˈkʌmpəni/|🏢
+noun|A1||kompaniya, firma|A business organization that makes or sells goods|He works for a large software company.|U yirik dasturiy ta'minot kompaniyasida ishlaydi.|firm, corporation|
+noun|B1||hamrohlik, davra|The fact of being with someone else|I really enjoy her company.|Men uning davrasidan juda zavqlanaman.|companionship|solitude
+>keep someone company||hamroh bo'lmoq|I will stay and keep you company.|Men qolib senga hamroh bo'laman.
+=compare|/kəmˈpeə(r)/|⚖️
+verb|A1||taqqoslamoq, solishtirmoq|To examine people or things to see how they are similar or different|Compare your answers with your partner.|Javoblaringizni sherigingizniki bilan solishtiring.|contrast|
+=complete|/kəmˈpliːt/|💯
+adjective|A1||to'liq, butun|Having all parts; whole|Please read the complete text.|Iltimos, to'liq matnni o'qing.|entire, whole|incomplete, partial
+verb|A1||tugatmoq, to'ldirmoq|To finish doing or making something|Please complete this application form.|Iltimos, ushbu ariza shaklini to'ldiring.|finish, conclude|start, begin
+=computer|/kəmˈpjuːtə(r)/|💻
+noun|A1||kompyuter|An electronic machine that stores and processes information|I use my computer for work and study.|Men kompyuterimdan ish va o'qish uchun foydalanaman.|PC, laptop|
+=concert|/ˈkɒnsət/|🎶
+noun|A1||konsert|A public performance of music|We went to a classical music concert.|Biz klassik musiqa konsertiga bordik.|show, performance|
+=conversation|/ˌkɒnvəˈseɪʃn/|🗨️
+noun|A1||suhbat|An informal talk between two or more people|We had a long conversation over tea.|Biz choy ustida uzoq suhbatlashdik.|chat, discussion|silence
+=cook|/kʊk/|👨‍🍳
+verb|A1||ovqat pishirmoq|To prepare food by heating it|My mother cooks delicious plov.|Onam mazali palov pishiradi.|prepare, bake|
+noun|A1||oshpaz|Someone who prepares and cooks food|He works as a cook in a hotel.|U mehmonxonada oshpaz bo'lib ishlaydi.|chef|
+=cooking|/ˈkʊkɪŋ/|🍳
+noun|A1||ovqat pishirish, pazandachilik|The activity of preparing food|I really enjoy cooking for my family.|Men oilam uchun ovqat pishirishni juda yaxshi ko'raman.|cuisine|
+=cool|/kuːl/|😎
+adjective|A1||salqin|Slightly cold in a pleasant way|The evening air feels nice and cool.|Kechki havo yoqimli va salqin.|chilly, fresh|warm, hot
+adjective|A1|[informal]|zo'r, ajoyib|Fashionable, attractive, or impressive|That's a really cool jacket!|Bu juda zo'r kurtka ekan!|awesome, great|uncool
+>keep your cool||xotirjamlikni saqlamoq|Try to keep your cool during the interview.|Suhbat davomida xotirjamlikni saqlashga harakat qil.
+=correct|/kəˈrekt/|✔️
+adjective|A1||to'g'ri, aniq|Right and without any mistakes|Your answer is completely correct.|Javobingiz mutlaqo to'g'ri.|right, accurate|wrong, incorrect
+verb|A1||to'g'rilamoq, tuzatmoq|To make something right by removing mistakes|The teacher corrected my pronunciation.|O'qituvchi talaffuzimni to'g'riladi.|fix, amend|
+=cost|/kɒst/|💰
+noun|A1||narx, xarajat|The amount of money needed to buy or do something|The cost of living is rising.|Yashash xarajatlari oshib bormoqda.|price, expense|
+verb|A1||turmoq (narxi)|To have a particular price|How much does this book cost?|Bu kitob qancha turadi?|price|
+>at all costs||har qanday yo'l bilan, nima bo'lsa ham|We must finish the project on time at all costs.|Loyihani nima bo'lsa ham o'z vaqtida tugatishimiz kerak.
+=could|/kʊd/|🤔
+modal verb|A1||qila olardi, mumkin|Used as the past tense of can, or to make polite requests|Could you please open the window?|Iltimos, derazani ocha olasizmi?|might|
+=country|/ˈkʌntri/|🌍
+noun|A1||mamlakat, davlat|An area of land with its own government|Uzbekistan is a sunny country.|O'zbekiston quyoshli mamlakat.|nation, state|
+noun|A2||qishloq joy, tabiat qo'yni|Land outside towns and cities|We love spending weekends in the country.|Biz dam olish kunlarini qishloqda o'tkazishni yaxshi ko'ramiz.|countryside|city, town
+=course|/kɔːs/|📚
+noun|A1||kurs, o'quv dasturi|A series of lessons on a particular subject|I am taking an online English course.|Men onlayn ingliz tili kursida o'qiyapman.|program, class|
+>of course||albatta|Can you help me? Yes, of course!|Menga yordam bera olasizmi? Ha, albatta!
+=cousin|/ˈkʌzn/|👫
+noun|A1||amakivachcha, tog'avachcha, xolavachcha, ammavachcha|A child of your aunt or uncle|My cousin is coming to visit us tomorrow.|Ertaga amakivachcham biznikiga mehmonga keladi.||
+=cow|/kaʊ/|🐄
+noun|A1||sigir|A large farm animal kept for milk or meat|The cow is eating green grass in the field.|Sigir dalada yashil o't yeyapti.|cattle|bull
+=cream|/kriːm/|🍦
+noun|A1||qaymoq, krem|The thick yellowish-white liquid that forms on milk|I like strawberries with fresh cream.|Men qulupnayni yangi qaymoq bilan yaxshi ko'raman.||
+adjective|A1||och sariq, qaymoqrang|Having a yellowish-white colour|She painted the walls a soft cream colour.|U devorlarni och qaymoqrang qilib bo'yadi.|beige|
+=create|/kriˈeɪt/|🎨
+verb|A1||yaratmoq, barpo etmoq|To make something new exist|She created a beautiful painting.|U ajoyib rasm yaratdi.|make, invent|destroy
+=culture|/ˈkʌltʃə(r)/|🏛️
+noun|A1||madaniyat|The customs, arts, and beliefs of a particular society|Uzbek culture is very rich and ancient.|O'zbek madaniyati juda boy va qadimiy.|heritage, civilization|
+=cup|/kʌp/|☕
+noun|A1||finjon, piyola, kubok|A small round container for drinking from|Would you like a cup of green tea?|Bir piyola ko'k choy xohlaysizmi?|mug|
+>not my cup of tea||mening didimga mos emas, menga yoqmaydi|Horror movies are not really my cup of tea.|Qo'rqinchli filmlar unchalik mening didimga mos emas.
+=customer|/ˈkʌstəmə(r)/|🛍️
+noun|A1||mijoz, xaridor|A person who buys goods or services from a shop or business|The shop assistant was very polite to the customer.|Sotuvchi mijozga juda xushmuomala bo'ldi.|client, buyer|seller
+=cut|/kʌt/|✂️
+verb|A1||kesmoq, qirqmoq|To divide or wound something with a sharp tool|Be careful not to cut your finger with that knife.|O'sha pichoq bilan barmog'ingni kesib olmaslikka ehtiyot bo'l.|slice, chop|
+noun|A1||kesik, jarohat|An injury made by something sharp|He had a small cut on his hand.|Uning qo'lida kichik kesik bor edi.|wound|
+>cut it out||bas qil, to'xtat|You two are making too much noise, cut it out!|Ikkovingiz juda ko'p shovqin qilyapsiz, bas qiling!
+=dad|/dæd/|👨
+noun|A1|[informal]|dada, ota|One's father|My dad taught me how to ride a bike.|Dadam menga velosiped haydashni o'rgatgan.|father, papa|mom, mum
+=dance|/dɑːns/|💃
+verb|A1||raqsga tushmoq|To move the body rhythmically to music|She loves to dance at weddings.|U to'ylarda raqsga tushishni yaxshi ko'radi.||
+noun|A1||raqs|A series of steps and movements done to music|Lazgi is a famous traditional Uzbek dance.|Lazgi mashhur an'anaviy o'zbek raqsidir.||
+=dancer|/ˈdɑːnsə(r)/|🕺
+noun|A1||raqqos, raqqosa|A person who dances or whose job is dancing|She is a professional ballet dancer.|U professional balet raqqosasi.||
+=dancing|/ˈdɑːnsɪŋ/|🪩
+noun|A1||raqs (faoliyat)|The activity of moving your body to music|Dancing is great exercise for the body.|Raqs tana uchun ajoyib mashqdir.||
+=dangerous|/ˈdeɪndʒərəs/|⚠️
+adjective|A1||xavfli|Likely to injure or harm somebody|Driving fast in the rain is very dangerous.|Yomg'irda tez haydash juda xavfli.|unsafe, risky|safe
+=dark|/dɑːk/|🌑
+adjective|A1||qorong'i, to'q|With no or very little light|It gets dark early in winter.|Qishda qorong'i erta tushadi.|dim, gloomy|light, bright
+noun|A1||qorong'ilik|The absence of light|My little brother is afraid of the dark.|Mening ukam qorong'ilikdan qo'rqadi.|darkness|light
+>in the dark||bexabar, xabardor emas|They kept us completely in the dark about the plans.|Ular bizni rejalar haqida mutlaqo bexabar qoldirishdi.

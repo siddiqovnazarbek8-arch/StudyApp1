@@ -1,0 +1,288 @@
+=nice|/naɪs/|😊
+adjective|A1||yoqimli, yaxshi, chiroyli|Pleasant, enjoyable, or kind|We had a really nice time at the park.|Biz bog'da juda yoqimli vaqt o'tkazdik.|pleasant, lovely|nasty, unpleasant
+=night|/naɪt/|🌙
+noun|A1||tun, kecha|The time of darkness between one day and the next|The stars shine brightly at night.|Kechasi yulduzlar yorqin porlaydi.|evening, nighttime|day
+>at night||kechasi, tunda|I prefer to study quietly at night.|Men kechasi tinchlikda o'qishni afzal ko'raman.
+=nine|/naɪn/|9️⃣
+number|A1||to'qqiz|The number 9|The meeting starts at nine o'clock.|Yig'ilish soat to'qqizda boshlanadi.||
+=nineteen|/ˌnaɪnˈtiːn/|🔢
+number|A1||o'n to'qqiz|The number 19|She turned nineteen last month.|U o'tgan oy o'n to'qqiz yoshga to'ldi.||
+=ninety|/ˈnaɪnti/|🔢
+number|A1||to'qson|The number 90|My great-grandmother is ninety years old.|Buvijonim to'qson yoshda.||
+=no|/nəʊ/|🚫
+determiner|A1||hech qanday, yo'q|Not any; not allowed|There is no milk left in the fridge.|Muzlatkichda umuman sut qolmadi.|none|some, any
+exclamation|A1||yo'q|Used to refuse something or disagree|No, thank you, I am not hungry.|Yo'q, rahmat, qornim och emas.|nope|yes
+>no way||aslo, hech qachon, gap bo'lishi mumkin emas|No way can I finish this in ten minutes!|Buni o'n daqiqada tugatishim aslo mumkin emas!
+=nobody|/ˈnəʊbədi/|👤
+pronoun|A1||hech kim|No person|Nobody came to the office early today.|Bugun ofisga hech kim erta kelmadi.|no one|everybody, everyone
+=no one|/ˈnəʊ wʌn/|🚫
+pronoun|A1||hech kim|No person|No one knows the secret except me.|Mendan boshqa hech kim sirni bilmaydi.|nobody|everyone, everybody
+=north|/nɔːθ/|🧭
+noun|A1||shimol|The direction towards the top of a map or to your left when facing east|Tashkent is in the north-east part of the country.|Toshkent mamlakatning shimoli-sharqiy qismida joylashgan.||south
+adjective|A1||shimoliy|In or towards the north|They traveled to the north coast.|Ular shimoliy sohilda sayohat qilishdi.|northern|south
+adverb|A1||shimolga tomon|Towards the north|Drive north for twenty kilometers.|Shimolga tomon yigirma kilometr yuring.|northward|south
+=nose|/nəʊz/|👃
+noun|A1||burun|The part of the face above the mouth used for smelling and breathing|He has a small nose and dark eyes.|Uning kichik burni va qora ko'zlari bor.||
+>under someone's nose||ko'z o'ngida, shundoqqina burnining tagida|The keys were right under my nose on the table.|Kalitlar stol ustida, shundoqqina ko'z o'ngimda ekan.
+=not|/nɒt/|❌
+adverb|A1||emas, ...maydi|Used to form a negative statement or question|I do not like cold weather.|Men sovuq ob-havoni yoqtirmayman.||
+>not at all||umuman yo'q, arzimaydi|Thank you so much. Not at all!|Katta rahmat. Arzimaydi!
+=note|/nəʊt/|📝
+noun|A1||qayd, eslatma, xat|A short piece of writing to help you remember or send a message|She left a quick note on the fridge.|U muzlatkichga qisqa eslatma qoldirib ketdi.|memo, message|
+verb|A2||payqamoq, qayd etmoq|To notice or mention something|Please note that the office closes at five.|Ofis soat beshda yopilishini inobatga oling.|notice, observe|ignore
+>take note of||inobatga olmoq, e'tibor bermoq|Take note of these important rules.|Ushbu muhim qoidalarni inobatga oling.
+=nothing|/ˈnʌθɪŋ/|🕳️
+pronoun|A1||hech narsa|Not anything; no thing|There is nothing in the box.|Qutida hech narsa yo'q.|nil, zero|everything, anything
+>for nothing||bekorga, behuda; tekinga|We waited in the rain for nothing.|Yomg'ir ostida bekorga kutdik.
+=November|/nəʊˈvembə(r)/|🍂
+noun|A1||noyabr|The eleventh month of the year|November is often rainy and cool.|Noyabr ko'pincha yomg'irli va salqin bo'ladi.||
+=now|/naʊ/|⏱️
+adverb|A1||hozir, ayni damda|At the present time|I am busy right now, can I call you later?|Men hozir bandman, keyinroq qo'ng'iroq qilsam maylimi?|at present, immediately|later, then
+>right now||hoziroq, ayni hozir|Please come to my office right now.|Iltimos, hoziroq ofisimga keling.
+=number|/ˈnʌmbə(r)/|🔢
+noun|A1||raqam, son|A symbol or word showing a quantity or position|What is your phone number?|Telefon raqamingiz necha?|digit, figure|
+=nurse|/nɜːs/|🩺
+noun|A1||hamshira|A person trained to care for sick or injured people|The nurse checked my temperature.|Hamshira haroratimni o'lchadi.||doctor
+=object|/ˈɒbdʒɪkt/|📦
+noun|A1||buyum, narsa, obyekt|A material thing that can be seen and touched|There is a strange object in the sky.|Osmonda g'alati obyekt bor.|thing, item|
+verb|B2||e'tiroz bildirmoq, qarshi chiqmoq|To say that you disagree with or oppose something|Several people objected to the new plan.|Bir necha kishi yangi rejaga e'tiroz bildirdi.|oppose, protest|agree, approve
+=o'clock|/əˈklɒk/|🕰️
+adverb|A1||soat (aniq soatni bildirishda)|Used after numbers one to twelve to show the hour|The train leaves at seven o'clock.|Poyezd soat yettida jo'naydi.||
+=October|/ɒkˈtəʊbə(r)/|🎃
+noun|A1||oktyabr|The tenth month of the year|Trees turn yellow and red in October.|Oktyabrda daraxtlar sariq va qizil rangga kiradi.||
+=of|/əv/|🔗
+preposition|A1||ning (egalik, qism yoki munosabat)|Used to show belonging, part of a whole, or relation|This is a picture of my family.|Bu mening oilamning rasmi.||
+>of course||albatta|Can you help me? Of course!|Menga yordam bera olasizmi? Albatta!
+=off|/ɒf/|🔌
+adverb|A1||uzoqlashib, o'chirilgan holda|Away from a place or position; not operating|Please turn off the lights when you leave.|Chiqayotganingizda chiroqlarni o'chiring.|away|on
+preposition|A1||...dan (pastga yoki uzoqqa)|Down or away from a surface or place|The cup fell off the table.|Piyola stoldan tushib ketdi.||on
+>day off||dam olish kuni|I have a day off tomorrow.|Ertaga mening dam olish kunim.
+=office|/ˈɒfɪs/|🏢
+noun|A1||ofis, idora|A room or building where people work at desks|My office is on the fourth floor.|Ofisim to'rtinchi qavatda joylashgan.|workplace, bureau|
+=often|/ˈɒfn/|🔁
+adverb|A1||tez-tez, ko'p hollarda|Many times; frequently|How often do you go to the gym?|Sport zaliga qanchalik tez-tez borasiz?|frequently, regularly|rarely, seldom
+=oh|/əʊ/|😮
+exclamation|A1||oh, voy|Used to express surprise, pain, fear, or realization|Oh! I forgot my wallet at home.|Oh! Hamyonimni uyda unutib qoldiribman.||
+=oil|/ɔɪl/|🛢️
+noun|A1||moy, yog'|A thick liquid that does not mix with water, used for cooking or fuel|Heat some oil in the pan before frying.|Qovurishdan oldin tovada biroz yog' qizdiring.|fat, petroleum|
+=OK|/ˌəʊˈkeɪ/|👌
+adjective|A1||yaxshi, joyida, maqbul|Satisfactory, acceptable, or feeling well|Are you OK? You look a little tired.|Yaxshimisiz? Biroz charchaganga o'xshaysiz.|fine, alright|bad, wrong
+exclamation|A1||xo'p, mayli|Used to agree or show you understand|OK, I will meet you at six.|Xo'p, seni soat oltida kutaman.|alright, sure|
+=old|/əʊld/|👴
+adjective|A1||qari, keksa|Having lived or existed for a long time|My grandfather is eighty years old.|Bobom sakson yoshda.|elderly, aged|young
+adjective|A1||eski|Used for a long time; not new|I need to buy a new pair of shoes because my old ones are worn out.|Eski poyabzallarim eskirib qolgani uchun yangisini olishim kerak.|used, ancient|new
+=on|/ɒn/|📍
+preposition|A1||ustida, da (sirt va kun)|Touching a surface; used for days and dates|The book is on the table.|Kitob stolning ustida.||under, off
+adverb|A1||yoqilgan holda, davom etayotgan holda|Operating or moving forward|Please leave the TV on.|Iltimos, televizor yoniq tursin.|running, active|off
+>on time||o'z vaqtida, kechikmay|The train arrived right on time.|Poyezd aynan o'z vaqtida yetib keldi.
+=once|/wʌns/|1️⃣
+adverb|A1||bir marta|One single time|I visited Samarkand once last year.|O'tgan yili Samarqandga bir marta borganman.||
+conjunction|A2||...gachina, darhol ...sa|As soon as|Once you finish the work, call me.|Ishni tugatishingiz bilanoq menga qo'ng'iroq qiling.|as soon as|
+>at once||darhol, shu zahotiyoq|Please come here at once!|Iltimos, shu zahotiyoq bu yerga keling!
+=one|/wʌn/|1️⃣
+number|A1||bir|The number 1|I have one brother and two sisters.|Mening bitta akam va ikkita singlim bor.|single|
+pronoun|A1||bittasi, birortasi|Used to refer to a person or thing in general|This cake is delicious; would you like one?|Bu tort mazali ekan, bittasini yeysizmi?||
+>one by one||bittalab, navbatma-navbat|The students entered the room one by one.|Talabalar xonaga bittalab kirishdi.
+=onion|/ˈʌnjən/|🧅
+noun|A1||piyoz|A round vegetable with a brown skin and white layers inside|Chop the onion finely before adding it to the pan.|Tovaga solishdan oldin piyozni mayda to'g'rang.||
+=online|/ˌɒnˈlaɪn/|🌐
+adjective|A1||onlayn, tarmoqdagi|Connected to or available on the internet|We bought our flight tickets online.|Biz parvoz chiptalarini onlayn sotib oldik.|connected|offline
+adverb|A1||onlayn, internetda|Using the internet|I work online from home.|Men uydan turib onlayn ishlayman.||offline
+=only|/ˈəʊnli/|☝️
+adverb|A1||faqat, faqatgina|No more than; exclusively|I only have ten dollars with me.|Yonimda faqat o'n dollar bor.|just, solely|
+adjective|A1||yagona|Being the best or only one of its kind|She is the only child in the family.|U oiladagi yagona farzand.|sole, single|
+=open|/ˈəʊpən/|🚪
+verb|A1||ochmoq, ochilmoq|To move a door or window so things can go through|Please open the window for some fresh air.|Toza havo kirishi uchun iltimos derazani oching.|unfasten, unlock|close, shut
+adjective|A1||ochiq|Not closed or locked|The shop is open until nine in the evening.|Do'kon kechki to'qqizgacha ochiq.|unlocked, ajar|closed, shut
+=opinion|/əˈpɪnjən/|💭
+noun|A1||fikr, nuqtai nazar|A view or judgment formed about something|What is your opinion about this movie?|Bu film haqida sizning fikringiz qanday?|view, belief|fact
+=opposite|/ˈɒpəzɪt/|↔️
+preposition|A1||qarshisida, ro'parasida|In a position facing someone or something|The bank is right opposite the post office.|Bank pochta binosining ro'parasida joylashgan.|facing, across from|
+adjective|A2||qarama-qarshi, zid|Completely different; facing the other way|They walked in opposite directions.|Ular qarama-qarshi yo'nalishlarda yurishdi.|contrary, reverse|same, similar
+=or|/ɔː(r)/|🔀
+conjunction|A1||yoki, yo|Used to connect different possibilities or choices|Would you like tea or coffee?|Choy xohlaysizmi yoki qahva?||
+=orange|/ˈɒrɪndʒ/|🍊
+noun|A1||apelsin|A round sweet citrus fruit with a thick reddish-orange skin|I peeled an orange for my little sister.|Singlim uchun bitta apelsin archib berdim.||
+adjective|A1||to'q sariq, apelsin rangli|Having a color between red and yellow|She wore a bright orange scarf.|U yorqin to'q sariq sharf taqqan edi.||
+=order|/ˈɔːdə(r)/|📋
+noun|A1||buyurtma|A request to make, supply, or deliver food or goods|Are you ready to place your order?|Buyurtma berishga tayyormisiz?|request, booking|
+verb|A1||buyurtma bermoq|To ask for food, a drink, or goods in a restaurant or shop|We ordered pizza and salad for lunch.|Biz tushlikka pitsa va salat buyurtma qildik.|request, book|
+noun|A2||tartib, ketma-ketlik|The arrangement of people or things according to rule or sequence|Please put the files in alphabetical order.|Iltimos, fayllarni alifbo tartibida joylashtiring.|arrangement, sequence|disorder, chaos
+>in order to||...ish uchun, maqsadida|I wake up early in order to exercise.|Mashq qilish uchun erta uyg'onaman.
+=other|/ˈʌðə(r)/|🔄
+determiner|A1||boshqa|Different from the one or ones already mentioned|Do you have this shirt in any other color?|Bu ko'ylakning boshqa rangi bormi?|another, different|same
+pronoun|A1||boshqasi, boshqalar|A different or additional person or thing|Some people like winter, while others prefer summer.|Ba'zilarga qish yoqsa, boshqalar yozni afzal ko'radi.||
+>each other||bir-birini, bir-biriga|They respect and support each other.|Ular bir-birini hurmat qiladilar va qo'llab-quvvatlaydilar.
+=our|/ˈaʊə(r)/|👨‍👩‍👧‍👦
+determiner|A1||bizning|Belonging to or relating to the speaker and at least one other person|This is our new house in the city.|Bu bizning shahardagi yangi uyimiz.||
+=out|/aʊt/|🚪
+adverb|A1||tashqariga, tashqarida|Away from inside a building or place|Let's go out for a walk in the fresh air.|Keling, toza havoda sayr qilish uchun tashqariga chiqaylik.|outside|in, inside
+>find out||aniqlamoq, bilib olmoq|I will find out what time the meeting starts.|Yig'ilish soat nechada boshlanishini bilib olaman.
+=outside|/ˌaʊtˈsaɪd/|🌳
+preposition|A1||tashqarisida, tashqarida|On or to the outer side of something|There is a bicycle outside the gate.|Darvoza tashqarisida bitta velosiped turibdi.|beyond|inside
+adverb|A1||tashqarida, tashqariga|In or into the open air; not inside a building|The children are playing outside.|Bolalar tashqarida o'ynashyapti.|outdoors|inside
+noun|A1||tashqi tomon|The outer side or surface of something|The outside of the house needs painting.|Uyning tashqi tomonini bo'yash kerak.|exterior|inside
+=over|/ˈəʊvə(r)/|⬆️
+preposition|A1||ustida, yuqorisida|Higher than something without touching it|A bird flew over the roof.|Qush tom ustidan uchib o'tdi.|above|under, below
+preposition|A1||...dan ortiq (miqdor yoki yosh)|More than a particular number, age, or amount|The movie lasted over two hours.|Film ikki soatdan ortiq davom etdi.|more than|under
+adverb|A1||tugagan, yakunlangan|Finished or completed|The match is finally over.|O'yin nihoyat tugadi.|finished, ended|
+=own|/əʊn/|🏠
+determiner|A1||o'z, shaxsiy|Used with a possessive to emphasize that something belongs to someone|She has her own bedroom.|Uning o'z yotoqxonasi bor.|personal|
+verb|A2||egalik qilmoq, o'ziga tegishli bo'lmoq|To have something as your property|They own a small coffee shop.|Ularning kichik qahvaxonasi bor.|possess, have|
+>on my own||o'zim, yolg'iz o'zim|I can fix this computer on my own.|Bu kompyuterni o'zim yolg'iz tuzata olaman.
+=page|/peɪdʒ/|📄
+noun|A1||sahifa, bet|One side of a sheet of paper in a book, magazine, or website|Please turn to page twenty-five.|Iltimos, yigirma beshinchi betni oching.|leaf, sheet|
+=pair|/peə(r)/|👟
+noun|A1||juft|Two things of the same kind that go together|I bought a new pair of running shoes.|Men yangi bir juft yugurish poyabzali sotib oldim.|couple, set|single
+=paper|/ˈpeɪpə(r)/|📄
+noun|A1||qog'oz|Thin material made from wood pulp used for writing or printing|Write your notes on a piece of paper.|Qaydlarini bir varaq qog'ozga yozing.|sheet|
+=paragraph|/ˈpærəɡrɑːf/|¶
+noun|A1||xatboshi, abzats|A distinct section of a piece of writing starting on a new line|Read the first paragraph carefully.|Birinchi xatboshini diqqat bilan o'qing.|section, passage|
+=parent|/ˈpeərənt/|👪
+noun|A1||ota-ona|A mother or father|Parents play an important role in a child's life.|Ota-onalar bolaning hayotida muhim rol o'ynaydi.|mother or father|child
+=park|/pɑːk/|🌳
+noun|A1||bog', istirohat bog'i|A public green area in a town with grass, trees, and paths|We walked through the park this morning.|Biz bugun ertalab bog'ni aylanib o'tdik.|garden, green|
+verb|A2||mashina qo'ymoq (to'xtatmoq)|To leave a vehicle in a particular place for a time|You can park your car over there.|Mashinangizni anavi yerga qo'yishingiz mumkin.|stop, leave|
+=part|/pɑːt/|🧩
+noun|A1||qism, bo'lak|A piece or segment of something whole|I only read the first part of the book.|Men kitobning faqat birinchi qismini o'qidim.|portion, section|whole
+>take part||ishtirok etmoq, qatnashmoq|Everyone is invited to take part in the event.|Tadbirda ishtirok etishga hamma taklif etiladi.
+=partner|/ˈpɑːtnə(r)/|🤝
+noun|A1||sherik, hamkor|A person you work, dance, or share life with|She is my business partner.|U mening biznes sherigim.|colleague, associate|
+=party|/ˈpɑːti/|🎉
+noun|A1||ziyofat, bazm, kecha|A social gathering of people for fun and celebration|We are having a birthday party on Saturday.|Shanba kuni tug'ilgan kun ziyofati o'tkazyapmiz.|celebration, gathering|
+noun|B1||partiya (siyosiy)|An organized group of people with shared political aims|He belongs to a major political party.|U yirik siyosiy partiya a'zosi.|faction|
+=pass|/pɑːs/|🎫
+verb|A1||o'tmoq (imtihondan yoki yonidan)|To succeed in a test; to go past someone or something|She passed her driving test on the first try.|U haydovchilik imtihonidan birinchi urinishdayoq o'tdi.|succeed, go past|fail
+=past|/pɑːst/|🕰️
+noun|A1||o'tmish|The time before the present|We should learn from the mistakes of the past.|Biz o'tmishdagi xatolardan saboq olishimiz kerak.|history, former times|future, present
+adjective|A1||o'tgan, avvalgi|Gone by in time and no longer existing|In past years, we traveled there every summer.|O'tgan yillarda biz u yerga har yoz borar edik.|previous, former|future, next
+preposition|A1||yonidan o'tib; ...dan oshgan (vaqt)|Going beyond; later than a given hour|The bus goes past the central station.|Avtobus markaziy vokzal yonidan o'tib ketadi.|beyond, after|
+=pay|/peɪ/|💳
+verb|A1||to'lamoq, haq to'lamoq|To give money for goods, services, or work done|Can I pay by card or cash?|Karta bilan to'lasam bo'ladimi yoki naqd pul bilanmi?|settle, remunerate|
+noun|A2||maosh, ish haqi|Money received for doing a job|Her pay increased after the promotion.|Lavozimi ko'tarilgandan keyin uning maoshi oshdi.|salary, wages|
+>pay attention||diqqat qilmoq, e'tibor bermoq|Please pay attention to the teacher's instructions.|Iltimos, o'qituvchining ko'rsatmalariga diqqat qiling.
+=pen|/pen/|🖊️
+noun|A1||ruchka|A long thin instrument for writing or drawing with ink|Do you have a blue pen I can borrow?|Menga berib turadigan ko'k ruchkangiz bormi?|biro, marker|pencil
+=pencil|/ˈpensl/|✏️
+noun|A1||qalam|A thin wooden stick with a dark core used for writing or drawing|Sketch the outline with a soft pencil.|Yumshoq qalam bilan konturini chizing.|crayon|pen
+=people|/ˈpiːpl/|👥
+noun|A1|[plural]|odamlar, xalq|Human beings in general; a nation or community|Many people enjoy traveling in autumn.|Ko'plab odamlar kuzda sayohat qilishni yoqtiradi.|persons, folk|
+=pepper|/ˈpepə(r)/|🌶️
+noun|A1||qalampir, murch|A hot-tasting spice or a colorful vegetable like bell pepper|Add a pinch of black pepper to the soup.|Sho'rvaga bir chimdim qora murch qo'shing.||
+=perhaps|/pəˈhæps/|🤔
+adverb|A1||balki, ehtimol|Used to express possibility; maybe|Perhaps we can meet tomorrow afternoon.|Balki ertaga tushdan keyin uchrasharmiz.|maybe, possibly|definitely, certainly
+=period|/ˈpɪəriəd/|⏳
+noun|A1||davr, vaqt oralig'i|A length or portion of time|We stayed there for a short period.|Biz u yerda qisqa muddat qoldik.|interval, era|
+=person|/ˈpɜːsn/|🧑
+noun|A1||shaxs, odam|An individual human being|She is a very kind and helpful person.|U juda mehribon va yordam berishga tayyor inson.|individual, human|
+=pet|/pet/|🐾
+noun|A1||uy hayvoni|An animal kept at home for companionship and pleasure|We have a small dog as a pet.|Bizda uy hayvoni sifatida kichkina it bor.|companion animal|
+=phone|/fəʊn/|📱
+noun|A1||telefon|A device used for speaking to someone at a distance|My phone battery is almost dead.|Telefonimning quvvati deyarli tugadi.|telephone, mobile|
+verb|A1||qo'ng'iroq qilmoq|To call someone using a telephone|I will phone you when I arrive.|Yetib borganimda senga qo'ng'iroq qilaman.|call, ring|
+=photo|/ˈfəʊtəʊ/|📷
+noun|A1||fotosurat, rasm|A picture taken with a camera or phone|Can I take a photo of you and your family?|Siz va oilangizni rasmga olsam maylimi?|photograph, picture|
+=photograph|/ˈfəʊtəɡrɑːf/|📸
+noun|A1||fotosurat, rasm|A picture made using a camera|This photograph was taken in Samarkand.|Bu fotosurat Samarqandda olingan.|photo, picture|
+=phrase|/freɪz/|💬
+noun|A1||ibora, so'z birikmasi|A small group of words standing together as a unit|Learn common English phrases for travel.|Sayohat uchun keng tarqalgan inglizcha iboralarni o'rganing.|expression, idiom|
+=piano|/piˈænəʊ/|🎹
+noun|A1||pianino, royal|A large keyboard musical instrument played with fingers|She has played the piano since childhood.|U bolaligidan beri pianino chaladi.||
+=picture|/ˈpɪktʃə(r)/|🖼️
+noun|A1||rasm, surat|A drawing, painting, or photograph|There is a nice picture on the wall.|Devorda chiroyli rasm bor.|image, photo|
+=piece|/piːs/|🍰
+noun|A1||bo'lak, parcha, dona|A portion or part of something|Would you like another piece of cake?|Yana bir bo'lak tort xohlaysizmi?|slice, bit|whole
+>a piece of cake||juda oson ish|Fixing that small bug was a piece of cake.|O'sha kichik xatoni tuzatish juda oson ish bo'ldi.
+=pig|/pɪɡ/|🐷
+noun|A1||cho'chqa|A farm animal with a pink or black body and a curly tail|Pigs roll in the mud to stay cool.|Cho'chqalar salqinlash uchun loyda ag'anaydi.|hog, swine|
+=pink|/pɪŋk/|🩷
+adjective|A1||pushti|Having a pale red color|She bought a soft pink sweater.|U och pushti sviter sotib oldi.||
+noun|A1||pushti rang|A pale red color|Pink is her favorite color.|Pushti uning sevimli rangi.||
+=place|/pleɪs/|📍
+noun|A1||joy, o'rin, manzil|A particular position, point, or area|Samarkand is a wonderful place to visit.|Samarqand borish uchun ajoyib joy.|spot, location|
+verb|A2||qo'ymoq, joylashtirmoq|To put something somewhere carefully|Please place the documents on my desk.|Iltimos, hujjatlarni stolimga qo'ying.|put, set|remove
+>take place||bo'lib o'tmoq, sodir bo'lmoq|The conference will take place next week.|Konferensiya keyingi hafta bo'lib o'tadi.
+=plant|/plɑːnt/|🪴
+noun|A1||o'simlik, gul|A living thing that grows in the ground and has leaves and roots|Water the indoor plants twice a week.|Xona gullariga haftada ikki marta suv quying.|flora, herb|
+verb|A2||ekmoq, o'tqazmoq|To put a seed or plant into the ground to grow|We planted apple trees in the garden.|Biz bog'ga olma ko'chatlari ekdik.|sow, cultivate|uproot
+=plastic|/ˈplæstɪk/|🛍️
+noun|A1||plastik, plastmassa|A light, strong material made from chemicals|Try to use less single-use plastic.|Bir martalik plastikdan kamroq foydalanishga harakat qiling.||
+adjective|A1||plastikdan yasalgan|Made of plastic|Don't put hot food in a plastic container.|Issiq ovqatni plastik idishga solmang.||
+=plate|/pleɪt/|🍽️
+noun|A1||tarelka, likopcha|A flat or slightly curved dish for eating or serving food|Put the bread on a clean plate.|Nonni toza tarelkaga qo'ying.|dish|
+=player|/ˈpleɪə(r)/|⚽
+noun|A1||o'yinchi, futbolchi|Someone who takes part in a sport or game|He is the best player on the team.|U jamoadagi eng yaxshi o'yinchi.|competitor, athlete|
+=please|/pliːz/|🙏
+exclamation|A1||iltimos|Used as a polite request or to accept an offer|Pass me the salt, please.|Iltimos, menga tuzni uzating.|kindly|
+verb|A2||mamnun qilmoq, xursand qilmoq|To make someone happy or satisfied|It is hard to please everyone.|Hammani mamnun qilish qiyin.|delight, satisfy|displease, annoy
+=pleasure|/ˈpleʒə(r)/|😊
+noun|A1||mamnuniyat, rohat, zavq|A feeling of happy satisfaction and enjoyment|It was a pleasure meeting you today.|Bugun siz bilan tanishganimdan mamnun bo'ldim.|delight, joy|pain, displeasure
+>with pleasure||mamnuniyat bilan, bajonidil|Can you help me carry this? With pleasure!|Buni ko'tarishga yordam bera olasizmi? Mamnuniyat bilan!
+=point|/pɔɪnt/|🎯
+noun|A1||nuqta, fikr, ma'no|A specific idea, detail, or purpose in a discussion|You make a very good point about the schedule.|Jadval bo'yicha juda o'rinli fikr bildirdingiz.|idea, aspect|
+verb|A2||ko'rsatmoq, ishora qilmoq|To direct a finger or object towards someone or something|She pointed to the tall building across the street.|U ko'chaning narigi tomonidagi baland binoga ishora qildi.|indicate, direct|
+>point out||ko'rsatib o'tmoq, ta'kidlamoq|He pointed out a small mistake in the report.|U hisobotdagi kichik xatoni ko'rsatib o'tdi.
+=police|/pəˈliːs/|🚓
+noun|A1|[plural]|politsiya|The official organization that keeps law and order|Call the police if you see an emergency.|Favqulodda holatni ko'rsangiz, politsiyaga qo'ng'iroq qiling.|law enforcement|
+=polite|/pəˈlaɪt/|🙇
+adjective|A1||xushmuomala, odobli|Having or showing behavior that is respectful and considerate|The hotel staff were very polite and helpful.|Mehmonxona xodimlari juda xushmuomala va yordamchi edi.|courteous, respectful|rude, impolite
+=pool|/puːl/|🏊
+noun|A1||basseyn, hovuz|An area of water made for swimming|We swim in the outdoor pool every summer.|Biz har yoz ochiq basseynlarda suzamiz.|swimming pool|
+=poor|/pɔː(r)/|🥀
+adjective|A1||kambag'al, kam ta'minlangan|Having little money and few possessions|They donated clothes to poor families.|Ular kam ta'minlangan oilalarga kiyim-kechak xayriya qilishdi.|needy, impoverished|rich, wealthy
+adjective|A2||yomon, sifatsiz|Of a low standard or quality|The signal is very poor in this area.|Bu hududda aloqa signali juda yomon.|inferior, weak|good, excellent
+=popular|/ˈpɒpjələ(r)/|🌟
+adjective|A1||mashhur, ommabop|Liked or admired by many people|Plov is a very popular dish in Uzbekistan.|Palov O'zbekistonda juda mashhur taom.|well-liked, favored|unpopular
+=possible|/ˈpɒsəbl/|✅
+adjective|A1||mumkin, ehtimol tutilgan|Able to be done or achieved|Is it possible to finish this by tomorrow?|Buni ertagacha tugatish mumkinmi?|feasible, achievable|impossible
+>as soon as possible||iloji boricha tezroq|Please send the report as soon as possible.|Iltimos, hisobotni iloji boricha tezroq yuboring.
+=post|/pəʊst/|✉️
+noun|A1||pochta, jo'natma|The system for sending letters and packages; mail|I received a letter in the post this morning.|Bugun ertalab pochta orqali xat oldim.|mail|
+verb|A2||joylashtirmoq, e'lon qilmoq (internetda)|To publish a message, photo, or article online|She posted a nice photo from her trip.|U sayohatidan chiroyli rasm joylashtirdi.|publish, upload|delete
+=potato|/pəˈteɪtəʊ/|🥔
+noun|A1||kartoshka|A round white vegetable with brown or red skin that grows underground|We bought two kilos of potatoes at the market.|Biz bozordan ikki kilo kartoshka sotib oldik.||
+=pound|/paʊnd/|💷
+noun|A1||funt (pul birligi yoki og'irlik o'lchovi)|The basic unit of money in the UK; a unit of weight|This book costs ten pounds.|Bu kitob o'n funt turadi.||
+=practice|/ˈpræktɪs/|🏋️
+noun|A1||amaliyot, mashq|Repeated exercise to improve a skill; regular activity|Practice makes perfect in language learning.|Til o'rganishda mashq qilish mukammallikka yetaklaydi.|rehearsal, training|theory
+=practise|/ˈpræktɪs/|🎯
+verb|A1||mashq qilmoq, shug'ullanmoq|To do something repeatedly to become better at it|She practises speaking English every day.|U har kuni ingliz tilida gapirishni mashq qiladi.|rehearse, train|
+=prefer|/prɪˈfɜː(r)/|💖
+verb|A1||afzal ko'rmoq, ustun qo'ymoq|To like one thing or person better than another|I prefer tea to coffee in the morning.|Men ertalab qahvadan ko'ra choyni afzal ko'raman.|favor, choose|
+=prepare|/prɪˈpeə(r)/|🍳
+verb|A1||tayyorlamoq, hozirlamoq|To make something or yourself ready for an event or use|She prepared a delicious meal for her guests.|U mehmonlari uchun mazali taom tayyorladi.|get ready, arrange|
+=present|/ˈpreznt/|🎁
+noun|A1||sovg'a|Something given to someone on a special occasion|He gave her a lovely birthday present.|U unga chiroyli tug'ilgan kun sovg'asini berdi.|gift|
+adjective|A2||hozirgi, mavjud|Existing or happening now|At present, we are working on a new project.|Ayni paytda biz yangi loyiha ustida ishlayapmiz.|current, existing|past, absent
+=pretty|/ˈprɪti/|🌸
+adjective|A1||chiroyli, yoqimtoy|Attractive or pleasant to look at, especially for girls or small things|What a pretty flower in the garden!|Bog'dagi naqadar yoqimtoy gul!|lovely, cute|ugly
+adverb|A2||anchagina, bir muncha|Quite; fairly|The exam was pretty easy for me.|Imtihon men uchun anchagina oson bo'ldi.|quite, fairly|
+=price|/praɪs/|🏷️
+noun|A1||narx, baho|The amount of money for which something is sold|The price of fuel went up recently.|Yaqinda yoqilg'i narxi oshdi.|cost, rate|
+=probably|/ˈprɒbəbli/|🤔
+adverb|A1||ehtimol, katta ehtimol bilan|Almost certainly; very likely|It will probably rain later today.|Bugun kechroq katta ehtimol bilan yomg'ir yog'adi.|likely, perhaps|unlikely
+=problem|/ˈprɒbləm/|⚠️
+noun|A1||muammo, masala|A difficult situation or question that needs a solution|Don't worry, we can solve this problem together.|Xavotir olma, bu muammoni birgalikda hal qila olamiz.|issue, difficulty|solution
+>no problem||muammo emas, bemalol|Can you help me for a minute? No problem!|Bir daqiqa yordam bera olasizmi? Muammo emas!
+=product|/ˈprɒdʌkt/|📦
+noun|A1||mahsulot|Something made or grown to be sold or used|Our company makes eco-friendly products.|Kompaniyamiz ekologik toza mahsulotlar ishlab chiqaradi.|goods, merchandise|
+=programme|/ˈprəʊɡræm/|📺
+noun|A1||dastur|A plan of activities, events, or a TV/radio broadcast|We watched a science programme on TV last night.|Kecha kechqurun televizorda ilmiy dastur ko'rdik.|show, schedule|
+=project|/ˈprɒdʒekt/|📊
+noun|A1||loyiha|A planned piece of work done over time to achieve a goal|They are starting a new community project.|Ular yangi ijtimoiy loyihani boshlashmoqda.|plan, scheme|
+=purple|/ˈpɜːpl/|🟣
+adjective|A1||binafsharang, siyohrang|Having a color made by mixing red and blue|She wore a purple dress to the concert.|U konsertga binafsharang ko'ylak kiydi.||
+noun|A1||binafsharang|A color between red and blue|Purple is a royal color in many cultures.|Binafsharang ko'p madaniyatlarda qirollik rangi hisoblanadi.||
+=put|/pʊt/|📥
+verb|A1||qo'ymoq, joylashtirmoq|To move something into a particular place or position|Put your keys on the table, please.|Iltimos, kalitlaringizni stolga qo'ying.|place, set|remove, take
+>put on||kiymoq; yoqmoq (musiqa/chiroq)|Put on your coat before going outside.|Tashqariga chiqishdan oldin paltongni kiy.
+=quarter|/ˈkwɔːtə(r)/|🕒
+noun|A1||chorak (to'rtdan bir qism yoki 15 daqiqa)|One of four equal parts; 15 minutes|The class starts at a quarter past nine.|Dars to'qqizdan chorak o'tganda boshlanadi.|fourth|whole
+=question|/ˈkwestʃən/|❓
+noun|A1||savol|A sentence or phrase used to ask for information|May I ask you a quick question?|Sizga qisqacha savol bersam maylimi?|query, inquiry|answer
+=quick|/kwɪk/|⚡
+adjective|A1||tez, tezkor|Done or happening in a short time|Let's grab a quick snack before the movie.|Filmdan oldin tezda biror narsa yeb olaylik.|fast, rapid|slow
+=quickly|/ˈkwɪkli/|🏃‍♂️
+adverb|A1||tez, tezda|At a fast speed or soon|Please finish your breakfast quickly.|Iltimos, nonushtangizni tezroq tugating.|fast, rapidly|slowly
+=quiet|/ˈkwaɪət/|🤫
+adjective|A1||tinch, sokin, jim|Making little or no noise; peaceful|This library is very quiet and peaceful.|Bu kutubxona juda tinch va sokin.|silent, calm|noisy, loud

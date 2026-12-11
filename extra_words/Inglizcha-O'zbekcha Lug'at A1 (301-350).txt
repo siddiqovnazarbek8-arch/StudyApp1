@@ -1,0 +1,107 @@
+=fish|/fɪʃ/|🐟
+noun|A1||baliq|An animal that lives in water and has fins and a tail|We caught three big fish in the river.|Biz daryodan uchta katta baliq tutdik.||
+verb|A2||baliq ovlamoq|To try to catch fish|My grandfather likes to fish by the lake.|Bobom ko'l bo'yida baliq ovlashni yaxshi ko'radi.|angle|
+=five|/faɪv/|5️⃣
+number|A1||besh|The number 5|The shop opens at five o'clock.|Do'kon soat beshda ochiladi.||
+=flat|/flæt/|🏢
+noun|A1||kvartira|A set of rooms for living in, usually on one floor|They rented a nice flat near the center.|Ular markazga yaqin joydan yaxshi kvartira ijaraga olishdi.|apartment|
+adjective|A2||tekis, silliq|Smooth and level, with no high or low parts|The desert stretches out flat for miles.|Cho'l ko'p kilometrlarga tekis yoyilib yotadi.|level, even|bumpy, uneven
+=floor|/flɔː(r)/|🪜
+noun|A1||pol, taxta|The lower surface of a room that you walk on|Please don't drop litter on the floor.|Iltimos, polga chiqindi tashlamang.|ground|
+noun|A1||qavat|All the rooms on the same level of a building|My office is on the third floor.|Ofisim uchinchi qavatda joylashgan.|level, story|
+=fly|/flaɪ/|✈️
+verb|A1||uchmoq|To move through the air using wings or in an aircraft|Birds fly south for the winter.|Qushlar qishda janubga uchib ketadilar.|soar, glide|land
+noun|A2||pashsha|A small insect with two wings|There is a fly on the window.|Derazada bitta pashsha o'tiribdi.||
+=follow|/ˈfɒləʊ/|👣
+verb|A1||ortidan ergashmoq, kuzatmoq|To go or come after someone or something|Follow me, I will show you the way.|Ortimdan yur, senga yo'lni ko'rsataman.|accompany, trail|lead
+verb|A2||tushunmoq, kuzatib bormoq|To understand what someone is saying or doing|Sorry, I didn't follow your explanation.|Kechirasiz, tushuntirishingizni tushuna olmadim.|understand, grasp|
+>follow up||davom ettirmoq, yakuniga yetkazmoq|We will follow up on your request tomorrow.|So'rovingizni ertaga davom ettiramiz.
+=food|/fuːd/|🍲
+noun|A1||ovqat, oziq-ovqat|Things that people or animals eat|Fresh food is important for good health.|Yangi ovqat sog'liq uchun muhim.|nourishment, fare|
+=foot|/fʊt/|🦶
+noun|A1||oyoq (panja)|The part of the body at the bottom of the leg|My left foot hurts a little.|Chap oyog'im biroz og'riyapti.||
+noun|B1||fut (uzunlik o'lchovi)|A unit for measuring length equal to 12 inches|The wall is ten feet high.|Devor o'n fut balandlikda.||
+>on foot||piyoda|It takes ten minutes to get there on foot.|U yerga piyoda borish uchun o'n daqiqa ketadi.
+=football|/ˈfʊtbɔːl/|⚽
+noun|A1||futbol|A game played by two teams of eleven players using a round ball|We watch football matches on Sunday evenings.|Biz yakshanba oqshomlarida futbol o'yinlarini ko'ramiz.|soccer|
+=for|/fɔː(r)/|🎁
+preposition|A1||uchun, maqsadida|Intended to be given to or used by someone|I bought a gift for my mother.|Onam uchun sovg'a sotib oldim.||
+preposition|A1||davomida (vaqt)|Used to show a period of time|We lived in Bukhara for five years.|Biz Buxoroda besh yil yashadik.||
+conjunction|B1|[formal]|chunki|Because|He could not come, for he was ill.|U kela olmadi, chunki kasal edi.|because, since|
+>for good||butunlay, abadiy|She moved to London for good.|U Londonga butunlay ko'chib ketdi.
+=forget|/fəˈɡet/|🧠
+verb|A1||unutmoq|To not remember something|Don't forget to lock the door!|Eshikni qulflashni unutma!|overlook, miss|remember
+=form|/fɔːm/|📋
+noun|A1||shakl, blanka, anket|A printed or online document with spaces to write information|Please fill out this registration form.|Iltimos, ushbu ro'yxatdan o'tish shaklini to'ldiring.|document, sheet|
+noun|A2||shakllanish, ko'rinish|A particular type or arrangement of something|Water can take the form of ice or steam.|Suv muz yoki bug' shaklini olishi mumkin.|shape, type|
+verb|A2||shakllantirmoq, hosil qilmoq|To begin to exist or make something exist|Dark clouds formed in the sky.|Osmonda qora bulutlar hosil bo'ldi.|create, shape|
+=forty|/ˈfɔːti/|4️⃣
+number|A1||qirq|The number 40|There are forty pages in this booklet.|Bu risolada qirqta bet bor.||
+=four|/fɔː(r)/|4️⃣
+number|A1||to'rt|The number 4|The table has four legs.|Stolning to'rtta oyog'i bor.||
+=fourteen|/ˌfɔːˈtiːn/|🔢
+number|A1||o'n to'rt|The number 14|She will be fourteen next month.|U kelasi oy o'n to'rtga kiradi.||
+=free|/friː/|🆓
+adjective|A1||bepul|Costing no money|Admission to the museum is free on Sundays.|Yakshanba kunlari muzeyga kirish bepul.|complimentary|paid
+adjective|A1||bo'sh (vaqt yoki joy)|Not busy or not being used|Are you free this evening?|Bugun kechqurun bo'shmisiz?|available|busy
+adjective|A2||erkin, ozod|Able to do what you want without control|The birds are free to fly anywhere.|Qushlar xohlagan joyiga erkin ucha oladilar.|independent, unchained|captive, restricted
+>for free||bepul|They gave us a small sample for free.|Ular bizga kichik namunani bepul berishdi.
+=Friday|/ˈfraɪdeɪ/|📅
+noun|A1||juma|The day of the week after Thursday and before Saturday|We have a family dinner every Friday.|Biz har juma kuni oilaviy kechki ovqat qilamiz.||
+=friend|/frend/|🤝
+noun|A1||do'st, o'rtoq|A person you know well and like, who is not a relative|He is my closest friend from school.|U maktabdan beri eng yaqin do'stim.|pal, companion|enemy, foe
+=friendly|/ˈfrendli/|😊
+adjective|A1||do'stona, samimiy|Kind and pleasant to others|The people in this town are very friendly.|Bu shaharchadagi odamlar juda do'stona.|kind, warm|unfriendly, hostile
+=from|/frɒm/|🛫
+preposition|A1||...dan (joy, vaqt yoki manba)|Used to show where someone or something starts|Where are you from?|Siz qayerdansiz?||to
+=front|/frʌnt/|⏩
+noun|A1||old tomon, oldi|The forward part of something|Someone is standing at the front door.|Kirish eshigi oldida kimdir turibdi.||back
+adjective|A1||oldingi, old tarafdagi|Located at the front|Sit in the front seat of the car.|Mashinaning old o'rindig'iga o'tiring.||back
+>in front of||oldida, qarshisida|There is a big tree in front of our house.|Uyimiz oldida katta daraxt bor.
+=fruit|/fruːt/|🍎
+noun|A1||meva|The sweet and fleshy product of a tree or plant containing seed|Eat plenty of fresh fruit every day.|Har kuni ko'p yangi meva yeng.||
+=full|/fʊl/|満
+adjective|A1||to'la, to'liq|Containing as much or as many as possible|The bus was completely full this morning.|Bugun ertalab avtobus butunlay to'la edi.|filled, packed|empty
+adjective|A1||to'ygan|Having eaten enough food|No more cake for me, thank you, I'm full.|Menga boshqa tort kerak emas, rahmat, qornim to'ydi.|satisfied|hungry
+=fun|/fʌn/|🎉
+noun|A1||qiziqarli vaqt, o'yin-kulgi|Enjoyment, amusement, or lighthearted pleasure|We had a lot of fun at the beach.|Biz plyajda juda miriqib o'ynadik.|enjoyment, amusement|boredom
+adjective|A1||qiziqarli, maroqli|Enjoyable or amusing|Learning English with games is fun.|O'yinlar bilan ingliz tilini o'rganish qiziqarli.|entertaining, lively|boring, dull
+>have fun||vaqtni xursand o'tkazmoq, miriqib dam olmoq|Have fun at the party tonight!|Bugun kechqurun bazmda xursand bo'ling!
+=funny|/ˈfʌni/|😂
+adjective|A1||kulgili, qiziqarli|Making you smile or laugh|He told a very funny story.|U juda kulgili voqea aytib berdi.|amusing, humorous|serious, unfunny
+adjective|A2||g'alati, shubhali|Strange or surprising|Something funny is going on here.|Bu yerda qandaydir g'alati ish bo'lyapti.|odd, strange|normal
+=future|/ˈfjuːtʃə(r)/|🔮
+noun|A1||kelajak|The period of time that will come after the present|What are your plans for the future?|Kelajak uchun rejalaringiz qanday?|prospects|past
+adjective|A2||kelgusi, kelajakdagi|Existing or happening in the time after now|In the future, cars will drive themselves.|Kelajakda mashinalar o'zi yuradi.|coming, upcoming|past
+=game|/ɡeɪm/|🎮
+noun|A1||o'yin|An activity or sport with rules in which people compete|Chess is a classic strategy game.|Shaxmat klassik strategik o'yindir.|match, sport|
+=garden|/ˈɡɑːdn/|🌻
+noun|A1||bog', hovli|A piece of land next to a house with flowers, grass, and trees|My mother grows roses in the garden.|Onam bog'da atirgul o'stiradi.|yard, lawn|
+=geography|/dʒiˈɒɡrəfi/|🗺️
+noun|A1||geografiya|The study of the Earth's surface, countries, and people|We are learning about rivers in geography class.|Geografiya darsida daryolar haqida o'rganyapmiz.||
+=get|/ɡet/|📥
+verb|A1||olmoq, qo'lga kiritmoq|To obtain, buy, or receive something|Where did you get that nice jacket?|O'sha chiroyli kurtkani qayerdan olding?|obtain, receive|give, lose
+verb|A1||yetib bormoq, bormoq|To arrive at or reach a place|What time do you get home from work?|Ishdan uyga soat nechada kelasiz?|arrive, reach|leave
+verb|A1||bo'lmoq, aylanmoq|To become|It is getting cold outside.|Tashqarida sovuq bo'lyapti.|become, grow|
+>get along||chiqishib ketmoq, yaxshi munosabatda bo'lmoq|I get along very well with my coworkers.|Hamkasblarim bilan juda yaxshi chiqishib ketaman.
+=girl|/ɡɜːl/|👧
+noun|A1||qiz bola|A female child or young woman|The little girl is drawing a picture.|Kichkina qizcha rasm chizyapti.|lass|boy
+=girlfriend|/ˈɡɜːlfrend/|💑
+noun|A1||qiz (sevgili)|A girl or woman that someone is having a romantic relationship with|He bought flowers for his girlfriend.|U sevgilisiga gullar sotib oldi.||boyfriend
+=give|/ɡɪv/|🎁
+verb|A1||bermoq|To freely transfer something to someone|Please give me your phone number.|Iltimos, telefon raqamingizni bering.|hand over, donate|take, receive
+>give up||taslim bo'lmoq, tashlamoq|Never give up on your dreams!|Orzularingizdan hech qachon voz kechmang!
+=glass|/ɡlɑːs/|🥛
+noun|A1||stakan|A container made of glass used for drinking|Pour some water into the glass.|Stakanga biroz suv quying.|cup, tumbler|
+noun|A1||shisha, oyna|A hard transparent material used for windows and bottles|Be careful, there is broken glass on the floor.|Ehtiyot bo'l, polda singan shisha bor.||
+=go|/ɡəʊ/|🚶
+verb|A1||bormoq, ketmoq|To move or travel from one place to another|I go to university every morning.|Men har kuni ertalab universitetga boraman.|travel, depart|come, arrive
+>go on||davom etmoq; sodir bo'lmoq|Please go on with your story.|Iltimos, hikoyangizni davom ettiring.
+=good|/ɡʊd/|👍
+adjective|A1||yaxshi|Of high quality or pleasing|She is a very good singer.|U juda yaxshi qo'shiqchi.|great, fine|bad, poor
+noun|A2||foyda, yaxshilik|Benefit or advantage|Exercise will do you good.|Mashq senga foyda qiladi.|benefit, advantage|harm
+>good for nothing||hech narsaga yaramaydigan|That lazy guy is good for nothing.|O'sha dangasa yigit hech narsaga yaramaydi.
+=goodbye|/ˌɡʊdˈbaɪ/|👋
+exclamation|A1||xayr, xayr-xo'sh|Used when leaving or parting from someone|Goodbye, and have a safe trip!|Xayr, yo'lingiz bexatar bo'lsin!|bye, farewell|hello
+=grandfather|/ˈɡrænfɑːðə(r)/|👴
+noun|A1||bobom, buva|The father of your father or mother|My grandfather tells great stories about the past.|Bobom o'tmish haqida ajoyib hikoyalar aytib beradi.|granddad|grandmother

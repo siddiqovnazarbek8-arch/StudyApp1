@@ -1,0 +1,130 @@
+=grandmother|/ˈɡrænmʌðə(r)/|👵
+noun|A1||buvi, momo|The mother of your father or mother|My grandmother bakes delicious bread.|Buvim mazali non yopadi.|granny, grandma|grandfather
+=great|/ɡreɪt/|🌟
+adjective|A1||ajoyib, zo'r|Very good or pleasant|We had a great time at the lake.|Biz ko'l bo'yida juda zo'r vaqt o'tkazdik.|wonderful, fantastic|terrible, awful
+adjective|A2||katta, ulkan|Large in amount, size, or degree|He made a great effort to finish on time.|U o'z vaqtida tugatish uchun katta kuch sarfladi.|huge, immense|tiny, small
+=green|/ɡriːn/|🟢
+adjective|A1||yashil|Having the color of grass or leaves|The grass in the park is bright green.|Bog'dagi o't yorqin yashil rangda.||
+noun|A1||yashil rang|The color of fresh leaves|She wore a green scarf.|U yashil sharf taqqan edi.||
+>green light||yashil chiroq, ruxsat|The project finally got the green light.|Loyihaga nihoyat yashil chiroq yoqildi.
+=grey|/ɡreɪ/|🩶
+adjective|A1||kulrang|Having a color between black and white|Dark grey clouds covered the sky.|To'q kulrang bulutlar osmonni qopladi.||
+noun|A1||kulrang (rang)|A color between black and white|He prefers grey to brown.|U jigarrangdan ko'ra kulrangni afzal ko'radi.||
+=group|/ɡruːp/|👥
+noun|A1||guruh, to'da|A number of people or things that are together|A group of tourists visited Samarkand.|Bir guruh sayyohlar Samarqandga tashrif buyurdi.|team, band|individual
+=grow|/ɡrəʊ/|🌱
+verb|A1||o'smoq, yetishmoq|To increase in size or develop|Children grow up very quickly.|Bolalar juda tez ulg'ayadilar.|develop, expand|shrink
+verb|A2||yetishtirmoq, o'stirmoq|To plant and care for plants or crops|My father grows tomatoes in the garden.|Otam bog'da pomidor yetishtiradi.|cultivate, raise|
+>grow up||ulg'aymoq, katta bo'lmoq|What do you want to be when you grow up?|Katta bo'lganda kim bo'lmoqchisan?
+=guess|/ɡes/|🤔
+verb|A1||taxmin qilmoq|To try to give an answer without knowing for sure|Can you guess how old I am?|Nechchi yoshda ekanligimni taxmin qila olasizmi?|suppose, estimate|know
+noun|A2||taxmin|An attempt to give an answer without facts|My guess is that he will arrive around six.|Mening taxminimcha, u soat oltilar atrofida keladi.|estimate, prediction|fact
+=guitar|/ɡɪˈtɑː(r)/|🎸
+noun|A1||gitara|A musical instrument with six strings|He plays acoustic guitar in the evening.|U kechqurun akustik gitara chaladi.||
+=gym|/dʒɪm/|🏋️‍♂️
+noun|A1||sport zali|A room or building with equipment for physical exercise|I go to the gym three times a week.|Men haftada uch marta sport zaliga boraman.|fitness center|
+=hair|/heə(r)/|💇
+noun|A1||soch|The fine threads that grow on the head and body|She has long dark hair.|Uning uzun qora sochlari bor.||
+>by a hair's breadth||qilni qirqgudek, arang|We missed the train by a hair's breadth.|Biz poyezddan arang qolib ketdik.
+=half|/hɑːf/|🌗
+noun|A1||yarim, yarmi|One of two equal parts of something|I ate half of the apple.|Men olmaning yarmini yedim.|moiety|whole
+determiner|A1||yarim|Equal to one half of something|We waited for half an hour.|Biz yarim soat kutdik.||whole
+adverb|A1||yarim, qisman|To the extent of one half|The glass is half full.|Stakan yarim to'la.|partly|completely
+=hall|/hɔːl/|🚪
+noun|A1||yo'lak, dahliz|A space inside the entrance of a building or house|Please leave your shoes in the hall.|Iltimos, poyabzalingizni dahlizda qoldiring.|corridor, foyer|
+noun|A2||zal, katta xona|A large room or building for meetings or events|The concert took place in the main hall.|Konsert asosiy zalda bo'lib o'tdi.|auditorium|
+=happen|/ˈhæpən/|⚡
+verb|A1||sodir bo'lmoq, yuz bermoq|To take place or occur|What happened at the meeting yesterday?|Kecha yig'ilishda nima sodir bo'ldi?|occur, take place|
+=happy|/ˈhæpi/|😊
+adjective|A1||baxtli, xursand|Feeling or showing pleasure or contentment|I am so happy to see you!|Sizni ko'rganimdan juda xursandman!|glad, joyful|sad, unhappy
+=hard|/hɑːd/|💪
+adjective|A1||qiyin, og'ir|Difficult to do, understand, or deal with|English grammar is not very hard.|Ingliz tili grammatikasi unchalik qiyin emas.|difficult, tough|easy, simple
+adjective|A1||qattiq|Firm and stiff; not easy to bend or break|This mattress is too hard for me.|Bu matras men uchun juda qattiq.|firm, solid|soft
+adverb|A1||qattiq, astoydil|With a lot of effort or force|You must study hard for the exam.|Imtihonga astoydil tayyorlanishingiz kerak.|diligently|lazily
+>hardly ever||deyarli hech qachon|I hardly ever drink coffee at night.|Men kechasi deyarli hech qachon qahva ichmayman.
+=hat|/hæt/|🎩
+noun|A1||shlyapa, bosh kiyim|A covering for the head worn outdoors|Wear a hat in the hot sun.|Issiq quyoshda bosh kiyim kiy.|cap, bonnet|
+=hate|/heɪt/|😠
+verb|A1||nafratlanmoq, yomon ko'rmoq|To dislike someone or something very strongly|I hate waking up early on cold mornings.|Men sovuq tonglarda erta uyg'onishni yomon ko'raman.|detest, loathe|love, adore
+=have|/hæv/|🤲
+verb|A1||ega bo'lmoq, bor bo'lmoq|To own, hold, or possess something|I have two brothers and one sister.|Mening ikkita akam va bitta singlim bor.|possess, own|lack
+verb|A1||ichmoq, yemoq, o'tkazmoq|Used with nouns for actions, meals, or experiences|Let's have lunch together at noon.|Keling, tushda birga tushlik qilamiz.|eat, drink, take|
+>have to||majbur bo'lmoq|I have to finish this report today.|Men bugun bu hisobotni tugatishim shart.
+=he|/hiː/|👨
+pronoun|A1||u (erkak kishi uchun)|Used to refer to a man, boy, or male animal|He works at a bank.|U bankda ishlaydi.||she
+=head|/hed/|🧠
+noun|A1||bosh|The part of the body above the neck containing the brain and eyes|He shook his head in disagreement.|U rozi emasligini bildirib bosh chayqadi.||
+noun|A2||boshliq, rahbar|The person in charge of a group or organization|She is the head of the marketing department.|U marketing bo'limi boshlig'i.|leader, chief|subordinate
+>keep your head||boshni ishlatmoq, xotirjamlikni saqlamoq|Try to keep your head in a crisis.|Inqiroz paytida xotirjamlikni saqlashga harakat qil.
+=health|/helθ/|❤️‍🩹
+noun|A1||sog'liq, salomatlik|The condition of a person's body or mind|Good health is more important than wealth.|Yaxshi sog'liq boylikdan muhimroq.|well-being, fitness|illness, disease
+=healthy|/ˈhelθi/|🥗
+adjective|A1||sog'lom, foydali|Having good health or helping to keep you well|Eating fresh fruit is a healthy habit.|Yangi meva yeyish sog'lom odat.|fit, well|unhealthy, sick
+=hear|/hɪə(r)/|👂
+verb|A1||eshitmoq|To receive or become aware of sounds through the ears|Can you hear me clearly?|Meni aniq eshityapsizmi?|listen to, perceive|
+>hear from||xabar olmoq|Have you heard from your cousin recently?|Yaqinda amakivachchangdan xabar oldingmi?
+=heart|/hɑːt/|❤️
+noun|A1||yurak, qalb|The organ in your chest that pumps blood around the body|My heart beats fast when I run.|Yugurganimda yuragim tez uradi.||
+>by heart||yoddan|She knows all the poems by heart.|U barcha she'rlarni yoddan biladi.
+=heavy|/ˈhɛvi/|🏋️
+adjective|A1||og'ir|Of great weight; difficult to lift or move|This suitcase is too heavy to carry alone.|Bu chamadon yolg'iz ko'tarish uchun juda og'ir.|weighty, massive|light
+=hello|/həˈləʊ/|👋
+exclamation|A1||salom, assalomu alaykum|Used as a greeting when meeting or answering the phone|Hello! How are you doing today?|Salom! Bugun ishlaringiz qalay?|hi, greetings|goodbye, bye
+=help|/help/|🆘
+verb|A1||yordam bermoq|To make it easier for someone to do something|Can you help me carry these books?|Bu kitoblarni ko'tarishga menga yordam bera olasizmi?|assist, aid|hinder
+noun|A1||yordam|Action that helps someone to do or get something|Thank you so much for your help.|Yordamingiz uchun katta rahmat.|assistance, support|
+>help yourself||bemalol olmoq, o'zingizga xizmat qilmoq|The food is on the table, please help yourself.|Ovqat stolda, iltimos, bemalol olavering.
+=her|/hɜː(r)/|👩
+determiner|A1||uning (ayol kishiniki)|Belonging to or relating to a female person|She forgot her umbrella on the bus.|U avtobusda soyabonini unutib qoldirdi.||his
+pronoun|A1||uni, unga (ayol kishiga)|Used as the object of a verb or preposition for a female|I saw her at the library yesterday.|Men uni kecha kutubxonada ko'rdim.||him
+=here|/hɪə(r)/|📍
+adverb|A1||bu yerda, bu yerga|In, at, or to this place|Please come here and sit down.|Iltimos, bu yerga keling va o'tiring.||there
+>here and there||u yer-bu yerda|There were a few clouds here and there in the sky.|Osmonda u yer-bu yerda biroz bulutlar bor edi.
+=hi|/haɪ/|👋
+exclamation|A1||salom|Used as a friendly greeting|Hi, Tom! Nice to see you.|Salom, Tom! Seni ko'rganimdan xursandman.|hello|bye, goodbye
+=high|/haɪ/|🏔️
+adjective|A1||baland, yuqori|Measuring a long distance from bottom to top|Mount Everest is very high.|Everest tog'i juda baland.|tall, lofty|low
+adverb|A1||baland, yuqori darajada|At or to a high level or position|The bird flew high into the sky.|Qush osmonga baland ko'tarildi.||low
+=him|/hɪm/|👨
+pronoun|A1||uni, unga (erkak kishiga)|Used as the object of a verb or preposition for a male|I gave him the book yesterday.|Men unga kecha kitobni berdim.||her
+=his|/hɪz/|👨
+determiner|A1||uning (erkak kishiniki)|Belonging to or relating to a male person|He parked his car near the entrance.|U mashinasini kirish joyi yaqiniga qo'ydi.||her
+pronoun|A1||uniki (erkak kishiniki)|Used to show that something belongs to a male person|That blue bag is his, not mine.|Anavi ko'k sumka uniki, meniki emas.||hers
+=history|/ˈhɪstri/|📜
+noun|A1||tarix|The study of past events, especially human affairs|We are studying world history this year.|Biz bu yil jahon tarixini o'rganyapmiz.||
+=hockey|/ˈhɒki/|🏒
+noun|A1||xokkey|A game played on ice or grass by two teams using curved sticks|Ice hockey is very popular in Canada.|Muz xokkeyi Kanadada juda mashhur.||
+=holiday|/ˈhɒlədeɪ/|🏖️
+noun|A1||ta'til, dam olish kuni|A time of rest from work or school, or a trip away|We are going to Turkey for our summer holiday.|Biz yozgi ta'tilga Turkiyaga ketyapmiz.|vacation, break|work
+>on holiday||ta'tilda|They are on holiday in Spain this week.|Ular shu hafta Ispaniyada ta'tilda.
+=home|/həʊm/|🏠
+noun|A1||uy, vatan|The house or apartment where you live with your family|Welcome to our home!|Uyimizga xush kelibsiz!|house, residence|
+adverb|A1||uyga, uyda|To or at the place where you live|What time do you go home from work?|Ishdan uyga soat nechada qaytasiz?|homeward|away
+>at home||uyda; o'zini erkin his qilib|Is anyone at home right now?|Hozir uyda kimdir bormi?
+=homework|/ˈhəʊmwɜːk/|📚
+noun|A1||uy vazifasi|Schoolwork that a student is asked to do at home|I have a lot of math homework tonight.|Bugun kechqurun matematikadan uy vazifam ko'p.|assignment|
+=hope|/həʊp/|🤞
+verb|A1||umid qilmoq|To want something to happen and think it is possible|I hope you pass your exam tomorrow.|Ertaga imtihondan o'tishingga umid qilaman.|expect, wish|despair
+noun|A2||umid|A feeling that something good will happen|There is still hope of winning the match.|O'yinda g'alaba qozonishga hali ham umid bor.|expectation, optimism|hopelessness
+=horse|/hɔːs/|🐎
+noun|A1||ot, faras|A large animal with four legs used for riding or racing|She knows how to ride a horse.|U ot minishni biladi.|steed, mare|
+=hospital|/ˈhɒspɪtl/|🏥
+noun|A1||shifoxona, kasalxona|A place where sick or injured people are treated|My brother works as a nurse at the city hospital.|Akam shahar shifoxonasida hamshira bo'lib ishlaydi.|clinic, infirmary|
+=hot|/hɒt/|🔥
+adjective|A1||issiq, qaynoq|Having a high temperature|Be careful, the tea is very hot.|Ehtiyot bo'l, choy juda issiq.|burning, boiling|cold, cool
+adjective|A2||achchiq (ta'mi)|Having a strong spicy taste that burns your mouth|This chili pepper is really hot.|Bu achchiq qalampir juda ham achchiq.|spicy|mild
+=hotel|/həʊˈtel/|🏨
+noun|A1||mehmonxona|A building where people pay to stay and eat|We stayed at a nice hotel near the station.|Biz vokzal yaqinidagi yaxshi mehmonxonada qoldik.|inn, lodge|
+=hour|/ˈaʊə(r)/|⏰
+noun|A1||soat (60 daqiqa)|A period of 60 minutes|The train journey takes about three hours.|Poyezd safari taxminan uch soat davom etadi.||
+>rush hour||tig'iz payt, tirbandlik vaqti|Avoid driving during rush hour if you can.|Iloji bo'lsa, tig'iz paytda mashina haydamang.
+=house|/haʊs/|🏡
+noun|A1||uy|A building for people to live in, usually for one family|They bought a new house with a big yard.|Ular katta hovlili yangi uy sotib olishdi.|home, residence|
+=how|/haʊ/|❓
+adverb|A1||qanday, qay tarzda|In what way or manner|How do you say this word in English?|Bu so'zni inglizchada qanday aytishadi?||
+adverb|A1||qancha, necha|Used to ask about degree, quantity, or health|How are you feeling today?|Bugun o'zingizni qanday his qilyapsiz?||
+>how come||nega, qanday qilib|How come you didn't come to the party?|Nega bazmga kelmading?
+=however|/haʊˈevə(r)/|🔄
+adverb|A1||lekin, biroq, shunga qaramay|Used to introduce a statement that contrasts with something said before|The weather was cold; however, we enjoyed the trip.|Ob-havo sovuq edi, biroq sayohat bizga yoqdi.|nevertheless, yet|
+=hundred|/ˈhʌndrəd/|💯
+number|A1||yuz|The number 100|There are one hundred years in a century.|Bir asrda yuz yil bor.||
