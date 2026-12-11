@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -22,6 +24,19 @@ jobs:
           unzip -q "$ZIP"
       - name: Merge extra words
         run: python3 StudyApp/tools/merge_words.py --extra extra_words --dict StudyApp/app/src/main/assets/dictionary.txt --report merge_report.txt
+      - name: Publish merged dictionary
+        run: |
+          cp StudyApp/app/src/main/assets/dictionary.txt dictionary_online.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dictionary_online.txt
+          if git diff --cached --quiet; then
+            echo "Lug'atda o'zgarish yo'q"
+          else
+            git commit -m "Lug'at yangilandi (avtomatik)"
+            git pull --rebase origin main || true
+            git push origin HEAD:main || echo "Push bajarilmadi"
+          fi
       - run: gradle assembleDebug --no-daemon
         working-directory: StudyApp
       - uses: actions/upload-artifact@v4
