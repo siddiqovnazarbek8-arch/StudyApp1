@@ -1,0 +1,248 @@
+=abandon|/əˈbændən/|🚪
+verb|B2||tark etmoq, tashlab ketmoq|To leave somebody or something completely|They had to abandon their car in the snow.|Ular mashinalarini qorda tashlab ketishga majbur bo'lishdi.|leave, desert|keep, stay
+verb|B2||voz kechmoq, to'xtatmoq|To stop doing something before it is finished|He abandoned his plans to go to university.|U universitetga kirish rejalaridan voz kechdi.|give up, quit|continue
+>abandon ship||kemani tark etmoq, ishni tashlab qochmoq|The captain gave the order to abandon ship.|Kapitan kemani tark etishga buyruq berdi.
+=absolute|/ˈæbsəluːt/|💯
+adjective|B2||mutlaq, to'liq|Total and complete|I have absolute trust in my team.|Men jamoamga mutlaq ishonaman.|total, complete|partial, limited
+>an absolute beginner||mutlaqo yangi o'rganuvchi|She is an absolute beginner at swimming.|U suzishda mutlaqo yangi o'rganuvchi.
+=absorb|/əbˈzɔːrb/|🧽
+verb|B2||shimib olmoq|To take in liquid, gas, or heat|Plants absorb carbon dioxide from the air.|O'simliklar havodan karbonat angidridni shimib oladi.|soak up, take in|release, emit
+verb|B2||o'zlashtirmoq, tushunib olmoq|To take in and understand information|It takes time to absorb all these new rules.|Barcha bu yangi qoidalarni o'zlashtirish uchun vaqt kerak.|assimilate, grasp|
+>be absorbed in||biror narsaga sho'ng'ib ketmoq|He was completely absorbed in his book.|U kitobiga butunlay sho'ng'ib ketgan edi.
+=abstract|/ˈæbstrækt/|🎨
+adjective|B2||mavhum|Existing as an idea, not as a physical thing|Love and freedom are abstract concepts.|Sevgi va erkinlik mavhum tushunchalardir.|theoretical, conceptual|concrete, physical
+noun|B2||qisqacha mazmun, annotatsiya|A short summary of a book or article|Please read the abstract before the full paper.|To'liq maqoladan oldin qisqacha mazmunni o'qing.|summary, outline|
+>in the abstract||nazariy jihatdan, umumiy olganda|We discussed the problem only in the abstract.|Biz muammoni faqat nazariy jihatdan muhokama qildik.
+=academic|/ˌækəˈdemɪk/|🎓
+adjective|B2||ilmiy, o'quvga oid|Connected with education and studying|The academic year starts in September.|O'quv yili sentabr oyida boshlanadi.|educational, scholarly|practical
+noun|B2||olim, universitet o'qituvchisi|A person who teaches or does research at a university|Many leading academics attended the conference.|Konferensiyada ko'plab yetakchi olimlar qatnashdi.|scholar, professor|
+>purely academic||faqat nazariy, amaliy foydasi yo'q|That question is purely academic now.|Bu savol hozir faqat nazariy ahamiyatga ega.
+=accent|/ˈæksent/|🗣️
+noun|B2||talaffuz, aksent|A way of pronouncing words from a particular region|She speaks English with a slight French accent.|U ingliz tilida yengil fransuz aksenti bilan gapiradi.|pronunciation, dialect|
+noun|B2||urg'u|Emphasis given to a particular syllable or word|In the word 'today', the accent is on the second syllable.|'Today' so'zida urg'u ikkinchi bo'g'inga tushadi.|stress, emphasis|
+>put the accent on||alohida urg'u bermoq|The new program puts the accent on practical skills.|Yangi dastur amaliy ko'nikmalarga alohida urg'u beradi.
+=acceptable|/əkˈseptəbl/|✅
+adjective|B2||maqbul, qabul qilsa bo'ladigan|Agreed or approved of by most people|Is this time acceptable for our meeting?|Uchrashuvimiz uchun bu vaqt maqbulmi?|satisfactory, suitable|unacceptable
+=accidentally|/ˌæksɪˈdentəli/|💥
+adverb|B2||tasodifan, bexosdan|By chance and without planning|I accidentally deleted the important file.|Men muhim faylni tasodifan o'chirib yubordim.|by chance, unintentionally|deliberately, intentionally
+=accommodate|/əˈkɒmədeɪt/|🏨
+verb|B2||joylashtirmoq|To provide a room or place to stay|The hotel can accommodate up to 300 guests.|Mehmonxona 300 tagacha mehmonni joylashtira oladi.|house, lodge|
+verb|B2||moslashmoq, hisobga olmoq|To change or adjust to meet someone's needs|We always try to accommodate special requests.|Biz har doim maxsus so'rovlarni hisobga olishga harakat qilamiz.|adapt, adjust|
+=accommodation|/əˌkɒməˈdeɪʃn/|🏠
+noun|B2||turar joy, yotoqxona|A place to live, work, or stay in|The price includes flights and hotel accommodation.|Narxga parvozlar va mehmonxonada turar joy kiradi.|housing, lodging|
+=accomplish|/əˈkʌmplɪʃ/|🏆
+verb|B2||bajarmoq, erishmoq|To succeed in doing or completing something|We accomplished all our goals this year.|Biz bu yil barcha maqsadlarimizga erishdik.|achieve, complete|fail
+=account|/əˈkaʊnt/|📊
+noun|B1||hisob raqami|An arrangement with a bank to keep money|I opened a new savings account yesterday.|Men kecha yangi jamg'arma hisob raqamini ochdim.|record, ledger|
+verb|B2||tushuntirmoq, sabab bo'lmoq|To be the explanation or cause of something|Heavy rain accounted for the delay.|Kuchli yomg'ir kechikishga sabab bo'ldi.|explain, justify|
+>take into account||inobatga olmoq|You must take his age into account.|Siz uning yoshini inobatga olishingiz kerak.
+=accountant|/əˈkaʊntənt/|🧮
+noun|B2||hisobchi, buxgalter|A person whose job is to keep financial accounts|Our accountant prepares the tax reports.|Bizning hisobchimiz soliq hisobotlarini tayyorlaydi.|bookkeeper, auditor|
+=accuracy|/ˈækjərəsi/|🎯
+noun|B2||aniqlik, to'g'rilik|The state of being exact or correct|She hits the ball with great accuracy.|U to'pni katta aniqlik bilan uradi.|precision, exactness|inaccuracy
+=accurate|/ˈækjərət/|✔️
+adjective|B2||aniq, to'g'ri|Correct and true in every detail|Please give me an accurate description of the event.|Iltimos, menga voqeaning aniq tavsifini bering.|exact, precise|inaccurate, wrong
+=accurately|/ˈækjərətli/|📏
+adverb|B2||aniq tarzda, to'g'ri|In a way that is correct in every detail|It is hard to predict the weather accurately.|Ob-havoni aniq bashorat qilish qiyin.|precisely, correctly|inaccurately
+=accuse|/əˈkjuːz/|👉
+verb|B2||ayblamoq|To say that somebody has done something wrong|They accused him of stealing the money.|Ular uni pul o'g'irlaganlikda ayblashdi.|blame, charge|defend, acquit
+=acknowledge|/əkˈnɒlɪdʒ/|🤝
+verb|B2||tan olmoq, tasdiqlamoq|To accept that something is true|He finally acknowledged his mistake.|U nihoyat o'z xatosini tan oldi.|admit, recognize|deny, ignore
+verb|B2||minnatdorchilik bildirmoq, javob bermoq|To show that you have noticed someone or received something|She smiled to acknowledge my greeting.|U mening salomimga javoban jilmaydi.|greet, respond|ignore
+=acquire|/əˈkwaɪər/|💼
+verb|B2||egallamoq, qo'lga kiritmoq|To gain something by your own efforts or buying|He acquired a good knowledge of English.|U ingliz tilini yaxshi o'zlashtirib oldi.|obtain, gain|lose, forfeit
+=activate|/ˈæktɪveɪt/|⚡
+verb|B2||faollashtirmoq, ishga tushirmoq|To make a device or process start working|Press this button to activate the alarm.|Signalni ishga tushirish uchun bu tugmani bosing.|trigger, start|deactivate, stop
+=actual|/ˈæktʃuəl/|🔍
+adjective|B2||haqiqiy, asl|Real and existing in fact|The actual cost was higher than we expected.|Haqiqiy xarajat biz kutganimizdan yuqori bo'ldi.|real, true|imaginary, fake
+>in actual fact||aslida, haqiqatda|He looks young, but in actual fact he is forty.|U yosh ko'rinadi, lekin aslida qirq yoshda.
+=adapt|/əˈdæpt/|🦎
+verb|B2||moslashmoq|To change your behavior for a new situation|It took time to adapt to the cold climate.|Sovuq iqlimga moslashish uchun vaqt kerak bo'ldi.|adjust, acclimatize|resist
+verb|B2||moslashtirmoq|To change something to make it suitable for a new use|The novel was adapted for television.|Roman televideniye uchun moslashtirildi.|modify, alter|preserve
+=addiction|/əˈdɪkʃn/|⛓️
+noun|B2||qaramlik, ruju qo'yish|The inability to stop doing something harmful|He is fighting his addiction to video games.|U video o'yinlarga bo'lgan qaramligiga qarshi kurashmoqda.|dependence, habit|
+=additional|/əˈdɪʃənl/|➕
+adjective|B2||qo'shimcha|More than was first mentioned or is usual|We need additional time to finish the project.|Loyihani tugatish uchun bizga qo'shimcha vaqt kerak.|extra, further|less, fewer
+=additionally|/əˈdɪʃənəli/|📎
+adverb|B2||qo'shimcha ravishda, bundan tashqari|In addition to what has already been mentioned|Additionally, all guests will receive a free gift.|Bundan tashqari, barcha mehmonlar bepul sovg'a olishadi.|furthermore, moreover|
+=address|/əˈdres/|📬
+noun|A1||manzil|Details of where somebody lives or works|Please write your name and address here.|Iltimos, bu yerga ismingiz va manzilingizni yozing.|location, residence|
+verb|B2||hal qilmoq, kirishmoq|To think about a problem and decide how to deal with it|We must address the problem of pollution.|Biz ifloslanish muammosini hal qilishga kirishishimiz kerak.|tackle, handle|ignore, avoid
+verb|B2||murojaat qilmoq, nutq so'zlamoq|To make a formal speech to a group of people|The president will address the nation tonight.|Prezident bugun kechqurun xalqqa murojaat qiladi.|speak to, lecture|
+=adequate|/ˈædɪkwət/|👌
+adjective|B2||yetarli, mos|Enough in quantity or good enough in quality|The room is small, but adequate for one person.|Xona kichik, lekin bir kishi uchun yetarli.|sufficient, enough|inadequate, insufficient
+=adequately|/ˈædɪkwətli/|👍
+adverb|B2||yetarli darajada|In a way that is good enough or sufficient|Make sure you are adequately dressed for winter.|Qish uchun yetarli darajada issiq kiyinganingizga ishonch hosil qiling.|sufficiently, properly|inadequately
+=adjust|/əˈdʒʌst/|🎛️
+verb|B2||sozlamoq, to'g'rilamoq|To change something slightly to make it work better|You can adjust the seat height easily.|O'rindiq balandligini osongina sozlashingiz mumkin.|regulate, fine-tune|
+verb|B2||moslashmoq|To get used to a new situation|She quickly adjusted to life in a big city.|U katta shahardagi hayotga tez moslashdi.|adapt, settle|
+=administration|/ədˌmɪnɪˈstreɪʃn/|🏛️
+noun|B2||ma'muriyat, boshqaruv|The activities of planning and organizing a business or institution|She works in the hospital administration.|U shifoxona ma'muriyatida ishlaydi.|management, governance|
+=adopt|/əˈdɒpt/|👶
+verb|B2||asrab olmoq|To take somebody else's child into your family legally|They decided to adopt a baby girl.|Ular qizaloqni asrab olishga qaror qilishdi.|foster, take in|abandon
+verb|B2||qabul qilmoq, qo'llamoq|To start to use a particular method or idea|The company adopted a new marketing strategy.|Kompaniya yangi marketing strategiyasini qabul qildi.|embrace, implement|reject
+=advance|/ədˈvɑːns/|🚀
+noun|B2||oldinga siljish, yutuq|Progress or a development in a particular activity|Recent advances in medicine have saved lives.|Tibbiyotdagi so'nggi yutuqlar ko'plab hayotlarni saqlab qoldi.|progress, breakthrough|setback, decline
+verb|B2||oldinga siljimoq|To move forward or develop|Our troops advanced towards the city.|Qo'shinlarimiz shahar tomon oldinga siljidi.|proceed, progress|retreat
+>in advance||oldindan|You need to book your tickets in advance.|Chiptalaringizni oldindan band qilishingiz kerak.
+=affair|/əˈfeər/|🗂️
+noun|B2||ish, masala|Events and activities relating to politics or public life|He is an expert in foreign affairs.|U tashqi ishlar bo'yicha mutaxassis.|matter, business|
+noun|B2||ishqiy munosabat|A secret sexual relationship|Everyone knew about his secret affair.|Hamma uning maxfiy ishqiy munosabatidan xabardor edi.|romance, relationship|
+=affordable|/əˈfɔːrdəbl/|💵
+adjective|B2||hamyonbop, arzon|Cheap enough that people can pay for it|They offer quality clothes at affordable prices.|Ular sifatli kiyimlarni hamyonbop narxlarda taklif qilishadi.|inexpensive, reasonable|expensive, costly
+=afterwards|/ˈɑːftərwərdz/|⏭️
+adverb|B2||keyinchalik, so'ngra|At a later time after an event|We had dinner and went for a walk afterwards.|Biz kechki ovqat yedik va so'ngra sayrga chiqdik.|later, subsequently|beforehand, previously
+=agency|/ˈeɪdʒənsi/|🏢
+noun|B2||agentlik, idora|A business that provides a particular service|We booked our trip through a travel agency.|Biz sayohatimizni sayyohlik agentligi orqali band qildik.|bureau, office|
+=agenda|/əˈdʒendə/|📋
+noun|B2||kun tartibi|A list of items to be discussed at a meeting|What is the first item on the agenda?|Kun tartibidagi birinchi masala nima?|schedule, program|
+>hidden agenda||yashirin maqsad|I suspect he has a hidden agenda in this deal.|Menimcha, uning bu kelishuvda yashirin maqsadi bor.
+=aggressive|/əˈɡresɪv/|😠
+adjective|B2||tajovuzkor, agressiv|Angry and behaving in a threatening way|Some dogs become aggressive when they are scared.|Ba'zi itlar qo'rqqanida tajovuzkor bo'lib qoladi.|hostile, violent|peaceful, gentle
+=agriculture|/ˈæɡrɪkʌltʃər/|🚜
+noun|B2||qishloq xo'jaligi|The science or practice of farming|Most of the land here is used for agriculture.|Bu yerdagi yerlarning ko'p qismi qishloq xo'jaligi uchun ishlatiladi.|farming, cultivation|industry
+=aid|/eɪd/|🩹
+noun|B2||yordam, ko'mak|Money, food, or help sent to those in need|Emergency aid was sent to the disaster area.|Ofat hududiga shoshilinch yordam yuborildi.|help, assistance|hindrance
+verb|B2||yordam bermoq|To help somebody or something|This medicine aids digestion.|Bu dori ovqat hazm qilishga yordam beradi.|assist, support|hinder, obstruct
+>first aid||birinchi tibbiy yordam|Everyone should learn basic first aid.|Har bir kishi asosiy birinchi tibbiy yordamni o'rganishi kerak.
+=aircraft|/ˈeərkrɑːft/|✈️
+noun|B2||samolyot, havo kemasi|Any vehicle that can fly|The airport handles hundreds of aircraft daily.|Aeroport har kuni yuzlab samolyotlarga xizmat ko'rsatadi.|airplane, plane|
+=alarm|/əˈlɑːrm/|🚨
+noun|B1||budilnik, signalizatsiya|A loud noise or signal that warns of danger|The fire alarm went off at midnight.|Yong'in signalizatsiyasi yarim tunda ishlab ketdi.|siren, alert|
+verb|B2||xavotirga solmoq, qo'rqitmoq|To make somebody anxious or afraid|I did not want to alarm you with the bad news.|Men yomon xabar bilan sizni xavotirga solishni xohlamadim.|frighten, worry|calm, reassure
+>raise the alarm||xavf haqida ogohlantirmoq|A neighbor noticed the smoke and raised the alarm.|Qo'shni tutunni payqab, xavf haqida ogohlantirdi.
+=albeit|/ˌɔːlˈbiːɪt/|🔄
+conjunction|B2|[formal]|garchi, bo'lsa-da|Although|He accepted the job, albeit with some hesitation.|U biroz ikkilanish bilan bo'lsa-da, ishni qabul qildi.|although, though|
+=alert|/əˈlɜːrt/|⚠️
+adjective|B2||hushyor, ogoh|Quick to see, understand, and act|Drivers must stay alert on long journeys.|Haydovchilar uzoq safarlarda hushyor bo'lishlari kerak.|watchful, attentive|careless, distracted
+verb|B2||ogohlantirmoq|To warn somebody of danger or a problem|Police alerted the public to the danger.|Politsiya aholini xavf haqida ogohlantirdi.|warn, notify|
+noun|B2||ogohlantirish, xavf signali|A warning of danger|Troops were put on high alert.|Qo'shinlar yuqori shaylik holatiga keltirildi.|warning, alarm|
+>on the alert||shay holatda, hushyor|Security guards are always on the alert.|Qo'riqchilar har doim shay holatda turishadi.
+=alien|/ˈeɪliən/|👽
+noun|B2||o'zga sayyoralik|A creature from another world|Do you believe in aliens from outer space?|Siz koinotdan kelgan o'zga sayyoraliklarga ishonasizmi?|extraterrestrial|native, local
+adjective|B2||begona, yot|Strange and unfamiliar|Such behavior is completely alien to his nature.|Bunday xatti-harakat uning tabiatiga mutlaqo yot.|foreign, unfamiliar|familiar, native
+=alongside|/əˌlɒŋˈsaɪd/|🛤️
+preposition|B2||yonma-yon, yonida|Next to or at the side of something|A police car pulled up alongside us.|Politsiya mashinasi bizning yonimizga kelib to'xtadi.|beside, next to|
+adverb|B2||birga, yonma-yon|Together with someone or something|Volunteers worked alongside professional doctors.|Ko'ngillilar professional shifokorlar bilan birga ishladilar.|together|
+=alter|/ˈɔːltər/|✂️
+verb|B2||o'zgartirmoq|To become different or make something different|Nothing can alter my decision.|Hech narsa mening qarorimni o'zgartira olmaydi.|change, modify|keep, maintain
+=altogether|/ˌɔːltəˈɡeðər/|💯
+adverb|B2||butunlay, tamoman|Completely and totally|The rain stopped altogether in the afternoon.|Tushdan keyin yomg'ir butunlay to'xtadi.|completely, entirely|partly
+adverb|B2||hammasi bo'lib, jami|In total|There were twenty people there altogether.|U yerda hammasi bo'lib yigirma kishi bor edi.|in total, overall|
+=ambitious|/æmˈbɪʃəs/|🏔️
+adjective|B2||ulkan maqsadli, shuhratparast|Determined to be successful, rich, or powerful|She is an ambitious young lawyer.|U ulkan maqsadli yosh huquqshunos.|determined, aspiring|unambitious, lazy
+=ambulance|/ˈæmbjələns/|🚑
+noun|B2||tez yordam mashinasi|A vehicle for taking sick or injured people to hospital|Somebody called an ambulance after the accident.|Baxtsiz hodisadan keyin kimdir tez yordam chaqirdi.|emergency vehicle|
+=amount|/əˈmaʊnt/|💰
+noun|A2||miqdor, summa|A quantity of something|He spent a large amount of money on his car.|U mashinasiga katta miqdorda pul sarfladi.|quantity, sum|
+verb|B2||tashkil etmoq, teng bo'lmoq|To add up to or be equal to something|His debts amount to over ten thousand dollars.|Uning qarzlari o'n ming dollardan oshadi.|total, equal|
+>amount to nothing||hech narsaga arzimamoq, natija bermaslik|All their hard work amounted to nothing.|Ularning barcha mashaqqatli mehnati hech qanday natija bermadi.
+=amusing|/əˈmjuːzɪŋ/|😄
+adjective|B2||kulgili, zavqli|Funny and giving pleasure|He told a very amusing story about his trip.|U sayohati haqida juda kulgili hikoya aytib berdi.|funny, entertaining|boring, dull
+=analyst|/ˈænəlɪst/|📈
+noun|B2||tahlilchi|A person whose job is to examine facts or data|Financial analysts expect prices to rise.|Moliyaviy tahlilchilar narxlar ko'tarilishini kutishmoqda.|examiner, researcher|
+=ancestor|/ˈænsestər/|🌳
+noun|B2||ajdod|A person in your family who lived a long time ago|Her ancestors came from Central Asia.|Uning ajdodlari Markaziy Osiyodan kelgan.|forefather, predecessor|descendant
+=anger|/ˈæŋɡər/|😡
+noun|B2||g'azab, jahl|The strong feeling you have when something is unfair|He found it hard to control his anger.|U g'azabini jilovlashga qiynaldi.|rage, fury|calmness, joy
+=angle|/ˈæŋɡl/|📐
+noun|B2||burchak|The space between two lines that join|A triangle has three angles.|Uchburchakning uchta burchagi bor.|corner, bend|
+noun|B2||nuqtai nazar|A particular way of thinking about a situation|Try looking at the problem from a different angle.|Muammoga boshqa nuqtai nazardan qarashga harakat qiling.|perspective, viewpoint|
+=animation|/ˌænɪˈmeɪʃn/|🎬
+noun|B2||animatsiya, multfilm|The process of making films in which drawings appear to move|Computer animation is used in many modern movies.|Ko'plab zamonaviy filmlarda kompyuter animatsiyasi qo'llaniladi.|cartoon, graphics|
+=anniversary|/ˌænɪˈvɜːrsəri/|🎂
+noun|B2||yubiley, yillik sana|A date that is an exact number of years after an event|Today is our fifth wedding anniversary.|Bugun bizning to'yimizning besh yillik yubileyi.|jubilee, commemoration|
+=annual|/ˈænjuəl/|📅
+adjective|B2||yillik|Happening once every year|The company holds an annual meeting in May.|Kompaniya may oyida yillik yig'ilish o'tkazadi.|yearly|monthly, daily
+=annually|/ˈænjuəli/|🗓️
+adverb|B2||har yili|Once a year|The festival takes place annually in August.|Festival har yili avgust oyida bo'lib o'tadi.|yearly, every year|
+=anticipate|/ænˈtɪsɪpeɪt/|🔮
+verb|B2||oldindan kutmoq, bashorat qilmoq|To expect something to happen and prepare for it|We do not anticipate any major problems.|Biz hech qanday jiddiy muammolarni kutmayapmiz.|expect, foresee|doubt
+=anxiety|/æŋˈzaɪəti/|😰
+noun|B2||xavotir, tashvish|The state of feeling nervous or worried|Waiting for exam results causes a lot of anxiety.|Imtihon natijalarini kutish katta xavotir uyg'otadi.|worry, nervousness|calmness, peace
+=anxious|/ˈæŋkʃəs/|😟
+adjective|B2||xavotirli, tashvishlangan|Feeling worried or nervous|Parents are naturally anxious about their children.|Ota-onalar tabiiy ravishda farzandlaridan xavotir olishadi.|worried, nervous|calm, relaxed
+=apology|/əˈpɒlədʒi/|🙏
+noun|B2||uzr, kechirim|A statement saying sorry for doing something wrong|You owe him an apology for your rude words.|Qo'pol so'zlaringiz uchun undan uzr so'rashingiz kerak.|excuse, regret|
+>make an apology||uzr so'ramoq|The company made a public apology for the error.|Kompaniya xato uchun omma oldida uzr so'radi.
+=apparent|/əˈpærənt/|👁️
+adjective|B2||aniq, ravshan|Easy to see or understand|It soon became apparent that he was lying.|Uning yolg'on gapirayotgani tezda ravshan bo'ldi.|obvious, clear|hidden, unclear
+=apparently|/əˈpærəntli/|🤔
+adverb|B2||aftidan, ko'rinishidan|According to what you have heard or read|Apparently, they are moving to another city.|Aftidan, ular boshqa shaharga ko'chib ketishmoqda.|seemingly, evidently|
+=appeal|/əˈpiːl/|📣
+noun|B2||murojaat, iltimos|A serious and urgent request for help or money|The charity launched an appeal for flood victims.|Xayriya tashkiloti suv toshqini qurbonlari uchun murojaat e'lon qildi.|plea, request|
+noun|B2||joziba, qiziqish|A quality that makes something attractive|This movie has great appeal for young people.|Bu film yoshlar uchun katta jozibaga ega.|attraction, charm|
+verb|B2||murojaat qilmoq, jalb qilmoq|To attract or interest somebody|The idea of working abroad really appeals to me.|Chet elda ishlash g'oyasi meni juda jalb qiladi.|attract, interest|repel, bore
+=applicant|/ˈæplɪkənt/|📝
+noun|B2||nomzod, arizachi|A person who makes a formal request for a job or place|There were over fifty applicants for the job.|Bu ish uchun ellikdan ortiq nomzod bor edi.|candidate, contender|
+=approach|/əˈprəʊtʃ/|🚶
+noun|B2||yondashuv, usul|A way of dealing with somebody or something|We need a new approach to teaching languages.|Bizga tillarni o'qitishda yangi yondashuv kerak.|method, strategy|
+verb|B2||yaqinlashmoq|To come near to somebody or something in distance or time|Winter is approaching, so days are getting colder.|Qish yaqinlashmoqda, shuning uchun kunlar sovib bormoqda.|near, advance|leave, depart
+=appropriate|/əˈprəʊpriət/|👔
+adjective|B2||mos, munosib|Suitable or acceptable for the circumstances|Jeans are not appropriate for a formal wedding.|Jinsi shim rasmiy to'y uchun mos emas.|suitable, proper|inappropriate, unsuitable
+=appropriately|/əˈprəʊpriətli/|👌
+adverb|B2||mos ravishda, o'rinli|In a way that is suitable for the situation|Please make sure you are dressed appropriately.|Iltimos, vaziyatga mos ravishda kiyinganingizga ishonch hosil qiling.|suitably, properly|inappropriately
+=approval|/əˈpruːvl/|👍
+noun|B2||ma'qullash, ruxsat|Official permission or agreement|We cannot start building without the council's approval.|Kengash ruxsatisiz qurilishni boshlay olmaymiz.|permission, consent|disapproval, rejection
+=approve|/əˈpruːv/|✔️
+verb|B2||ma'qullamoq, tasdiqlamoq|To officially agree to a plan or request|The committee approved the new budget.|Qo'mita yangi byudjetni tasdiqladi.|accept, authorize|reject, disapprove
+=arise|/əˈraɪz/|🌅
+verb|B2||paydo bo'lmoq, yuzaga kelmoq|To happen or start to exist|A new problem has arisen during the test.|Sinov paytida yangi muammo yuzaga keldi.|occur, emerge|disappear
+=armed|/ɑːrmd/|🔫
+adjective|B2||qurollangan|Carrying a weapon or weapons|The police warned that the suspect was armed.|Politsiya gumondorning qurollanganligi haqida ogohlantirdi.|equipped|unarmed
+=arms|/ɑːrmz/|⚔️
+noun|B2|[plural]|qurol-yarog'|Weapons used by the military|The country spends millions on arms every year.|Mamlakat har yili qurol-yarog'ga millionlab pul sarflaydi.|weapons, weaponry|
+>up in arms||qattiq norozi bo'lmoq|Local residents are up in arms about the new road.|Mahalliy aholi yangi yo'ldan qattiq norozi.
+=arrow|/ˈærəʊ/|🏹
+noun|B2||o'q, strelka|A thin stick with a sharp point, or a sign showing direction|Follow the arrows to find the exit.|Chiqish joyini topish uchun strelkalarga ergashing.|pointer, dart|
+=artificial|/ˌɑːrtɪˈfɪʃl/|🤖
+adjective|B2||sun'iy|Made by people to copy something natural|This drink contains no artificial colors.|Bu ichimlik tarkibida sun'iy bo'yoqlar yo'q.|synthetic, fake|natural, real
+>artificial intelligence||sun'iy intellekt|Artificial intelligence is changing modern technology.|Sun'iy intellekt zamonaviy texnologiyalarni o'zgartirmoqda.
+=artistic|/ɑːrˈtɪstɪk/|🖌️
+adjective|B2||badiiy, san'atga oid|Connected with art or showing skill in art|She comes from a very artistic family.|U juda san'atsevar oiladan chiqqan.|creative, aesthetic|unimaginative
+=artwork|/ˈɑːrtwɜːrk/|🖼️
+noun|B2||san'at asari, bezak tasvir|Pictures, photographs, or paintings prepared for display|The museum displays artwork by local artists.|Muzeyda mahalliy rassomlarning san'at asarlari namoyish etiladi.|art, illustration|
+=ashamed|/əˈʃeɪmd/|😳
+adjective|B2||uyalgan, xijolatli|Feeling shame or embarrassment about something|You should be ashamed of telling such lies.|Bunday yolg'on gapirganingizdan uyalishingiz kerak.|embarrassed, guilty|proud
+=aside|/əˈsaɪd/|↔️
+adverb|B2||chetga, bir chekkaga|To one side or out of the way|He stepped aside to let the old woman pass.|U keksa ayolni o'tkazib yuborish uchun chetga chiqdi.|to the side, apart|
+>aside from||bundan tashqari|Aside from a few scratches, the car was undamaged.|Bir nechta tirnalishlardan tashqari, mashinaga zarar yetmagan edi.
+=aspect|/ˈæspekt/|🧩
+noun|B2||jihat, tomon|A particular part or feature of a situation|Climate change affects every aspect of our lives.|Iqlim o'zgarishi hayotimizning har bir jihatiga ta'sir qiladi.|feature, facet|
+=assess|/əˈses/|⚖️
+verb|B2||baholamoq|To make a judgment about the quality or value of something|Exams are used to assess a student's knowledge.|Imtihonlar talabaning bilimini baholash uchun ishlatiladi.|evaluate, judge|
+=assessment|/əˈsesmənt/|📋
+noun|B2||baholash, baho|An opinion or judgment about something|What is your assessment of the current situation?|Hozirgi vaziyatga sizning bahongiz qanday?|evaluation, appraisal|
+=asset|/ˈæset/|💎
+noun|B2||boylik, aktiv, qimmatli jihat|A person or thing that is valuable or useful|Knowing foreign languages is a great asset.|Chet tillarini bilish katta boylikdir.|advantage, resource|liability, handicap
+=assign|/əˈsaɪn/|📌
+verb|B2||tayinlamoq, topshirmoq|To give somebody a particular job or responsibility|The teacher assigned a new task to each student.|O'qituvchi har bir talabaga yangi vazifa topshirdi.|allocate, designate|
+=assistance|/əˈsɪstəns/|🆘
+noun|B2||yordam, ko'mak|Help or support|Do you need any assistance with your bags?|Sumkalaringizni ko'tarishda yordam kerakmi?|help, aid|hindrance
+=associate|/əˈsəʊsieɪt/|🔗
+verb|B2||bog'lamoq, tasavvur qilmoq|To make a connection between things in your mind|Most people associate summer with holidays.|Ko'pchilik yozni ta'til bilan bog'laydi.|connect, link|separate, dissociate
+=associated|/əˈsəʊsieɪtɪd/|🔄
+adjective|B2||bog'liq, aloqador|Connected with something else|There are health risks associated with smoking.|Chekish bilan bog'liq sog'liq uchun xavflar mavjud.|connected, related|unrelated
+=association|/əˌsəʊsiˈeɪʃn/|🤝
+noun|B2||uyushma, assotsiatsiya|An official group of people with a shared purpose|He is a member of the Writers' Association.|U Yozuvchilar uyushmasining a'zosi.|organization, union|
+noun|B2||bog'liqlik, aloqa|A connection or relationship between things|We have a long association with this company.|Bizning bu kompaniya bilan uzoq yillik aloqamiz bor.|connection, link|separation
+=assume|/əˈsjuːm/|💭
+verb|B2||taxmin qilmoq, faraz qilmoq|To think something is true without having proof|I assumed you knew about the meeting.|Men uchrashuv haqida bilasiz deb taxmin qilgan edim.|presume, suppose|know, prove
+=assumption|/əˈsʌmpʃn/|🤔
+noun|B2||taxmin, faraz|A belief that something is true without proof|We cannot make decisions based on assumptions.|Biz taxminlarga asoslanib qaror qabul qila olmaymiz.|presumption, guess|fact, proof
+=assure|/əˈʃʊər/|🛡️
+verb|B2||ishontirmoq|To tell somebody that something is definitely true|I can assure you that your money is safe.|Pulingiz xavfsiz ekanligiga sizni ishontira olaman.|guarantee, promise|
+=astonishing|/əˈstɒnɪʃɪŋ/|😲
+adjective|B2||hayratlanarli|Very surprising and difficult to believe|She ran the race in an astonishing time.|U poygani hayratlanarli vaqt ichida yugurib o'tdi.|amazing, astounding|ordinary, dull
+=attachment|/əˈtætʃmənt/|📎
+noun|B2||ilova (fayl)|A document sent together with an email|Please open the file in the email attachment.|Iltimos, elektron pochta ilovasidagi faylni oching.|enclosure, file|
+noun|B2||mehr, bog'liqlik|A strong feeling of affection for someone or something|Children often form a strong attachment to their pets.|Bolalar ko'pincha uy hayvonlariga qattiq bog'lanib qolishadi.|affection, bond|detachment
+=attempt|/əˈtempt/|🧗
+noun|B2||urinish|An act of trying to do something difficult|He passed his driving test on the first attempt.|U haydovchilik imtihonidan birinchi urinishdayoq o'tdi.|effort, try|
+verb|B2||urinib ko'rmoq|To try to do something difficult|They attempted to climb the highest mountain.|Ular eng baland tog'ga chiqishga urinib ko'rishdi.|try, endeavor|
+=auction|/ˈɔːkʃn/|🔨
+noun|B2||auksion, kimoshdi savdosi|A public sale where things go to the highest bidder|The painting was sold at auction for a million dollars.|Rasm kimoshdi savdosida bir million dollarga sotildi.|public sale|
+=audio|/ˈɔːdiəʊ/|🎧
+adjective|B2||audio, ovozli|Connected with recorded sound|The museum offers an audio guide in five languages.|Muzey besh tilda audio gid taklif etadi.|sound, acoustic|visual
+=automatic|/ˌɔːtəˈmætɪk/|⚙️
+adjective|B2||avtomatik|Working by itself without human control|The building has automatic sliding doors.|Binoda avtomatik suriluvchi eshiklar bor.|automated, mechanical|manual

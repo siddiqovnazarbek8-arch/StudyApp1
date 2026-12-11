@@ -1,0 +1,480 @@
+=examination|/ɪɡˌzæmɪˈneɪʃn/|📝
+noun|B2||imtihon, tekshiruv|A formal test of knowledge or a careful inspection|Students are preparing for their final examinations.|Talabalar yakuniy imtihonlarga tayyorgarlik ko'rishmoqda.|exam, inspection|
+=exception|/ɪkˈsepʃn/|⚠️
+noun|B2||istisno|A person or thing that is not included in a general rule|Everyone arrived on time, with one exception.|Hamma o'z vaqtida keldi, bitta istisnodan tashqari.|exclusion, anomaly|rule, norm
+>with the exception of||bundan mustasno, dan tashqari|All shops are open on Sunday with the exception of this one.|Barcha do'konlar yakshanba kuni ochiq, bundan bu do'kon mustasno.
+=excessive|/ɪkˈsesɪv/|📈
+adjective|B2||haddan tashqari ko'p, me'yordan ortiq|Greater than what seems reasonable or appropriate|The doctor advised him to reduce excessive salt intake.|Shifokor unga tuzni haddan tashqari ko'p iste'mol qilishni kamaytirishni maslahat berdi.|extreme, undue|moderate, reasonable
+=exclude|/ɪkˈskluːd/|🚫
+verb|B2||chiqarib tashlamoq, istisno qilmoq|To deliberately not include something or somebody|The price excludes taxes and delivery fees.|Narxga soliqlar va yetkazib berish to'lovlari kiritilmagan.|omit, rule out|include, admit
+=excuse|/ɪkˈskjuːz/|🙏
+verb|B2||kechirmoq, uzrli deb bilmoq|To forgive somebody for something minor|Please excuse me for being late this morning.|Bugun ertalab kechikkanim uchun meni kechiring.|forgive, pardon|blame, condemn
+noun|/ɪkˈskjuːs/|💬|bahona, uzr|A reason given to explain a mistake or failure|He always has an excuse for not doing homework.|U uy vazifasini bajarmaslikka doim bir bahona topadi.|alibi, justification|reason
+=executive|/ɪɡˈzekjətɪv/|👔
+noun|B2||rahbar, ijrochi direktor|A person with a senior manager position in a business|She was promoted to senior marketing executive.|U katta marketing ijrochi direktori lavozimiga ko'tarildi.|manager, director|employee, intern
+adjective|B2||ijroiya, boshqaruvga oid|Connected with managing business or making decisions|The board has executive power over company policy.|Boshqaruv kengashi kompaniya siyosati bo'yicha ijroiya vakolatiga ega.|administrative, managerial|
+=exhibit|/ɪɡˈzɪbɪt/|🖼️
+verb|B2||namoyish etmoq, ko'rgazmaga qo'ymoq|To show something publicly in a gallery or museum|The artist is exhibiting new paintings next month.|Rassom kelasi oy yangi rasmlarini ko'rgazmaga qo'ymoqda.|display, show|hide, conceal
+noun|B2||eksponat|An object shown to the public in a museum or exhibition|Visitors are not allowed to touch the exhibits.|Mehmonlarga eksponatlarga tegishga ruxsat berilmaydi.|item, display|
+=exhibition|/ˌeksɪˈbɪʃn/|🏛️
+noun|B2||ko'rgazma|A public display of art, products, or historical items|We visited a photography exhibition at the gallery.|Biz galereyadagi fotosuratlar ko'rgazmasiga bordik.|show, display|
+=existence|/ɪɡˈzɪstəns/|🌍
+noun|B2||mavjudlik, borliq|The state or fact of being real or alive|Scientists study the existence of water on other planets.|Olimlar boshqa sayyoralarda suvning mavjudligini o'rganadilar.|being, survival|nonexistence
+=exit|/ˈeksɪt/|🚪
+noun|B2||chiqish joyi, chiqish|A way out of a building, room, or vehicle|Emergency exits must remain unlocked at all times.|Favqulodda chiqish joylari doim ochiq holatda turishi kerak.|way out, departure|entrance, entry
+verb|B2||chiqmoq, tark etmoq|To go out of a place or leave a program|Please exit the building quietly when the bell rings.|Qo'ng'iroq chalinganda binodan jimgina chiqing.|leave, depart|enter, arrive
+=exotic|/ɪɡˈzɒtɪk/|🌴
+adjective|B2||ekzotik, g'ayrioddiy|Unusual and exciting because of coming from far away|They bought exotic fruits at the tropical market.|Ular tropik bozordan ekzotik mevalar sotib olishdi.|foreign, unusual|familiar, ordinary
+=expand|/ɪkˈspænd/|📈
+verb|B2||kengaytirmoq, kengaymoq|To become larger or make something greater in size or scope|The company plans to expand into new markets.|Kompaniya yangi bozorlarga kengayishni rejalashtirmoqda.|enlarge, grow|shrink, contract
+=expectation|/ˌekspekˈteɪʃn/|🔮
+noun|B2||kutish, umid|A belief that something will happen or be a certain way|Exam results exceeded all our expectations.|Imtihon natijalari barcha kutganlarimizdan oshib ketdi.|anticipation, hope|surprise
+=expedition|/ˌekspəˈdɪʃn/|🧭
+noun|B2||ekspeditsiya, safar|An organized journey for a particular scientific or exploration purpose|They joined a polar expedition to study glaciers.|Ular muzliklarni o'rganish uchun qutb ekspeditsiyasiga qo'shilishdi.|journey, voyage|
+=expense|/ɪkˈspens/|💸
+noun|B2||xarajat, chiqim|The money that you spend on something|Travel expenses are covered by the company.|Safar xarajatlari kompaniya tomonidan qoplanadi.|cost, expenditure|income, profit
+>at the expense of||hisobiga, zarariga|He built his career at the expense of his health.|U sog'lig'i hisobiga o'z karyerasini qurdi.
+=expensive|/ɪkˈspensɪv/|💎
+adjective|A2||qimmat|Costing a lot of money|That watch is too expensive for me to buy.|Bu soat men sotib olishim uchun juda qimmat.|costly, pricey|cheap, inexpensive
+=experienced|/ɪkˈspɪəriənst/|🧠
+adjective|B2||tajribali|Having skill or knowledge from doing something for a long time|We need an experienced engineer for this project.|Bu loyiha uchun bizga tajribali muhandis kerak.|skilled, seasoned|inexperienced, novice
+=experiment|/ɪkˈsperɪmənt/|🔬
+noun|A2||tajriba, sinov|A scientific test done to discover something new|Scientists conducted an experiment to test the new drug.|Olimlar yangi dorini sinash uchun tajriba o'tkazdilar.|test, trial|
+verb|B2||tajriba o'tkazmoq, sinab ko'rmoq|To try new ideas, methods, or materials|She likes to experiment with new recipes in the kitchen.|U oshxonada yangi retseptlar bilan tajriba qilishni yoqtiradi.|test, try out|
+=expert|/ˈekspɜːrt/|🎓
+noun|A2||mutaxassis, ekspert|A person with special knowledge or skill in a subject|Ask an IT expert to fix the network issue.|Tarmoq muammosini tuzatish uchun IT mutaxassisidan so'rang.|specialist, authority|amateur, beginner
+adjective|B2||malakali, mohir|Having or showing special skill or knowledge|He gave us expert advice on investing.|U bizga investitsiya kiritish bo'yicha malakali maslahat berdi.|skilled, proficient|unskilled
+=explanation|/ˌekspləˈneɪʃn/|💡
+noun|B1||tushuntirish, izoh|A statement that makes something clear or gives a reason|Could you give a brief explanation of how it works?|Uning qanday ishlashini qisqacha tushuntirib bera olasizmi?|clarification, account|
+=explicit|/ɪkˈsplɪsɪt/|🎯
+adjective|B2||aniq-tiniq, ochiq-oydin|Clear and exact, leaving no room for doubt|She gave explicit instructions before leaving.|U ketishdan oldin aniq-tiniq ko'rsatmalar berdi.|clear, direct|implicit, vague
+=explode|/ɪkˈspləʊd/|💥
+verb|B2||portlamoq|To burst or break apart violently with a loud noise|The old bomb exploded in an empty field.|Eski bomba bo'sh maydonda portladi.|detonate, blow up|implode
+=exploit|/ɪkˈsplɔɪt/|⚙️
+verb|B2||foydalanmoq, ekspluatatsiya qilmoq|To use a situation or resource for benefit, sometimes unfairly|Companies must not exploit natural resources carelessly.|Kompaniyalar tabiiy resurslardan beparvolik bilan foydalanmasligi kerak.|utilize, misuse|waste, conserve
+=explore|/ɪkˈsplɔːr/|🗺️
+verb|B1||o'rganmoq, sayohat qilmoq|To travel around a place to learn about it or examine an idea|We explored the old town on foot.|Biz eski shaharni piyoda aylanib o'rgandik.|investigate, travel|ignore
+=explosion|/ɪkˈspləʊʒn/|💥
+noun|B2||portlash, keskin o'sish|A violent burst or a sudden rapid increase|A gas explosion damaged several nearby buildings.|Gaz portlashi yaqin atrofdagi bir nechta binolarga zarar yetkazdi.|blast, surge|
+=expose|/ɪkˈspəʊz/|🔦
+verb|B2||fosh etmoq, duchor qilmoq|To uncover the truth or leave something unprotected|The article exposed corruption in the local office.|Maqola mahalliy idoradagi korrupsiyani fosh etdi.|reveal, uncover|hide, cover
+=exposure|/ɪkˈspəʊʒər/|☀️
+noun|B2||ta'sir ostida qolish, namoyish etilish|Being in a situation or experiencing something often|Too much exposure to sunlight can harm your skin.|Quyosh nuriga haddan tashqari ko'p ta'sir qilish teriga zarar yetkazishi mumkin.|contact, display|protection
+=extend|/ɪkˈstend/|↔️
+verb|B2||uzaytirmoq, cho'zmoq|To make something last longer or reach further|The library extended its opening hours in winter.|Kutubxona qishda ish vaqtini uzaytirdi.|lengthen, expand|shorten, reduce
+=extensive|/ɪkˈstensɪv/|🌐
+adjective|B2||keng ko'lamli, katta|Covering a large area or including a lot of details|They carried out extensive research on climate change.|Ular iqlim o'zgarishi bo'yicha keng ko'lamli tadqiqot o'tkazdilar.|wide, thorough|limited, narrow
+=extent|/ɪkˈstent/|📏
+noun|B2||daraja, ko'lam|The degree to which something happens or is true|We do not yet know the full extent of the damage.|Biz zarar ko'lamini hali to'liq bilmaymiz.|degree, scope|
+>to some extent||ma'lum darajada|To some extent, I agree with his opinion.|Ma'lum darajada men uning fikriga qo'shilaman.
+=external|/ɪkˈstɜːrnl/|🌍
+adjective|B2||tashqi|Connected with or coming from outside a place or group|The building needs external painting this spring.|Bino bu bahorda tashqi tomondan bo'yalishi kerak.|outer, exterior|internal, inner
+=extraordinary|/ɪkˈstrɔːrdnri/|🌟
+adjective|B2||g'ayrioddiy, favqulodda|Very unusual, special, or surprising|She has an extraordinary talent for music.|Unda musiqaga nisbatan g'ayrioddiy iste'dod bor.|remarkable, amazing|ordinary, common
+=extreme|/ɪkˈstriːm/|🏔️
+adjective|B2||haddan tashqari, keskin|Very great in degree or far from normal|Workers face extreme heat in the desert.|Ishchilar cho'lda haddan tashqari kuchli issiqqa duch kelishadi.|severe, intense|mild, moderate
+noun|B2||chekka daraja, ekstremum|One of the two ends of a range of feelings or actions|He swings between extremes of joy and sadness.|U quvonch va g'amning ikki chekka holati o'rtasida tebranadi.|limit, opposite|middle
+=extremely|/ɪkˈstriːmli/|🔥
+adverb|B2||nihoyatda, juda|To a very high degree|The exam was extremely difficult for everyone.|Imtihon hamma uchun nihoyatda qiyin bo'ldi.|very, exceedingly|slightly, mildly
+=fabric|/ˈfæbrɪk/|🧵
+noun|B2||mato, gazlama|Cloth made by weaving or knitting wool, cotton, or silk|This shirt is made of soft cotton fabric.|Bu ko'ylak yumshoq paxta matosidan tikilgan.|cloth, textile|
+=fasinate|/ˈfæsɪneɪt/|✨
+verb|B2||maftun etmoq, o'ziga tortmoq|To attract and interest somebody very much|Space exploration has always fascinated me.|Koinotni o'rganish meni har doim maftun etib kelgan.|captivate, enchant|bore, repel
+=fascinating|/ˈfæsɪneɪtɪŋ/|🤩
+adjective|B2||maftunkor, juda qiziqarli|Extremely interesting and attractive|We watched a fascinating documentary about oceans.|Biz okeanlar haqida juda qiziqarli hujjatli film ko'rdik.|captivating, engrossing|boring, dull
+=fashionable|/ˈfæʃnəbl/|👗
+adjective|B2||urf bo'lgan, zamonaviy|Popular at a particular time, especially in clothes|She always wears fashionable and stylish clothes.|U har doim urf bo'lgan va zamonaviy kiyimlar kiyadi.|trendy, stylish|outdated, unfashionable
+=fasten|/ˈfɑːsn/|🔒
+verb|B2||mahkam bog'lamoq, taqmoq|To close or join two parts firmly together|Please fasten your seatbelts before takeoff.|Iltimos, parvozdan oldin xavfsizlik kamarlarini taqing.|attach, secure|unfasten, loosen
+=fault|/fɔːlt/|⚠️
+noun|B2||xato, ayb, nuqson|Responsibility for a mistake or a weakness in something|It is not my fault that the train was late.|Poyezd kechikkani mening aybim emas.|mistake, flaw|virtue, perfection
+=feather|/ˈfeðər/|🪶
+noun|B2||pat, qush pati|One of the light soft parts covering a bird's body|A white bird left a feather on the grass.|Oq qush maysa ustida pat qoldirdi.|plume|
+=feature|/ˈfiːtʃər/|✨
+noun|B1||xususiyat, belgi|A noticeable or important part of something|Voice search is a useful feature of this app.|Ovozli qidiruv ushbu ilovaning foydali xususiyatidir.|characteristic, trait|
+verb|B2||namoyish etmoq, bosh rolda ko'rsatmoq|To include something as an important part|This month's magazine features an interview with the author.|Bu oygi jurnalda muallif bilan intervyu berilgan.|highlight, showcase|
+=fellow|/ˈfeləʊ/|🤝
+noun|B2||hamkasb, safdosh, yigit|A person in the same situation or a man|He is a fellow researcher in our lab.|U laboratoriyamizdagi hamkasb tadqiqotchi.|colleague, companion|
+adjective|B2||bir xil mavqedagi, ham-|Belonging to the same group or situation|She shared her notes with her fellow students.|U o'z konspektlarini kursdoshlari bilan bo'lishdi.|peer, co-|
+=female|/ˈfiːmeɪl/|♀️
+adjective|A1||ayol jinsiga oid, urg'ochi|Belonging to the sex that can have babies or lay eggs|Female employees make up half of the staff.|Ayol xodimlar xodimlarning yarmini tashkil etadi.|feminine, womanly|male
+noun|B2||ayol, urg'ochi jonzot|A woman or a girl, or an animal of that sex|The clinic treats both male and female patients.|Klinika erkak va ayol bemorlarni davolaydi.|woman, lady|male
+=fence|/fens/|🚧
+noun|B2||to'siq, panjara|A structure of wood or wire around a yard or field|They built a wooden fence around the garden.|Ular bog' atrofida yog'och panjara qurdilar.|barrier, railing|
+=festival|/ˈfestɪvl/|🎉
+noun|A2||festival, bayram|A series of public events, performances, or celebrations|Thousands of tourists attend the music festival every year.|Har yili minglab sayyohlar musiqa festivalida qatnashadilar.|celebration, fair|
+=fiction|/ˈfɪkʃn/|📚
+noun|B2||badiiy adabiyot, to'qima|Stories about imaginary people and events|She enjoys reading historical fiction before bed.|U uxlashdan oldin tarixiy badiiy adabiyot o'qishni yoqtiradi.|novel, fantasy|nonfiction, fact
+=fierce|/fɪəs/|🦁
+adjective|B2||shiddatli, vahshiy, qattiq|Showing strong feelings or angry and violent behavior|There was fierce competition for the top job.|Eng yaxshi ish o'rni uchun shiddatli raqobat bo'ldi.|intense, ferocious|gentle, mild
+=figure|/ˈfɪɡər/|📊
+noun|A2||raqam, ko'rsatkich, qomat|A number or a person's shape or public standing|Sales figures rose by fifteen percent this quarter.|Bu chorakda savdo ko'rsatkichlari o'n besh foizga oshdi.|number, statistic|
+verb|B2||hisoblamoq, o'ylamoq, ko'rinmoq|To think or believe something is likely|I figured you would be tired after the long trip.|Uzoq safardan keyin charchagan bo'lsangiz kerak deb o'yladim.|reckon, suppose|
+=file|/faɪl/|📁
+noun|A2||fayl, jild|A collection of information stored on a computer or in a folder|Save the document as a PDF file.|Hujjatni PDF fayl sifatida saqlang.|folder, record|
+verb|B2||rasmiy topshirmoq, tartibga solmoq|To officially submit a claim or put papers in order|He filed a complaint with the manager.|U menejerga rasmiy shikoyat topshirdi.|submit, register|
+=finance|/ˈfaɪnæns/|💰
+noun|B2||moliya, mablag'|Money management or money needed to run a business|She studied international finance at university.|U universitetda xalqaro moliyani o'rgandi.|funding, banking|
+verb|B2||moliyalashtirmoq|To provide money for a project or business|The bank financed the construction of the new school.|Bank yangi maktab qurilishini moliyalashtirdi.|fund, sponsor|
+=finding|/ˈfaɪndɪŋ/|🔍
+noun|B2||natija, xulosa (tadqiqotda)|Information discovered as a result of study or inquiry|The research findings were published in a medical journal.|Tadqiqot natijalari tibbiy jurnalda chop etildi.|result, conclusion|
+=firefighter|/ˈfaɪəfaɪtər/|🚒
+noun|B2||o't o'chiruvchi|A person whose job is to put out fires|Firefighters rescued the family from the burning house.|O't o'chiruvchilar oilani yonayotgan uydan qutqarib qolishdi.|fireman|
+=firm|/fɜːm/|🏢
+noun|B2||firma, kompaniya|A business or company that sells goods or services|He works for a law firm in the city center.|U shahar markazidagi yuridik firmada ishlaydi.|company, business|
+adjective|B1||qat'iy, mustahkam|Strong, hard, or not changing your decision|The boss gave a firm no to the request.|Boshliq so'rovga qat'iy yo'q deb javob berdi.|solid, resolute|soft, weak
+=firmly|/ˈfɜːmli/|🔒
+adverb|B2||qat'iy, mahkam|Strongly, steadily, or with determination|Hold the ladder firmly while I climb up.|Men yuqoriga chiqayotganimda narvonni mahkam ushlang.|securely, resolutely|loosely, weakly
+=flavour|/ˈfleɪvər/|🍋
+noun|B2||ta'm, maza|How food or drink tastes|This ice cream comes in chocolate and vanilla flavours.|Bu muzqaymoq shokolad va vanil ta'mlarida chiqariladi.|taste, savor|blandness
+=flawed|/flɔːd/|⚠️
+adjective|B2||nuqsonli, kamchilikli|Having a mistake, weakness, or imperfection|The plan was flawed because it ignored budget limits.|Byudjet cheklovlarini e'tiborsiz qoldirgani uchun reja nuqsonli edi.|defective, imperfect|flawless, sound
+=flee|/fliː/|🏃
+verb|B2||qochib ketmoq, yashirinmoq|To leave a place quickly because of danger or fear|Thousands of people fled the city during the storm.|Bo'ron paytida minglab odamlar shahardan qochib ketishdi.|escape, run away|stay, face
+=flexible|/ˈfleksəbl/|🤸
+adjective|B2||moslashuvchan, egiluvchan|Able to change or adapt easily to new situations|Our working hours are flexible for parents.|Ish vaqtimiz ota-onalar uchun moslashuvchan.|adaptable, pliable|rigid, inflexible
+=flourish|/ˈflʌrɪʃ/|🌱
+verb|B2||rivojlanmoq, gullab-yashnamoq|To grow or develop successfully and strongly|Small businesses flourish when taxes are low.|Soliqlar past bo'lganda kichik biznes gullab-yashnaydi.|thrive, prosper|decline, wither
+=flow|/fləʊ/|🌊
+verb|B2||oqmoq, oqib o'tmoq|To move smoothly and continuously like water or air|The river flows quietly through the green valley.|Daryo yashil vodiy bo'ylab sokin oqadi.|stream, run|stop, block
+noun|B2||oqim, harakat|Continuous movement of liquid, air, people, or ideas|Traffic flow improves when new roads open.|Yangi yo'llar ochilganda transport oqimi yaxshilanadi.|current, stream|blockage, standstill
+=fold|/fəʊld/|📄
+verb|B2||buklamoq, taxlamoq|To bend paper, cloth, or another flat thing over itself|Fold the letter and put it inside the envelope.|Xatni buklang va konvert ichiga soling.|bend, crease|unfold, flatten
+=folding|/ˈfəʊldɪŋ/|🪑
+adjective|B2||buklanadigan, yig'ma|Made so that it can be folded into a smaller shape|We keep two folding chairs on the balcony.|Biz balkonda ikkita yig'ma stul saqlaymiz.|collapsible|fixed
+=folk|/fəʊk/|🎶
+adjective|B2||xalqqa oid, an'anaviy|Traditional to a particular group of people or culture|They played traditional folk music at the festival.|Ular festivalda an'anaviy xalq musiqasini ijro etishdi.|traditional, popular|modern
+noun|B2||odamlar, xalq|People in general or members of a family|Local folk are always friendly to visitors.|Mahalliy odamlar tashrif buyuruvchilarga doim mehribon.|people, relatives|
+=follow-up|/ˈfɒləʊ ʌp/|🔄
+noun|B2||davomiy chora, keyingi tekshiruv|Something done later to continue or check earlier work|The doctor scheduled a follow-up visit next week.|Shifokor kelasi haftaga qayta tekshiruv tayinladi.|continuation, review|
+=forbid|/fəˈbɪd/|🚫
+verb|B2||taqiqlamoq, ruxsat bermaslik|To order people not to do something by rule or law|Smoking is forbidden inside all public buildings.|Barcha jamoat binolari ichida chekish taqiqlanadi.|prohibit, ban|allow, permit
+=forecast|/ˈfɔːrkɑːst/|⛅
+noun|B2||bashorat, prognoz|A statement saying what is likely to happen in the future|The weather forecast predicts rain tomorrow.|Ob-havo prognozi ertaga yomg'ir yog'ishini bashorat qilmoqda.|prediction, outlook|
+verb|B2||bashorat qilmoq|To say what you think will happen based on facts|Experts forecast steady economic growth this year.|Mutaxassislar bu yil barqaror iqtisodiy o'sishni bashorat qilishmoqda.|predict, project|
+=forehead|/ˈfɒrɪd/|🙂
+noun|B2||peshona|The part of the face above the eyes and below the hair|He wiped the sweat from his forehead.|U peshonasidagi terni artdi.|brow|
+=foreigner|/ˈfɒrənər/|🛂
+noun|B2||chet ellik, xorijlik|A person who comes from a different country|As a foreigner, she had to learn the local language.|Chet ellik sifatida u mahalliy tilni o'rganishga majbur bo'ldi.|outsider, alien|native, local
+=forest|/ˈfɒrɪst/|🌲
+noun|A1||o'rmon|A large area of land covered with many trees|We went hiking in the pine forest on Saturday.|Biz shanba kuni qarag'ay o'rmonida sayrga chiqdik.|woods, jungle|desert
+=fork|/fɔːrk/|🍴
+noun|A1||sanchqi, ayrilish nuqtasi|A tool with prongs for eating or a split in a road or river|Take the left fork in the road at the top of the hill.|Tepalik tepasidagi yo'l ayrilishida chapga buriling.|prong, branch|
+=format|/ˈfɔːmæt/|📄
+noun|B2||format, tuzilish|The general arrangement, design, or file type of something|Please send the report in Word format.|Iltimos, hisobotni Word formatida yuboring.|layout, structure|
+=formation|/fɔːˈmeɪʃn/|⛰️
+noun|B2||shakllanish, tuzilma|The way something is arranged or develops into shape|The study examines rock formation in the mountains.|Tadqiqot tog'lardagi jinslarning shakllanishini o'rganadi.|creation, arrangement|
+=former|/ˈfɔːrmər/|⏳
+adjective|B2||avvalgi, sobiq|Of an earlier period or before the present one|She is a former Olympic champion from my town.|U mening shahrimdan chiqqan sobiq Olimpiya chempioni.|previous, ex-|current, present
+=formerly|/ˈfɔːrməli/|🕰️
+adverb|B2||avval, ilgari|In the past; previously|The building was formerly a school library.|Bino avval maktab kutubxonasi bo'lgan.|previously, once|currently, now
+=fortunate|/ˈfɔːrtʃənət/|🍀
+adjective|B2||omadli, baxtli|Lucky and having good things happen|We were fortunate to catch the last train.|Biz oxirgi poyezdga ulgurganimizdan omadli edik.|lucky, blessed|unfortunate, unlucky
+=fortunately|/ˈfɔːrtʃənətli/|🤞
+adverb|B2||yaxshiyamki, baxtga ko'ra|Luckily; because of good luck|Fortunately, nobody was injured in the accident.|Baxtga ko'ra, baxtsiz hodisada hech kim jarohatlanmadi.|luckily, thankfully|unfortunately, sadly
+=fortune|/ˈfɔːrtʃən/|💰
+noun|B2||katta boylik, taqdir|A large amount of money or luck in life|He made a fortune in the software business.|U dasturiy ta'minot biznesida katta boylik orttirdi.|wealth, luck|poverty, misfortune
+=forward|/ˈfɔːrwərd/|➡️
+adverb|A2||oldinga, kelajakka qarab|Towards the direction in front or into the future|We look forward to working with your team.|Biz jamoangiz bilan ishlashni intiqlik bilan kutamiz.|ahead, onward|backward
+adjective|B2||oldingi, ilg'or|Directed towards the front or developing quickly|The forward cabin of the plane is very quiet.|Samolyotning oldingi qismi juda tinch.|front, advanced|rear, backward
+=found|/faʊnd/|🏛️
+verb|B2||asos solmoq, ta'sis etmoq|To start an organization, institution, or company|The school was founded more than a century ago.|Maktabga bir asrdan ko'proq vaqt oldin asos solingan.|establish, set up|abolish, close
+=foundation|/faʊnˈdeɪʃn/|🏗️
+noun|B2||poydevor, asos, jamg'arma|The base of a building, an underlying idea, or a charity|Trust is the foundation of a strong friendship.|Ishonch mustahkam do'stlikning poydevoridir.|basis, groundwork|
+=founder|/ˈfaʊndər/|🌟
+noun|B2||asoschi|A person who starts an organization, company, or school|The founders of the company met in college.|Kompaniya asoschilari kollejda tanishishgan.|creator, pioneer|
+=fraction|/ˈfrækʃn/|➗
+noun|B2||kasr, kichik qism|A small part of a whole or a number like one half|Only a small fraction of voters stayed away.|Saylovchilarning juda kichik qismigina kelmadi.|portion, part|whole
+=fragment|/ˈfræɡmənt/|🧩
+noun|B2||parcha, bo'lak|A small piece broken off something larger|Archaeologists found fragments of ancient pottery.|Arxeologlar qadimgi sopol buyum parchalarini topishdi.|piece, shard|whole
+=frame|/freɪm/|🖼️
+noun|B2||ramka, karkas|A border around a picture or a structure supporting something|She put the family photo in a wooden frame.|U oilaviy suratni yog'och ramkaga qo'ydi.|border, structure|
+verb|B2||ramkaga olmoq, shakllantirmoq|To put a border around or express in a specific way|They framed the certificate and hung it on the wall.|Ular sertifikatni ramkaga olib, devorga osib qo'yishdi.|enclose, formulate|
+=framework|/ˈfreɪmwɜːrk/|🏗️
+noun|B2||tuzilma, asos|A set of ideas, rules, or structures supporting a system|The law provides a framework for fair trade.|Qonun halol savdo uchun asos yaratadi.|structure, system|
+=frank|/fræŋk/|🗣️
+adjective|B2||ochiqko'ngil, to'g'ri so'z|Honest and direct in saying what you think|To be frank, I do not think the plan will work.|To'g'risini aytsam, reja ish berishiga ishonmayman.|candid, honest|dishonest, evasive
+=freely|/ˈfriːli/|🕊️
+adverb|B2||erkin, bemalol|Without restriction, fear, or payment|Students can speak freely during the discussion.|Munozara paytida talabalar erkin gapira oladilar.|openly, unrestrictedly|restrictedly
+=frequent|/ˈfriːkwənt/|🔄
+adjective|B2||tez-tez uchraydigan|Happening or appearing often|He is a frequent visitor to our office.|U ofisimizga tez-tez kelib turadigan mehmon.|regular, common|rare, infrequent
+=fulfil|/fʊlˈfɪl/|🎯
+verb|B2||bajarmoq, ro'yobga chiqarmoq|To achieve a goal or satisfy a requirement or promise|She worked hard to fulfil her dream of becoming a doctor.|U shifokor bo'lish orzusini ro'yobga chiqarish uchun ko'p ishladi.|achieve, satisfy|fail, neglect
+=full-time|/ˌfʊl ˈtaɪm/|💼
+adjective|B2||to'liq stavkali, kunduzgi|Working or studying for the whole normal working week|He has a full-time job at a software company.|U dasturiy ta'minot kompaniyasida to'liq stavkada ishlaydi.|permanent|part-time
+adverb|B2||to'liq vaqtda|For the whole normal working week|She studies full-time at the university.|U universitetda to'liq vaqtda o'qiydi.|permanently|part-time
+=fund|/fʌnd/|💰
+noun|B2||jamg'arma, mablag'|Money saved or collected for a particular purpose|The charity raised a fund to help flood victims.|Xayriya tashkiloti suv toshqini qurbonlariga yordam berish uchun jamg'arma tuzdi.|capital, reserve|
+verb|B2||mablag' ajratmoq, moliyalashtirmoq|To provide money for an event, activity, or organization|The government funds public universities and libraries.|Hukumat davlat universitetlari va kutubxonalarini moliyalashtiradi.|finance, sponsor|
+=fundamental|/ˌfʌndəˈmentl/|🧱
+adjective|B2||asosiy, tub|Forming the most necessary or important base of something|Respect is fundamental to any good relationship.|Hurmat har qanday yaxshi munosabatning asosidir.|basic, essential|secondary, minor
+=fundamentally|/ˌfʌndəˈmentəli/|📌
+adverb|B2||tubdan, asosan|In a basic and important way|The two approaches are fundamentally different.|Ikki yondashuv tubdan farq qiladi.|essentially, basically|superficially
+=furious|/ˈfjʊəriəs/|😡
+adjective|B2||g'azablangan, darg'azab|Extremely angry|She was furious when she saw the broken window.|U singan oynani ko'rgach qattiq g'azablandi.|enraged, livid|calm, pleased
+=furthermore|/ˌfɜːðərˈmɔːr/|➕
+adverb|B2|[formal]|bundan tashqari, yana|In addition to what has already been said|The hotel is cheap; furthermore, it is near the station.|Mehmonxona arzon; bundan tashqari, vokzalga yaqin.|moreover, besides|
+=galaxy|/ˈɡæləksi/|🌌
+noun|B2||galaktika|A huge system of stars, gas, and dust held together by gravity|Earth is located in the Milky Way galaxy.|Yer Samanyoli galaktikasida joylashgan.|star system|
+=gallery|/ˈɡæləri/|🖼️
+noun|B2||galereya|A room or building where art or photographs are shown|We spent two hours at the modern art gallery.|Biz zamonaviy san'at galereyasida ikki soat vaqt o'tkazdik.|museum, showroom|
+=gap|/ɡæp/|↔️
+noun|B2||bo'shliq, tafovut, farq|A space between things or a difference in amount or skill|There is a wide gap between rich and poor.|Boy va kambag'al o'rtasida katta tafovut bor.|space, divide|
+=garage|/ˈɡærɑːʒ/|🚗
+noun|A2||garaj, avtoustaxona|A building for parking a car or a place where cars are repaired|We park our car in the garage overnight.|Biz mashinamizni kechasi garajda qoldiramiz.|carport, workshop|
+=garbage|/ˈɡɑːrbɪdʒ/|🗑️
+noun|B2||axlat, chiqindi|Waste food and other unwanted material thrown away|Please take out the garbage before you leave.|Iltimos, chiqishdan oldin axlatni olib chiqing.|trash, rubbish|
+=gather|/ˈɡæðər/|👥
+verb|B1||to'plamoq, yig'ilmoq|To collect things or come together in one place|Crowds gathered in the square to watch the parade.|Paradni tomosha qilish uchun maydonda olomon to'plandi.|collect, assemble|scatter, disperse
+=gaze|/ɡeɪz/|👀
+verb|B2||tikilmoq, ko'z uzmay qaramoq|To look steadily and thoughtfully at someone or something|She gazed out of the window at the falling snow.|U derazadan yog'ayotgan qorga tikilib qaradi.|stare, look|glance
+noun|B2||tikilish, nigoh|A long, steady, and thoughtful look|He turned away from her intense gaze.|U uning chuqur nigohidan yuzini o'girdi.|stare, look|
+=gear|/ɡɪər/|⚙️
+noun|B2||jihoz, anjom, uzatma|Equipment needed for a task or a toothed wheel in a machine|Pack your camping gear before tomorrow morning.|Ertaga ertalabgacha lager anjomlaringizni yig'ishtiring.|equipment, apparatus|
+=gender|/ˈdʒendər/|⚧️
+noun|B2||jins (ijtimoiy/grammatik)|The state of being male or female in social or cultural terms|The company promotes gender equality in leadership.|Kompaniya rahbariyatda gender tengligini qo'llab-quvvatlaydi.|sex|
+=gene|/dʒiːn/|🧬
+noun|B2||gen|A unit of DNA passed from parents to children|Eye color is partly determined by your genes.|Ko'z rangi qisman genlaringiz bilan belgilanadi.|hereditary unit|
+=general|/ˈdʒenrəl/|🌐
+adjective|A2||umumiy, odatiy|Affecting or involving all or most people or things|This is a general rule for all students in the school.|Bu maktabdagi barcha talabalar uchun umumiy qoida.|common, universal|specific, particular
+noun|B2||general|A high-ranking officer in the army|The general led his troops across the river.|General qo'shinlarini daryodan o'tkazib olib bordi.|commander|private
+>in general||umuman olganda|In general, people here are very friendly.|Umuman olganda, bu yerdagi odamlar juda mehribon.
+=generate|/ˈdʒenəreɪt/|⚡
+verb|B2||ishlab chiqarmoq, yaratmoq|To produce energy, heat, interest, or data|Solar panels generate clean electricity during the day.|Quyosh panellari kunduzi toza elektr energiyasi ishlab chiqaradi.|produce, create|consume, destroy
+=generous|/ˈdʒenərəs/|🎁
+adjective|B2||saxiy, qo'li ochiq|Willing to give money, help, or time freely to others|He made a generous donation to the local hospital.|U mahalliy shifoxonaga saxiy xayriya qildi.|charitable, liberal|stingy, selfish
+=genetic|/dʒəˈnetɪk/|🧬
+adjective|B2||genetik|Connected with genes or inherited traits|Scientists study genetic changes in plants and animals.|Olimlar o'simlik va hayvonlardagi genetik o'zgarishlarni o'rganadilar.|hereditary, genomic|acquired
+=genius|/ˈdʒiːniəs/|🧠
+noun|B2||daho, noyob iste'dod|Exceptionally high intelligence or creative talent|Einstein is remembered as a scientific genius.|Eynshteyn ilmiy daho sifatida yodda qolgan.|mastermind, prodigy|fool, idiot
+=gentle|/ˈdʒentl/|🕊️
+adjective|B2||muloyim, mayin, yumshoq|Kind, calm, and not rough or violent|Speak in a gentle voice so you do not scare the dog.|Itni qo'rqitmaslik uchun muloyim ovozda gapiring.|mild, tender|rough, harsh
+=genuinely|/ˈdʒenjuɪnli/|💯
+adverb|B2||samimiy, chinakamiga|Sincere and real, not fake or pretended|She was genuinely happy to see her old friends.|U eski do'stlarini ko'rib chinakamiga xursand bo'ldi.|sincerely, truly|falsely, insincerely
+=gesture|/ˈdʒestʃər/|👋
+noun|B2||imo-ishora, lutf|A movement of hands or body, or a kind action|Waving goodbye is a common friendly gesture.|Qo'l silkib xayrlashish odatiy do'stona imo-ishoradir.|signal, motion|
+verb|B2||imo-ishora qilmoq|To make a movement with hands or head to express meaning|He gestured towards the empty chair on the left.|U chapdagi bo'sh stul tomonga imo qildi.|signal, motion|
+=giant|/ˈdʒaɪənt/|🏔️
+adjective|B2||ulkan, bahaybat|Extremely large in size or scale|They built a giant bridge across the bay.|Ular ko'rfaz ustidan ulkan ko'prik qurishdi.|huge, enormous|tiny, miniature
+noun|B2||gigant, ulkan narsa|A very large person, animal, company, or thing|The company is a giant in the smartphone industry.|Kompaniya smartfon sanoatidagi gigant hisoblanadi.|colossus, monster|dwarf
+=glad|/ɡlæd/|😊
+adjective|B1||xursand, mamnun|Pleased and happy about something|I am glad you could come to dinner tonight.|Bugun kechki ovqatga kela olganingizdan xursandman.|happy, pleased|sad, sorry
+=global|/ˈɡləʊbl/|🌍
+adjective|B2||global, dunyo miqyosidagi|Affecting or involving the whole world|Climate change is a global problem that needs cooperation.|Iqlim o'zgarishi hamkorlikni talab qiladigan global muammodir.|worldwide, international|local, domestic
+=globe|/ɡləʊb/|🌐
+noun|B2||yer shari, globus|The Earth or a round model of the Earth|People travel around the globe for work and leisure.|Odamlar ish va dam olish uchun yer shari bo'ylab sayohat qiladilar.|world, sphere|
+=god|/ɡɒd/|✨
+noun|B2||xudo, iloh|A spirit or being worshipped as having power over nature or life|In ancient myths, gods ruled over sea and sky.|Qadimgi afsonalarda xudolar dengiz va osmonni boshqargan.|deity, creator|
+=gorgeous|/ˈɡɔːdʒəs/|🌸
+adjective|B2||juda chiroyli, ajoyib|Very beautiful, attractive, or pleasant|We had gorgeous weather throughout our beach holiday.|Plyajdagi ta'tilimiz davomida ob-havo juda ajoyib bo'ldi.|stunning, lovely|ugly, awful
+=governor|/ˈɡʌvənər/|🏛️
+noun|B2||gubernator, boshqaruvchi|The official leader of a state or province, or a board member|The governor signed the new education law yesterday.|Gubernator kecha yangi ta'lim qonunini imzoladi.|administrator, ruler|
+=graceful|/ˈɡreɪsfl/|🦢
+adjective|B2||nafis, latofatli|Moving or shaped in a smooth, attractive, and controlled way|The dancer made graceful movements across the stage.|Raqqosa sahnada nafis harakatlar qildi.|elegant, fluid|clumsy, awkward
+=gradual|/ˈɡrædʒuəl/|📈
+adjective|B2||bosqichma-bosqich, asta-sekin|Happening slowly over a long period, not suddenly|There has been a gradual improvement in his health.|Uning sog'lig'ida asta-sekin yaxshilanish kuzatildi.|steady, progressive|sudden, abrupt
+=gradually|/ˈɡrædʒuəli/|🐢
+adverb|B2||asta-sekin, bosqichma-bosich|Slowly over a period of time|The dark clouds gradually disappeared as the sun rose.|Quyosh chiqqan sari qora bulutlar asta-sekin tarqaldi.|slowly, step by step|suddenly, rapidly
+=graffiti|/ɡrəˈfiːti/|🎨
+noun|B2||graffiti, devor yozuvlari|Words or drawings painted or sprayed on public walls|Colorful graffiti covered the wall near the train station.|Poyezd bekati yaqinidagi devorni rang-barang graffiti qoplagan edi.|street art, markings|
+=grain|/ɡreɪn/|🌾
+noun|B2||don, g'alla, zarra|A seed of wheat or rice, or a tiny piece of sand or salt|Farmers harvest grain in late summer.|Fermerlar yoz oxirida g'alla o'rishadi.|kernel, speck|
+=grand|/ɡrænd/|🏰
+adjective|B2||ulug'vor, muhtasham|Large, impressive, and important|They held the wedding in a grand historic hall.|Ular to'yni muhtasham tarixiy zalda o'tkazishdi.|magnificent, imposing|modest, plain
+=grant|/ɡrɑːnt/|🎓
+verb|B2||bermoq, ruxsat bermoq, ajratmoq|To agree to give something requested or allow something|The university granted her a scholarship for research.|Universitet unga tadqiqot uchun stipendiya ajratdi.|award, allow|refuse, deny
+noun|B2||grant, mablag'|Money given by a government or organization for a purpose|She received a research grant to study renewable energy.|U qayta tiklanuvchi energiyani o'rganish uchun grant oldi.|subsidy, funding|
+=grateful|/ˈɡreɪtfl/|🙏
+adjective|B2||minnatdor|Feeling or showing thanks because someone helped you|I am very grateful for your help with the project.|Loyihadagi yordamingiz uchun juda minnatdorman.|thankful, appreciative|ungrateful, thankless
+=gravitational|/ˌɡrævɪˈteɪʃənl/|🪐
+adjective|B2||gravitatsion, tortishish kuchiga oid|Connected with or caused by gravity|Gravitational pull keeps the moon in orbit around Earth.|Gravitatsion tortishish oyni Yer atrofidagi orbitada ushlab turadi.|gravity|
+=gravity|/ˈɡrævəti/|🌍
+noun|B2||gravitatsiya, tortishish kuchi|The force that pulls objects towards the Earth or another body|Gravity keeps our feet firmly on the ground.|Tortishish kuchi oyoqlarimizni yerda mustahkam ushlab turadi.|gravitation|weightlessness
+=greatly|/ˈɡreɪtli/|📈
+adverb|B2||ancha, juda katta darajada|Very much or to a large degree|Her advice greatly improved my presentation.|Uning maslahati taqdimotimni ancha yaxshiladi.|greatly, hugely|slightly, little
+=greenhouse|/ˈɡriːnhaʊs/|🌱
+noun|B2||issiqxona|A glass building used for growing plants in warm conditions|Tomatoes grow well inside the greenhouse all year.|Pomidorlar issiqxona ichida yil bo'yi yaxshi o'sadi.|glasshouse, conservatory|
+>greenhouse effect||issiqxona effekti|The greenhouse effect contributes to global warming.|Issiqxona effekti global isishga hissa qo'shadi.
+=greet|/ɡriːt/|👋
+verb|B1||kutib olmoq, salomlashmoq|To welcome someone or say hello when meeting them|The host greeted us warmly at the front door.|Mezbon bizni kirish eshigida samimiy kutib oldi.|welcome, salute|ignore
+=grief|/ɡriːf/|😢
+noun|B2||chuqur qayg'u, motam|Deep sadness, especially caused by someone's death|It takes time to heal after deep grief.|Chuqur qayg'udan keyin o'ziga kelish uchun vaqt kerak.|sorrow, mourning|joy, comfort
+=grin|/ɡrɪn/|😁
+verb|B2||tirjaymoq, keng jilmaymoq|To smile widely showing your teeth|He grinned happily when he heard the good news.|Xushxabarni eshitgach u xursand bo'lib keng jilmaydi.|beam, smile|frown, scowl
+noun|B2||keng tabassum|A wide smile|She answered with a cheerful grin.|U quvnoq tabassum bilan javob berdi.|smile, beam|frown
+=grip|/ɡrɪp/|✊
+verb|B2||mahkam ushlamoq, qamrab olmoq|To hold something tightly or strongly affect someone|Hold the handle firmly with both hands.|Tutqichni ikkala qo'lingiz bilan mahkam ushlang.|grasp, clutch|release, let go
+noun|B2||mahkam ushlash, nazorat|A tight hold or control over a situation|He kept a firm grip on his bag.|U sumkasini mahkam ushlab turdi.|hold, grasp|
+=groan|/ɡrəʊn/|😩
+verb|B2||ingramoq, og'riqdan ovoz chiqarmoq|To make a deep sad or pained sound|He groaned in pain when he stood up.|U o'rnidan turganida og'riqdan ingrab yubordi.|moan, grunt|
+=gross|/ɡrəʊs/|💰
+adjective|B2||yalpi (soliqdan oldingi), jirkanch|Total before deductions, or unpleasant and disgusting|The company reported higher gross sales this year.|Kompaniya bu yil yuqoriroq yalpi savdo haqida hisobot berdi.|total, whole|net
+=guerrilla|/ɡəˈrɪlə/|⚔️
+noun|B2||partizan|A member of a small unofficial fighting group|Guerrilla fighters used hit-and-run tactics in the hills.|Partizan jangchilari tepaliklarda kutilmagan hujum taktikasini qo'llashdi.|insurgent, partisan|
+=guideline|/ˈɡaɪdlaɪn/|📋
+noun|B2||ko'rsatma, yo'riqnoma|An official rule or advice on how to do something|Follow the safety guidelines when using the machine.|Mashinadan foydalanganda xavfsizlik yo'riqnomasiga amal qiling.|instruction, rule|
+=habitat|/ˈhæbɪtæt/|🌿
+noun|B2||yashash muhiti, tabiiy makon|The natural environment where a plant or animal lives|Deforestation destroys the natural habitat of many species.|O'rmonlarni kesish ko'plab turlarning tabiiy yashash muhitini yo'q qiladi.|environment, home|
+=hail|/heɪl/|❄️
+verb|B2||do'l yog'moq, olqishlamoq|To fall as small ice balls or praise and welcome warmly|Hail damaged the crops in the valley yesterday.|Kecha vodiyda yog'gan do'l ekinlarga zarar yetkazdi.|acclaim, praise|
+noun|B2||do'l|Small hard balls of ice falling from the sky|Large hail stones fell during the sudden storm.|To'satdan boshlangan bo'ron paytida yirik do'l yog'di.|ice pellets|
+=halfway|/ˌhɑːfˈweɪ/|🛣️
+adverb|B2||yarim yo'lda, o'rtasida|At an equal distance between two points|We stopped for lunch halfway through the trip.|Biz sayohatning yarim yo'lida tushlik uchun to'xtadik.|midway|
+adjective|B2||yarim yo'ldagi, oraliq|Halfway between two places, times, or states|They reached a halfway agreement on the schedule.|Ular jadval bo'yicha oraliq kelishuvga erishdilar.|midway|
+=halt|/hɔːlt/|🛑
+verb|B2||to'xtamoq, to'xtatmoq|To stop moving or prevent something from continuing|Construction was halted because of heavy rain.|Kuchli yomg'ir tufayli qurilish to'xtatildi.|stop, pause|continue, start
+noun|B2||to'xtash|A temporary or sudden stop|All traffic came to a halt near the bridge.|Ko'prik yaqinida barcha transport harakati to'xtadi.|stop, standstill|start, motion
+=handful|/ˈhændfʊl/|🖐️
+noun|B2||bir hovuch, ozchilik|A small number or amount that fits in one hand|Only a handful of students attended the extra class.|Qo'shimcha darsga faqat sanoqli talabalar keldi.|few, small number|many, majority
+=handle|/ˈhændl/|🛠️
+verb|B1||boshqarmoq, hal qilmoq, ushlamoq|To deal with a situation, problem, or person, or hold|She handles customer complaints calmly and politely.|U mijozlar shikoyatlarini xotirjam va muloyimlik bilan hal qiladi.|manage, deal with|neglect, mishandle
+noun|A2||dasta, tutqich|A part of an object designed to be held by the hand|Turn the door handle to open the room.|Xonani ochish uchun eshik dastasini burang.|grip, knob|
+=handy|/ˈhændi/|🔧
+adjective|B2||qulay, qo'l keladigan|Useful, easy to use, or close at hand|Keep a notebook handy to write down new words.|Yangi so'zlarni yozib olish uchun yon daftarchani qo'l ostida tuting.|convenient, useful|awkward, useless
+=harassment|/ˈhærəsmənt/|⚠️
+noun|B2||ta'qib, bezovta qilish|Annoying, threatening, or unfair behavior towards someone|The law protects workers from workplace harassment.|Qonun ishchilarni ish joyidagi ta'qibdan himoya qiladi.|intimidation, pestering|
+=harbour|/ˈhɑːbər/|⚓
+noun|B2||bandargoh, g'alati g'oya saqlamoq|A protected water area where ships anchor safely|Fishing boats returned to the harbour before sunset.|Baliq ovlash qayiqlar quyosh botishidan oldin bandargohga qaytdi.|port, dock|
+=hardware|/ˈhɑːrdweər/|💻
+noun|B2||apparat ta'minoti, temir-tersak|Computer equipment or metal tools and fittings|Our IT team upgrades computer hardware every few years.|IT jamoamiz har bir necha yilda kompyuter qurilmalarini yangilaydi.|equipment, tools|software
+=harm|/hɑːrm/|⚠️
+noun|B2||zarar, ziyon|Physical injury or damage to someone or something|Loud music for hours can cause hearing harm.|Soatlab baland musiqa eshitish eshitish qobiliyatiga zarar yetkazishi mumkin.|damage, hurt|benefit, help
+verb|B2||zarar yetkazmoq|To injure, damage, or have a bad effect on|Smoking harms both your lungs and heart.|Chekish o'pkangizga ham, yuragingizga ham zarar yetkazadi.|damage, injure|help, protect
+=harmful|/ˈhɑːrmfl/|☠️
+adjective|B2||zararli|Causing damage or injury to health or the environment|Air pollution is harmful to children's health.|Havo ifloslanishi bolalar sog'lig'iga zararli.|damaging, injurious|harmless, beneficial
+=harmony|/ˈhɑːrməni/|🎶
+noun|B2||uyg'unlik, ahillik|Peaceful agreement or pleasing combination of parts|Neighbors lived together in peace and harmony.|Qo'shnilar tinchlik va ahillikda birga yashadilar.|peace, agreement|conflict, discord
+=harsh|/hɑːrʃ/|❄️
+adjective|B2||qattiq, shafqatsiz, keskin|Cruel, severe, or unpleasant to senses|Farmers struggled through a harsh winter with deep snow.|Fermerlar qalin qorli qattiq qishni boshdan kechirishdi.|severe, cruel|mild, gentle
+=harvest|/ˈhɑːrvɪst/|🌾
+noun|B2||hosil, o'rim-yig'im|The time or act of gathering crops, or the crops gathered|This year's wheat harvest was larger than expected.|Bu yilgi bug'doy hosili kutilganidan ko'p bo'ldi.|crop, yield|
+verb|B2||hosil yig'moq, o'rmoq|To gather crops from fields when they are ripe|Farmers harvest apples in early autumn.|Fermerlar kuz boshida olmalarni yig'ib oladilar.|gather, reap|plant, sow
+=hatred|/ˈheɪtrɪd/|😡
+noun|B2||nafrat, adovat|An extreme feeling of dislike or hostility|Education helps reduce hatred and prejudice between groups.|Ta'lim guruhlar o'rtasidagi nafrat va noto'g'ri qarashlarni kamaytiradi.|hostility, animosity|love, affection
+=haunt|/hɔːnt/|👻
+verb|B2||ta'qib qilmoq, xayolidan ketmaslik|To keep coming into someone's mind or visit as a ghost|Memories of that day still haunt him.|O'sha kun xotiralari hali ham uni tinch qo'ymaydi.|obsess, torment|
+=hazard|/ˈhæzərd/|⚠️
+noun|B2||xavf, tahlikali holat|Something dangerous that can cause accidents or harm|Wet floors are a safety hazard in public buildings.|Ho'l pollar jamoat binolarida xavfsizlik uchun xavf tug'diradi.|danger, risk|safety
+=headquarters|/ˌhedˈkwɔːrtərz/|🏢
+noun|B2||bosh qarorgoh|The main office or center of an organization|The company's headquarters is located in London.|Kompaniyaning bosh qarorgohi Londonda joylashgan.|main office, base|branch
+=heal|/hiːl/|🩹
+verb|B2||shifo topmoq, tuzalmoq, davolamoq|To become healthy again or make a wound or pain better|The cut on his finger healed within a week.|Barmog'idagi kesik bir hafta ichida bitib ketdi.|recover, mend|injure, worsen
+=healthcare|/ˈhelθkeər/|🏥
+noun|B2||sog'liqni saqlash|Services that prevent or treat illness and keep people healthy|Access to good healthcare is important for everyone.|Yaxshi tibbiy xizmatdan foydalanish har kim uchun muhim.|medical care|
+=heighten|/ˈhaɪtn/|📈
+verb|B2||kuchaytirmoq, oshirmoq|To make a feeling, emotion, or tension stronger|The loud thunder heightened the children's fear.|Baland momaqaldiroq bolalarning qo'rquvini kuchaytirdi.|intensify, increase|reduce, lessen
+=hence|/hens/|➡️
+adverb|B2|[formal]|shuning uchun, binobarin|For this reason; therefore|The road is closed; hence, we must take another route.|Yo'l yopiq; shuning uchun boshqa yo'ldan yurishimiz kerak.|therefore, thus|
+=herb|/hɜːrb/|🌿
+noun|B2||o't, ziravor o'simlik|A plant used for cooking flavor, medicine, or scent|Fresh herbs add great flavor to soup.|Yangi ko'katlar sho'rvaga ajoyib ta'm beradi.|seasoning, plant|
+=hesitate|/ˈhezɪteɪt/|🤔
+verb|B2||ikkilanmoq, taraddudlanmoq|To pause before acting or speaking because of doubt|Do not hesitate to ask if you need help.|Yordam kerak bo'lsa, so'rashga ikkilanmang.|pause, waver|decide, proceed
+=hidden|/ˈhɪdn/|🕵️
+adjective|B2||yashirin, ko'rinmas|Kept out of sight or not easily noticed|There is a hidden message inside the puzzle.|Boshqotirma ichida yashirin xabar bor.|concealed, secret|visible, obvious
+=high-profile|/ˌhaɪ ˈprəʊfaɪl/|🌟
+adjective|B2||diqqat markazidagi, mashhur|Attracting a lot of public and media attention|The actor attended a high-profile charity event.|Aktyor keng jamoatchilik e'tiboridagi xayriya tadbirida qatnashdi.|prominent, famous|low-profile, obscure
+=highlight|/ˈhaɪlaɪt/|✨
+verb|B2||ta'kidlamoq, ajratib ko'rsatmoq|To emphasize something important or make it stand out|The report highlights the need for cleaner energy.|Hisobot toza energiyaga bo'lgan ehtiyojni ta'kidlaydi.|emphasize, underline|downplay, hide
+noun|B2||eng muhim qism, yorqin lahza|The best, most exciting, or most important part of an event|Visiting the old city was the highlight of our trip.|Eski shaharni ko'rish sayohatimizning eng yorqin lahzasi bo'ldi.|peak, centerpiece|
+=hilarious|/hɪˈleəriəs/|😂
+adjective|B2||juda kulgili, ichakuzdi|Extremely funny and making people laugh a lot|The comedy show was hilarious from start to finish.|Komediya shousi boshidan oxirigacha juda kulgili bo'ldi.|hilarious, sidesplitting|serious, unfunny
+=hire|/ˈhaɪər/|🤝
+verb|B1||ishga olmoq, ijaraga olmoq|To employ someone or pay to use something temporarily|The company hired twenty new engineers this spring.|Kompaniya bu bahorda yigirma nafar yangi muhandisni ishga oldi.|employ, recruit|fire, dismiss
+=historian|/hɪˈstɔːriən/|📚
+noun|B2||tarixchi|A person who studies or writes about history|The historian wrote a book on ancient silk routes.|Tarixchi qadimgi ipak yo'llari haqida kitob yozdi.|chronicler, scholar|
+=historic|/hɪˈstɒrɪk/|🏛️
+adjective|B2||tarixiy ahamiyatga ega|Important in history or likely to be remembered|Signing the peace treaty was a historic moment.|Tinchlik shartnomasini imzolash tarixiy lahza edi.|memorable, landmark|insignificant
+=historical|/hɪˈstɒrɪkl/|🕰️
+adjective|B2||tarixga oid|Connected with events or people from the past|We visited several historical sites in Samarkand.|Biz Samarqanddagi bir nechta tarixiy joylarga tashrif buyurdik.|past, archival|modern, fictional
+=hit|/hɪt/|🎯
+noun|B1||muvaffaqiyatli asar, zarba|A successful song, film, or a hard blow|Her new song became a huge hit worldwide.|Uning yangi qo'shig'i butun dunyoda katta xitga aylandi.|success, strike|flop, miss
+=hold up|/ˌhəʊld ˈʌp/|⏳
+verb|B2||kechiktirmoq, to'xtatib turmoq|To delay someone or something so they are late|Heavy traffic held us up for forty minutes.|Kuchli tirbandlik bizni qirq daqiqa ushlab qoldi.|delay, stall|expedite, speed up
+=hole|/həʊl/|🕳️
+noun|A2||teshik, chuqur|An empty space or opening in something solid|There is a small hole in the sleeve of my jacket.|Kurtkamning yengida kichik teshik bor.|opening, pit|
+=holiday|/ˈhɒlədeɪ/|🏖️
+noun|A1||ta'til, bayram|Time spent away from work or school for rest or travel|We are going on holiday to the mountains next week.|Biz kelasi haftada tog'larga ta'tilga ketyapmiz.|vacation, break|workday
+=hollow|/ˈhɒləʊ/|🕳️
+adjective|B2||bo'shliq ichli, puch, yolg'on|Having an empty space inside or sounding insincere|The old tree trunk was completely hollow inside.|Eski daraxt tanasining ichi butunlay bo'sh edi.|empty, cavity|solid, full
+=holy|/ˈhəʊli/|✨
+adjective|B2||muqaddas|Connected with God or religion, or respected deeply|Pilgrims visited the holy site in early morning.|Ziyoratchilar erta tongda muqaddas joyni ziyorat qilishdi.|sacred, blessed|profane, secular
+=homeless|/ˈhəʊmləs/|🏠
+adjective|B2||uysiz, boshpanasiz|Without a home or a place to live regularly|The shelter provides warm meals for homeless people.|Boshpana uysiz odamlarga issiq ovqat bilan ta'minlaydi.|unhoused|housed
+=honesty|/ˈɒnəsti/|🤝
+noun|B2||halollik, rostgo'ylik|The quality of being truthful, fair, and sincere|Honesty is essential for trust in any team.|Har qanday jamoada ishonch uchun halollik zarur.|integrity, truthfulness|dishonesty, deceit
+=honour|/ˈɒnər/|🏅
+noun|B2||sharafiga, faxr, obro'|High respect, a special award, or a privilege|It is an honour to speak at today's graduation.|Bugungi bitiruv marosimida nutq so'zlash katta sharaf.|pride, tribute|dishonor, disgrace
+verb|B2||hurmat qilmoq, e'zozlamoq|To show great respect or keep a promise|The city honoured local doctors for their hard work.|Shahar mahalliy shifokorlarni mashaqqatli mehnati uchun e'zozladi.|respect, revere|dishonor, break
+=hook|/hʊk/|🪝
+noun|B2||ilgak, qarmoq|A curved piece of metal or plastic for hanging or catching|Hang your coat on the hook behind the door.|Paltongizni eshik ortidagi ilgakka iling.|hanger, catch|
+=hopefully|/ˈhəʊpfəli/|🤞
+adverb|B2||umid qilamanki, nasib bo'lsa|Used to express hope that something will happen|Hopefully, the weather will be sunny tomorrow.|Nasib bo'lsa, ertaga havo quyoshli bo'ladi.|fingers crossed|
+=hopeless|/ˈhəʊpləs/|😔
+adjective|B2||umidsiz, yomon|Feeling there is no hope, or very bad at something|He felt hopeless after losing his wallet again.|Hamyonini yana yo'qotgach o'zini umidsiz his qildi.|despairing, futile|hopeful, promising
+=horn|/hɔːrn/|📯
+noun|B2||shox, signal (avtomobil)|A hard growth on an animal's head or a sound device in a car|The driver honked the horn to warn the cyclist.|Haydovchi velosipedchini ogohlantirish uchun signal chaldi.|antler, hooter|
+=horrible|/ˈhɒrəbl/|😨
+adjective|B2||dahshatli, juda yomon|Very unpleasant, frightening, or bad|We had horrible weather during our camping trip.|Lager safarimiz davomida ob-havo dahshatli bo'ldi.|terrible, dreadful|wonderful, pleasant
+=horror|/ˈhɒrər/|😱
+noun|B2||dahshat, vahima|An intense feeling of fear, shock, or disgust|People watched the accident in silent horror.|Odamlar baxtsiz hodisani jim dahshat bilan kuzatishdi.|terror, dread|calm, delight
+=host|/həʊst/|🎤
+noun|B1||mezbon, boshlovchi|A person who invites guests or presents a TV or radio show|She was a warm and generous host at the dinner party.|U kechki ziyofatda samimiy va saxiy mezbon bo'ldi.|presenter, host|guest
+verb|B2||mezbonlik qilmoq, o'tkazmoq|To organize and provide a place for a large event|Our city will host the international conference next year.|Shahrimiz kelasi yili xalqaro konferensiyaga mezbonlik qiladi.|hold, organize|
+=hostile|/ˈhɒstaɪl/|😠
+adjective|B2||dushmanona, qarshi|Unfriendly, angry, and ready to argue or oppose|The crowd gave a hostile reaction to the unfair decision.|Olomon adolatsiz qarorga dushmanona munosabat bildirdi.|antagonistic, aggressive|friendly, welcoming
+=household|/ˈhəʊldhəʊld/|🏠
+noun|B2||uy xo'jaligi, oila|All the people living together in one house|Most households now recycle glass and paper.|Ko'pchilik oilalar endi shisha va qog'ozni qayta ishlaydi.|family, home|
+adjective|B2||uyga oid, keng tarqalgan|Familiar or used in homes every day|Baking soda is a common household item.|Iste'mol sodasi keng tarqalgan uy-ro'zg'or buyumi.|domestic, everyday|
+=housing|/ˈhaʊzɪŋ/|🏘️
+noun|B2||uy-joy ta'minoti, turar joylar|Buildings or flats where people live, or providing them|Affordable housing is a priority in growing cities.|Hamyonbop uy-joy o'sayotgan shaharlarda ustuvor vazifadir.|accommodation, homes|
+=humanitarian|/hjuːˌmænɪˈteəriən/|❤️
+adjective|B2||gumanitar, insonparvarlikka oid|Concerned with reducing suffering and helping people|International teams delivered humanitarian aid after the flood.|Xalqaro guruhlar toshqindan keyin gumanitar yordam yetkazishdi.|charitable, humane|
+=humorous|/ˈhjuːmərəs/|😄
+adjective|B2||hazilkash, kulgili|Funny and making people smile or laugh|He wrote a humorous essay about his first job.|U ilk ishi haqida hazilkash insho yozdi.|funny, witty|serious, dry
+=humour|/ˈhjuːmər/|😂
+noun|B2||yumor, hazil tuyg'usi|The quality of being funny or the ability to see jokes|Good humour helps people stay calm in difficult times.|Yaxshi yumor qiyin paytlarda odamlarga xotirjam qolishga yordam beradi.|comedy, wit|seriousness
+=hunger|/ˈhʌŋɡər/|🍽️
+noun|B2||ochlik, kuchli xohish|The feeling of needing food or a strong desire for something|Charities work to fight hunger in poor regions.|Xayriya tashkilotlari kambag'al hududlarda ochlikka qarshi kurashadi.|starvation, craving|fullness, satisfaction
+=hydrogen|/ˈhaɪdrədʒən/|🧪
+noun|B2||vodorod|A light colorless gas that combines with oxygen to form water|Water is made of hydrogen and oxygen atoms.|Suv vodorod va kislorod atomlaridan tashkil topgan.|chemical element|
+=ice cream|/ˌaɪs ˈkriːm/|🍨
+noun|A1||muzqaymoq|A sweet frozen food made from milk, cream, and sugar|Children love eating ice cream on hot summer days.|Bolalar issiq yoz kunlarida muzqaymoq yeyishni yaxshi ko'radilar.|frozen dessert|
+=icon|/ˈaɪkɒn/|📱
+noun|B2||ikonka, ramz, mashhur shaxs|A small screen symbol or a famous person representing an idea|Click the settings icon in the top right corner.|Yuqori o'ng burchakdagi sozlamalar ikonkasini bosing.|symbol, idol|
+=ideological|/ˌaɪdiəˈlɒdʒɪkl/|🧠
+adjective|B2||mafkuraviy, g'oyaviy|Based on a set of political, social, or philosophical ideas|Their disagreement was mostly ideological rather than personal.|Ularning kelishmovchiligi shaxsiy emas, ko'proq mafkuraviy edi.|philosophical, doctrinal|practical
+=idiot|/ˈɪdiət/|🤦
+noun|B2|[informal]|ahmoq, tentak|Used informally to criticize someone for doing something silly|I left my keys inside the car again — what an idiot!|Kalitlarimni yana mashina ichida qoldiribman — qanday ahmoqman!|fool, moron|genius
+=ignition|/ɪɡˈnɪʃn/|🔑
+noun|B2||o't oldirish tizimi, alangalanish|The system that starts a car engine or the act of catching fire|Turn the key in the ignition to start the engine.|Dvigatelni o't oldirish uchun kalitni burang.|starting system|
+=ignore|/ɪɡˈnɔːr/|🙈
+verb|B1||e'tiborsiz qoldirmoq, pisand qilmaslik|To intentionally pay no attention to someone or something|Do not ignore the warning light on the dashboard.|Boshqaruv panelidagi ogohlantiruvchi chiroqni e'tiborsiz qoldirmang.|disregard, overlook|notice, heed
+=illegal|/ɪˈliːɡl/|⚖️
+adjective|B1||noqonuniy|Against the law|It is illegal to drive without a valid license.|Haqiqiy guvohnomasiz mashina haydash noqonuniydir.|unlawful, illicit|legal, lawful
+=illness|/ˈɪlnəs/|🤒
+noun|A2||kasallik|A state of poor health or a specific medical condition|He missed a week of work due to a sudden illness.|U to'satdan boshlangan kasallik sababli bir hafta ishga bora olmadi.|sickness, disease|health, wellness
+=illusion|/ɪˈluːʒn/|🪄
+noun|B2||illyuziya, sarob|Something that seems real to the senses but is false or misleading|The magician created a clever illusion on stage.|Sehrgar sahnada mohirona illyuziya yaratdi.|mirage, delusion|reality, fact
+=illustrate|/ˈɪləstreɪt/|🎨
+verb|B2||misol bilan ko'rsatmoq, bezamoq|To make a meaning clear with examples or add pictures to a book|Charts help illustrate how sales grew over the year.|Diagrammalar savdoning yil davomida qanday o'sganini ko'rsatishga yordam beradi.|demonstrate, depict|obscure
+=illustration|/ˌɪləˈstreɪʃn/|🖼️
+noun|B2||rasm, misol, tushuntirish|A drawing in a book or an example that explains a point|The textbook includes clear illustrations of plant cells.|Darslikda o'simlik hujayralarining aniq rasmlari keltirilgan.|drawing, example|
+=imagination|/ɪˌmædʒɪˈneɪʃn/|💭
+noun|B2||tasavvur, xayolot|The ability to form new ideas or pictures in your mind|Writing stories takes creativity and a vivid imagination.|Hikoya yozish ijodkorlik va boy tasavvurni talab qiladi.|creativity, fancy|reality
+=imitate|/ˈɪmɪteɪt/|🪞
+verb|B2||taqlid qilmoq, nusxa ko'chirmoq|To copy the speech, behavior, or style of someone or something|Young birds learn songs by imitating older ones.|Yosh qushlar kattalaridan taqlid qilib qo'shiq o'rganadilar.|mimic, copy|originate
+=immense|/ɪˈmens/|🏔️
+adjective|B2||nihoyatda katta, ulkan|Extremely large or great in degree|She gained immense experience working abroad.|U chet elda ishlab ulkan tajriba orttirdi.|enormous, vast|tiny, slight
+=immigration|/ˌɪmɪˈɡreɪʃn/|🛂
+noun|B2||immigratsiya, ko'chib kelish|The process of coming to live permanently in another country|New rules changed immigration procedures for foreign workers.|Yangi qoidalar chet ellik ishchilar uchun immigratsiya tartibini o'zgartirdi.|migration, resettlement|emigration
+=immune|/ɪˈmjuːn/|🛡️
+adjective|B2||immunitetga ega, daxlsiz|Protected against a disease or not affected by something|Vaccines help make people immune to serious infections.|Vaksinalar odamlarni jiddiy infeksiyalarga qarshi immunitetli qiladi.|resistant, exempt|vulnerable, susceptible
+=impact|/ˈɪmpækt/|💥
+noun|B2||ta'sir, zarba|A strong effect on someone or something, or a collision|Social media has a huge impact on modern communication.|Ijtimoiy tarmoqlar zamonaviy muloqotga katta ta'sir ko'rsatadi.|effect, influence|
+verb|/ɪmˈpækt/|⚡|ta'sir ko'rsatmoq, urilmoq|To have a noticeable effect on something or hit forcefully|Rising fuel costs impact transport prices across the country.|Yoqilg'i narxining oshishi mamlakat bo'ylab transport narxlariga ta'sir qiladi.|affect, hit|
+=implement|/ˈɪmplɪment/|⚙️
+verb|B2||amalga oshirmoq, joriy etmoq|To put a plan, system, or rule into practical action|The school implemented a new digital attendance system.|Maktab yangi raqamli davomat tizimini joriy etdi.|execute, carry out|abandon, cancel
+=implication|/ˌɪmplɪˈkeɪʃn/|🔍
+noun|B2||oqibat, yashirin ma'no|A possible future effect or an indirect meaning|Experts are studying the economic implications of the policy.|Mutaxassislar siyosatning iqtisodiy oqibatlarini o'rganishmoqda.|consequence, ramification|
+=imply|/ɪˈplaɪ/|💡
+verb|B2||sha'ma qilmoq, nazarda tutmoq|To suggest something indirectly without stating it clearly|His silence implied that he disagreed with the plan.|Uning sukuti rejaga qo'shilmasligiga sha'ma qildi.|suggest, indicate|state explicitly, deny

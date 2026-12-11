@@ -1,0 +1,643 @@
+=import|/ˈɪmpɔːrt/|🚢
+verb|B2||import qilmoq, olib kirmoq|To bring goods into a country from abroad for sale|The country imports a large amount of electronics.|Mamlakat chet eldan ko'p miqdorda elektronika import qiladi.|bring in, ship in|export
+noun|B2||import, olib kirish|The act of bringing goods from abroad or its importance|Car imports rose sharply last year.|O'tgan yili avtomobil importi keskin oshdi.|importation|export
+=impose|/ɪmˈpəʊz/|⚖️
+verb|B2||joriy etmoq, yuklamoq|To introduce a rule, tax, or punishment by authority|The city imposed a new speed limit near schools.|Shahar maktablar yaqinida yangi tezlik cheklovini joriy etdi.|enforce, levy|lift, remove
+=impress|/ɪmˈpres/|🌟
+verb|B2||taassurot qoldirmoq, hayratga solmoq|To make someone admire and respect you|She impressed the interviewers with her clear answers.|U aniq javoblari bilan suhbat o'tkazuvchilarda taassurot qoldirdi.|amaze, wow|disappoint, bore
+=impressed|/ɪmˈprest/|🤩
+adjective|B2||hayratlangan, taassurotlangan|Feeling admiration and respect for someone or something|We were very impressed by her presentation skills.|Biz uning taqdimot mahoratidan juda taassurotlandik.|amazed, awed|unimpressed
+=impressive|/ɪmˈpresɪv/|🏆
+adjective|B2||taassurotli, ajoyib|Causing admiration because of skill, size, or quality|The team achieved an impressive victory in the final.|Jamoa finalda ajoyib g'alabaga erishdi.|remarkable, striking|unimpressive, ordinary
+=incident|/ˈɪnsɪdənt/|⚠️
+noun|B2||hodisa, voqea|An event, especially one that is unusual or unpleasant|Police are investigating a minor traffic incident.|Politsiya kichik yo'l hodisasini tekshirmoqda.|event, occurrence|
+=income|/ˈɪnkʌm/|💰
+noun|B2||daromad|Money received from work, business, or investments|Her monthly income increased after the promotion.|Lavozimi ko'tarilgach uning oylik daromadi oshdi.|earnings, revenue|expense, loss
+=incorporate|/ɪnˈkɔːrpəreɪt/|🧩
+verb|B2||kiritmoq, qo'shib olmoq|To include something as part of a whole|The new design incorporates feedback from users.|Yangi dizayn foydalanuvchilar fikrlarini o'z ichiga oladi.|include, integrate|exclude, separate
+=increase|/ˈɪnkriːs/|📈
+noun|A2||o'sish, ko'payish|A rise in number, level, or amount|There has been a steady increase in sales this year.|Bu yil savdoda barqaror o'sish kuzatildi.|rise, growth|decrease, drop
+verb|/ɪnˈkriːs/|📊|oshirmoq, ko'paytirmoq|To become or make larger in number or amount|Prices increased slightly due to higher transport costs.|Transport xarajatlari oshgani sababli narxlar biroz ko'tarildi.|grow, raise|decrease, reduce
+=increasingly|/ɪnˈkriːsɪŋli/|📈
+adverb|B2||tobora, borgan sari|More and more over time|Electric cars are becoming increasingly popular worldwide.|Elektromobillar butun dunyoda tobora ommalashib bormoqda.|progressively, more and more|decreasingly
+=incredible|/ɪnˈkredəbl/|😲
+adjective|B2||ajoyib, ishonib bo'lmaydigan|Hard to believe or extremely good|She has an incredible memory for dates and names.|Unda sanalar va ismlarni eslab qolish bo'yicha ajoyib xotira bor.|unbelievable, amazing|ordinary, believable
+=incredibly|/ɪnˈkredəbli/|🌟
+adverb|B2||nihoyatda, juda|Extremely or surprisingly|The view from the mountain top was incredibly beautiful.|Tog' cho'qqisidan manzara nihoyatda go'zal edi.|extremely, remarkably|slightly
+=indeed|/ɪnˈdiːd/|✔️
+adverb|B2||haqiqatan ham, darhaqiqat|Used to emphasize a statement or confirm something is true|Thank you for your help — it was indeed useful.|Yordamingiz uchun rahmat — u haqiqatan ham foydali bo'ldi.|truly, certainly|
+=indicate|/ˈɪndɪkeɪt/|👉
+verb|B2||ko'rsatmoq, bildirmoq|To show a sign, direction, or fact|Dark clouds indicate that rain is coming soon.|Qora bulutlar yaqin orada yomg'ir yog'ishini bildiradi.|show, signal|hide, conceal
+=indication|/ˌɪndɪˈkeɪʃn/|💡
+noun|B2||belgi, alomat, ishora|A sign that shows something is happening or likely|There is no indication that the plan will fail.|Reja muvaffaqiyatsiz tugashiga hech qanday ishora yo'q.|sign, clue|
+=inevitable|/ɪnˈevɪtəbl/|⏳
+adjective|B2||muqarrar, shubhasiz yuz beradigan|Certain to happen and impossible to avoid|With heavy rain, delays on the road were inevitable.|Kuchli yomg'ir sharoitida yo'lda kechikishlar muqarrar edi.|unavoidable, certain|avoidable, uncertain
+=inevitably|/ɪnˈevɪtəbli/|➡️
+adverb|B2||muqarrar ravishda, albatta|In a way that cannot be avoided|Mistakes inevitably happen when people rush.|Odamlar shoshilganda xatolar muqarrar ravishda yuz beradi.|unavoidably, naturally|
+=infect|/ɪnˈfekt/|🦠
+verb|B2||yuqtirmoq, zararlamoq|To pass a disease or virus to a person, animal, or plant|The flu virus can infect people easily in winter.|Gripp virusi qishda odamlarga oson yuqishi mumkin.|contaminate, transmit|cure, sanitize
+=infer|/ɪnˈfɜːr/|🧠
+verb|B2||xulosa chiqarmoq, anglamoq|To form an opinion from facts or evidence rather than direct words|From his silence, we inferred that he was upset.|Uning sukutidan biz xafa ekanligini angladik.|deduce, conclude|state directly
+=inflation|/ɪnˈfleɪʃn/|💹
+noun|B2||inflyatsiya|A general rise in prices and fall in purchasing value of money|Rising inflation increases the cost of everyday goods.|Inflyatsiyaning oshishi kundalik mahsulotlar narxini ko'taradi.|price rise|deflation
+=inflicted|/ɪnˈflɪktɪd/|⚠️
+adjective|B2||yetkazilgan (zarar, og'riq)|Caused to be suffered by someone or something|The storm inflicted heavy damage on coastal farms.|Bo'ron sohilbo'yi fermer xo'jaliklariga katta zarar yetkazdi.|caused, imposed|
+=influence|/ˈɪnfluəns/|🌊
+noun|B1||ta'sir|The power to affect how someone thinks, behaves, or develops|Parents have a strong influence on their children.|Ota-onalar farzandlariga kuchli ta'sir ko'rsatadilar.|impact, sway|
+verb|B2||ta'sir qilmoq, o'zgartirmoq|To affect or change how someone acts or decides|Advertising can strongly influence what people buy.|Reklama odamlar nima sotib olishiga kuchli ta'sir qilishi mumkin.|affect, shape|
+=influential|/ˌɪnfluˈenʃl/|🌟
+adjective|B2||nufuzli, ta'sirchan|Having power to change opinions, decisions, or events|She is an influential voice in modern education.|U zamonaviy ta'limdagi nufuzli fikr egalaridan biri.|powerful, prominent|uninfluential, minor
+=ingredient|/ɪnˈɡriːdiənt/|🥗
+noun|B2||masalliq, tarkibiy qism|One of the foods or elements used to make something|Flour, sugar, and eggs are basic cake ingredients.|Un, shakar va tuxum tortning asosiy masalliqlaridir.|component, element|
+=inhabit|/ɪnˈhæbɪt/|🏡
+verb|B2||yashamoq, istiqomat qilmoq|To live in a particular place or environment|Many rare birds inhabit these mountain forests.|Ko'plab noyob qushlar shu tog' o'rmonlarida yashaydi.|live in, occupy|vacate, abandon
+=inhabitant|/ɪnˈhæbɪtənt/|👤
+noun|B2||aholi vakili, yashovchi|A person or animal that lives in a specific place|The island has fewer than two thousand inhabitants.|Orol aholisi ikki ming kishidan kam.|resident, dweller|visitor, tourist
+=inherit|/ɪnˈherɪt/|🏛️
+verb|B2||meros olmoq, o'tmoq|To receive money, property, or traits from someone who died or earlier generations|He inherited the family house from his grandfather.|U bobosidan oilaviy uyni meros qilib oldi.|succeed to, receive|bequeath, pass on
+=inhibit|/ɪnˈhɪbɪt/|🛑
+verb|B2||to'sqinlik qilmoq, tiymoq|To slow down, prevent, or make someone feel shy about doing something|Fear of failure can inhibit students from speaking up.|Muvaffaqiyatsizlik qo'rquvi talabalarning fikr bildirishiga to'sqinlik qilishi mumkin.|hinder, restrain|encourage, stimulate
+=initial|/ɪˈnɪʃl/|🌱
+adjective|B2||dastlabki, boshlang'ich|Happening at the beginning; first|Our initial plan was to leave at seven.|Bizning dastlabki rejamiz soat yettida jo'nash edi.|first, opening|final, last
+=initially|/ɪˈnɪʃəli/|▶️
+adverb|B2||dastlab, avvalboshda|At the beginning; first|Initially, the project seemed too expensive.|Dastlab loyiha juda qimmat bo'lib tuyuldi.|at first, originally|finally, eventually
+=initiative|/ɪˈnɪʃətɪv/|🚀
+noun|B2||tashabbus, tashabbuskorlik|A new plan to solve a problem or ability to act independently|The city launched a green energy initiative.|Shahar yashil energiya tashabbusini boshladi.|enterprise, drive|apathy, inaction
+>take the initiative||tashabbusni o'z qo'liga olmoq|She took the initiative to organize the charity drive.|U xayriya aksiyasini tashkil qilish tashabbusini o'z qo'liga oldi.
+=inject|/ɪnˈdʒekt/|💉
+verb|B2||in'yeksiya qilmoq, kiritmoq|To put liquid into the body with a needle or add money or energy|The nurse injected the vaccine into his arm.|Hamshira uning qo'liga vaksinani yubordi.|administer, infuse|extract, withdraw
+=injure|/ˈɪndʒər/|🩹
+verb|B2||jarohatlamoq, shikastlamoq|To hurt yourself or someone else in an accident or attack|Two players were injured during the match.|O'yin davomida ikki o'yinchi jarohatlandi.|hurt, wound|heal, cure
+=injury|/ˈɪndʒəri/|🤕
+noun|B2||jarohat, shikastlanish|Physical harm or damage to a person's body|He escaped the crash with only minor injuries.|U halokatdan faqat yengil jarohatlar bilan qutuldi.|wound, trauma|recovery, healing
+=inmate|/ˈɪnmeɪt/|🔒
+noun|B2||mahbus, bemor (muassasada)|A person kept in a prison or a psychiatric hospital|The facility houses several hundred inmates.|Muassasada bir necha yuz nafar mahbus saqlanadi.|prisoner, detainee|guard, warden
+=inner|/ˈɪnər/|🧠
+adjective|B2||ichki, ruhiy|Inside or closer to the center; private and emotional|She found peace by focusing on her inner calm.|U ichki xotirjamligiga e'tibor qaratib, halovat topdi.|internal, interior|outer, external
+=input|/ˈɪnpʊt/|⌨️
+noun|B2||kiritilgan ma'lumot, hissa|Information, energy, or ideas put into a system or project|Thank you for your helpful input on the report.|Hisobot bo'yicha foydali hissangiz uchun rahmat.|contribution, data|output
+=inquiry|/ɪnˈkwaɪəri/|🔍
+noun|B2||so'rov, surishtiruv|An official investigation or a request for information|Police opened an inquiry into the cause of the fire.|Politsiya yong'in sababi bo'yicha surishtiruv boshladi.|investigation, question|
+=insect|/ˈɪnsekt/|🐞
+noun|A2||hasharot|A small creature with six legs and usually wings, like a bee or ant|Bees are helpful insects that pollinate flowers.|Asalarilar gullarni changlatadigan foydali hasharotlardir.|bug, arthropod|
+=insert|/ɪnˈsɜːrt/|📥
+verb|B2||kiritmoq, joylashtirmoq|To put something inside or between other things|Insert the memory card into the slot carefully.|Xotira kartasini uyasiga ehtiyotkorlik bilan kiriting.|put in, place|remove, extract
+=inside|/ˌɪnˈsaɪd/|🏠
+adjective|B2||ichki, ichkaridagi|On or in the inner part of something|The inside walls were painted a warm cream color.|Ichki devorlar iliq qaymoqrangga bo'yalgan edi.|inner, interior|outside, exterior
+=insist|/ɪnˈsɪst/|✊
+verb|B2||qat'iy turib olmoq, talab qilmoq|To demand something firmly or say strongly that something is true|He insisted on paying for our dinner himself.|U kechki ovqatimiz pulini o'zi to'lashga qat'iy turib oldi.|persist, demand|give in, yield
+=install|/ɪnˈstɔːl/|💻
+verb|B2||o'rnatmoq, joylashtirmoq|To put equipment or software in place ready for use|We installed a new security camera by the gate.|Biz darvoza yoniga yangi xavfsizlik kamerasini o'rnatdik.|set up, fit|uninstall, remove
+=instance|/ˈɪnstəns/|📌
+noun|B2||holat, misol|A particular example or occurrence of something|In this instance, the rule does not apply.|Bu holatda qoida qo'llanilmaydi.|example, case|
+>for instance||masalan|Many fruits, for instance apples and pears, grow here.|Ko'plab mevalar, masalan olma va nok, bu yerda o'sadi.
+=instead|/ɪnˈsted/|🔄
+adverb|A2||o'rniga|In place of someone or something else|We did not take the bus; we walked instead.|Biz avtobusga chiqmadik; uning o'rniga piyoda bordik.|alternatively, rather|
+=institute|/ˈɪnstɪtjuːt/|🏛️
+noun|B2||institut, ilmiy muassasa|An organization that does research, education, or training|She works at a medical research institute.|U tibbiy tadqiqot institutida ishlaydi.|academy, organization|
+verb|B2||joriy etmoq, boshlamoq|To introduce a system, rule, or inquiry officially|The school instituted a new policy on mobile phones.|Maktab mobil telefonlar bo'yicha yangi qoidani joriy etdi.|establish, launch|abolish, end
+=institution|/ˌɪnstɪˈtjuːʃn/|🏢
+noun|B2||muassasa, institut, an'ana|A large important organization such as a university, bank, or hospital|He has worked at this financial institution for ten years.|U bu moliya muassasasida o'n yildan beri ishlaydi.|organization, establishment|
+=instruct|/ɪnˈstrʌkt/|🎓
+verb|B2||ko'rsatma bermoq, o'qitmoq|To teach someone a skill or give clear orders on what to do|The coach instructed the players on defense strategy.|Murabbiy o'yinchilarga himoya taktikasi bo'yicha ko'rsatma berdi.|teach, direct|
+=instruction|/ɪnˈstrʌkʃn/|📋
+noun|B2||ko'rsatma, yo'riqnoma|Detailed information on how to do or use something|Read the instructions before turning on the machine.|Qurilmani yoqishdan oldin ko'rsatmalarni o'qing.|directions, guidance|
+=instrument|/ˈɪnstrəmənt/|🎸
+noun|A2||asbob, cholg'u asbobi|A tool or device for measuring, or a musical device|The violin is a string instrument.|Skripka torli cholg'u asbobidir.|device, tool|
+=insult|/ˈɪnsʌlt/|😠
+noun|B2||haqorat|A rude or offensive remark or action|Calling her a liar was a serious insult.|Uni yolg'onchi deyish jiddiy haqorat edi.|offense, affront|compliment, praise
+verb|/ɪnˈsʌlt/|🗣️|haqoratlamoq|To speak or act rudely to offend someone|He did not mean to insult anyone with his joke.|U hazili bilan hech kimni haqorat qilmoqchi emas edi.|offend, slight|flatter, praise
+=insurance|/ɪnˈʃʊərəns/|🛡️
+noun|B2||sug'urta|An agreement to pay money if something bad happens like damage or illness|Always buy travel insurance before going abroad.|Chet elga chiqishdan oldin har doim sayohat sug'urtasini oling.|coverage, policy|
+=intellectual|/ˌɪntəˈlektʃuəl/|🧠
+adjective|B2||intellektual, aqliy|Connected with thinking, reasoning, and studying|Chess is a great intellectual game for the mind.|Shaxmat aql uchun ajoyib intellektual o'yindir.|mental, cerebral|physical, emotional
+noun|B2||ziyoli, intellektual|A person who is well-educated and enjoys serious ideas|Famous intellectuals gathered for the cultural forum.|Madaniy forumga mashhur ziyolilar yig'ildilar.|thinker, scholar|
+=intend|/ɪnˈtend/|🎯
+verb|B1||niyat qilmoq, mo'ljallamoq|To plan or mean to do something|We intend to finish the project by next Friday.|Biz loyihani kelasi jumagacha tugatishni niyat qilganmiz.|plan, aim|
+=intense|/ɪnˈtens/|🔥
+adjective|B2||kuchli, shiddatli, keskin|Very strong, extreme, or serious in degree|The heat in the desert was intense during July.|Iyul oyida cho'ldagi issiq juda kuchli edi.|fierce, extreme|mild, gentle
+=intensify|/ɪnˈtensɪfaɪ/|📈
+verb|B2||kuchaytirmoq, keskinlashmoq|To become or make stronger, greater, or more extreme|Fighting intensified near the border over the weekend.|Dam olish kunlari chegara yaqinida to'qnashuvlar kuchaydi.|escalate, strengthen|weaken, lessen
+=intention|/ɪnˈtenʃn/|🎯
+noun|B2||niyat, maqsad|What you plan or mean to do|She had no intention of hurting his feelings.|Uning his-tuyg'ulariga ozor berish niyati yo'q edi.|aim, purpose|accident
+=interact|/ˌɪntərˈækt/|🤝
+verb|B2||o'zaro ta'sirlashmoq, muloqot qilmoq|To communicate with or react to other people or things|Group activities help children interact with classmates.|Guruh mashg'ulotlari bolalarga sinfdoshlari bilan muloqot qilishga yordam beradi.|communicate, engage|isolate
+=interaction|/ˌɪntərˈækʃn/|💬
+noun|B2||o'zaro ta'sir, muloqot|Communication or action between people or things|Online interaction cannot replace face-to-face meetings.|Onlayn muloqot yuzma-yuz uchrashuvlar o'rnini bosa olmaydi.|communication, exchange|isolation
+=interactive|/ˌɪntərˈæktɪv/|💻
+adjective|B2||interaktiv, o'zaro faol|Allowing two-way communication between users and a system|Students learn faster with interactive language apps.|Talabalar interaktiv til o'rganish ilovalari bilan tezroq o'rganadilar.|participatory, two-way|passive, static
+=interest|/ˈɪntrəst/|💹
+noun|A1||qiziqish, foiz (bankda)|Curiosity or extra money paid on a loan or savings|The bank pays a small interest on savings accounts.|Bank jamg'arma hisoblariga oz miqdorda foiz to'laydi.|curiosity, yield|boredom
+>take an interest in||qiziqish bildirmoq|She took a keen interest in astronomy at school.|U maktabda astronomiyaga katta qiziqish bildirdi.
+=interfere|/ˌɪntəˈfɪər/|🛑
+verb|B2||aralashmoq, xalaqit bermoq|To get involved in others' affairs unwisely or disrupt something|Do not interfere in matters that do not concern you.|Sizga tegishli bo'lmagan ishlarga aralashmang.|meddle, disrupt|assist, support
+=interference|/ˌɪntəˈfɪərəns/|📡
+noun|B2||aralashish, xalaqit berish|Unwanted involvement or signal disturbance|Radio interference affected the broadcast during the storm.|Bo'ron paytida radio shovqini efirga xalaqit berdi.|meddling, disruption|noninterference
+=intermediate|/ˌɪntəˈmiːdiət/|⚖️
+adjective|B2||o'rta, oraliq|Between two levels, stages, or places|She speaks English at an upper-intermediate level.|U ingliz tilida o'rta darajadan yuqori gapiradi.|mid-level, middle|beginner, advanced
+=internal|/ɪnˈtɜːnl/|🫀
+adjective|B2||ichki|Inside a person's body, an organization, or a country|The company is reviewing its internal security rules.|Kompaniya o'zining ichki xavfsizlik qoidalarini ko'rib chiqmoqda.|inner, domestic|external, foreign
+=interpret|/ɪnˈtɜːprɪt/|🌐
+verb|B2||tarjima qilmoq (og'zaki), talqin qilmoq|To translate speech live or explain the meaning of something|Could you interpret what the speaker just said?|Notiqning aytganlarini tarjima qilib bera olasizmi?|translate, explain|misinterpret
+=interpretation|/ɪnˌtɜːprɪˈteɪʃn/|💡
+noun|B2||talqin, tushunish|A particular way of explaining or understanding something|His poem is open to more than one interpretation.|Uning she'ri bir nechta talqinga ochiq.|explanation, reading|
+=interrupt|/ˌɪntəˈrʌpt/|✋
+verb|B2||gapini bo'lmoq, to'xtatib qo'ymoq|To stop someone speaking or disrupt an activity briefly|Sorry to interrupt, but I have a quick question.|Gapini bo'lganim uchun uzr, lekin menda qisqa savol bor.|cut in, disrupt|continue
+=interval|/ˈɪntəvl/|⏱️
+noun|B2||tanaffus, oraliq|A break between parts of a show or time between events|There is a fifteen-minute interval in the second act.|Ikkinchi pardada o'n besh daqiqalik tanaffus bor.|break, gap|continuity
+=intervene|/ˌɪntəˈviːn/|⚖️
+verb|B2||aralashmoq, vositachilik qilmoq|To step in to stop an argument or solve a problem|Teachers intervened when the two boys started arguing.|Ikki bola tortisha boshlaganda o'qituvchilar aralashdilar.|step in, mediate|withdraw, ignore
+=intervention|/ˌɪntəˈvenʃn/|🤝
+noun|B2||aralashuv, vositachilik|Action taken to improve a difficult situation or stop harm|Early medical intervention saved the patient's life.|Erta tibbiy aralashuv bemorning hayotini saqlab qoldi.|involvement, mediation|inaction
+=interview|/ˈɪntəvjuː/|🎤
+noun|A2||suhbat, intervyu|A formal meeting to assess a job candidate or ask questions|She has a job interview at ten tomorrow morning.|Uning ertaga ertalab soat o'nda ishga kirish suhbati bor.|meeting, Q&A|
+verb|B2||intervyu olmoq, suhbatlashmoq|To ask someone questions for a job, article, or broadcast|Journalists interviewed the winning team after the match.|Jurnalistlar o'yindan keyin g'olib jamoani intervyu qildilar.|question, meet|
+=invade|/ɪnˈveɪd/|⚔️
+verb|B2||bostirib kirmoq, egallamoq|To enter a country or space with an army or in large numbers|Ancient armies often invaded neighboring lands.|Qadimgi qo'shinlar ko'pincha qo'shni yerlarga bostirib kirgan.|attack, occupy|retreat, withdraw
+=invasion|/ɪnˈveɪʒn/|🛡️
+noun|B2||bostirib kirish, hujum|An entry into a place or country by force or in large numbers|The region suffered from invasions in past centuries.|Hudud o'tgan asrlarda bostirib kirishlardan aziyat chekkan.|incursion, attack|liberation
+=invest|/ɪnˈvest/|📈
+verb|B2||investitsiya kiritmoq, sarmoya qilmoq|To put money, time, or effort into something for future profit|He invested his savings in renewable energy companies.|U jamg'armalarini qayta tiklanuvchi energiya kompaniyalariga kiritdi.|fund, put into|withdraw, waste
+=investigate|/ɪnˈvestɪɡeɪt/|🕵️
+verb|B2||tekshirmoq, surishtirmoq|To examine facts or evidence carefully to find the truth|Police are investigating the cause of the accident.|Politsiya baxtsiz hodisa sababini tekshirmoqda.|examine, probe|ignore, cover up
+=investigation|/ɪnˌvestɪˈɡeɪʃn/|🔍
+noun|B2||tergov, tekshiruv|A careful official examination of a crime or problem|The investigation took three months to complete.|Tergovni yakunlash uch oy vaqt oldi.|inquiry, examination|
+=investment|/ɪnˈvestmənt/|💰
+noun|B2||investitsiya, sarmoya|Money put into a business or asset to earn a return|Education is one of the best investments for the future.|Ta'lim kelajak uchun eng yaxshi investitsiyalardan biridir.|funding, stake|
+=investor|/ɪnˈvestər/|💼
+noun|B2||investor, sarmoyador|A person or organization that puts money into a business|Foreign investors showed strong interest in the new project.|Xorijiy investorlar yangi loyihaga katta qiziqish bildirishdi.|financier, backer|
+=isolated|/ˈaɪsəleɪtɪd/|🏝️
+adjective|B2||yakkalangan, yolg'iz|Far from other places or people, or feeling alone|The mountain village is isolated during heavy snow.|Tog' qishlog'i qalin qor paytida ajralib qoladi.|remote, lonely|connected, social
+=issue|/ˈɪʃuː/|💬
+noun|B1||masala, muammo, son (jurnal)|An important topic or problem, or one copy of a magazine|Water shortage is a serious issue in many regions.|Suv tanqisligi ko'plab hududlarda jiddiy muammodir.|matter, topic|
+verb|B2||chiqarmoq, taqdim etmoq, e'lon qilmoq|To give out officially or publish something like a passport or report|The embassy issued his travel visa yesterday.|Elchixona kecha uning sayohat vizasini rasmiylashtirdi.|release, publish|withdraw, revoke
+=item|/ˈaɪtəm/|📦
+noun|A2||buyum, narsa, band|A single thing in a list, set, or group of objects|There are ten items on our shopping list.|Xarid ro'yxatimizda o'nta narsa bor.|article, object|
+=itself|/ɪtˈself/|🔄
+pronoun|A2||o'zi (jonsiz narsa/hayvon uchun)|Used for emphasis or when the subject and object are the same|The cat washed itself in the warm sunlight.|Mushuk iliq quyosh nurida o'zini yaladi.|
+=jacket|/ˈdʒækɪt/|🧥
+noun|A1||kurtka, pidjak|A short coat worn on the upper body|Put on a warm jacket before going outside.|Tashqariga chiqishdan oldin issiq kurtka kiying.|coat, blazer|
+=jam|/dʒæm/|🍓
+noun|A1||murabbo, tiqin|Sweet fruit spread or a crowded situation like traffic|We got stuck in a traffic jam for an hour.|Biz bir soat tirbandlikda qolib ketdik.|preserve, congestion|
+=joint|/dʒɔɪnt/|🦴
+noun|B2||bo'g'im, birikma|A place where two bones or parts of a structure meet|Knee joints can ache after running long distances.|Uzoq masofaga yugurgandan keyin tizza bo'g'imlari og'rishi mumkin.|hinge, connection|
+adjective|B2||qo'shma, umumiy|Shared or done together by two or more people or groups|Both companies signed a joint agreement on research.|Ikkala kompaniya tadqiqot bo'yicha qo'shma bitim imzoladi.|shared, combined|separate, sole
+=joke|/dʒəʊk/|😂
+noun|A2||hazil|Something said or done to make people laugh|He told a funny joke that made everyone smile.|U hammani kuldirgan qiziqarli hazil aytdi.|jest, gag|
+verb|B2||hazillashmoq|To say things to be funny or not serious|Do not take it seriously — he was just joking.|Buni jiddiy qabul qilmang — u shunchaki hazillashdi.|kid, jest|
+=journal|/ˈdʒɜːnl/|📰
+noun|B2||jurnal, kundalik|An academic magazine or a personal diary|Her article appeared in an international science journal.|Uning maqolasi xalqaro ilmiy jurnalda chop etildi.|magazine, diary|
+=journalism|/ˈdʒɜːnəlɪzəm/|🗞️
+noun|B2||jurnalistika|The work of collecting and reporting news for media|She studied broadcast journalism at university.|U universitetda televideniye jurnalistikasini o'rgandi.|reporting, press|
+=joy|/dʒɔɪ/|😄
+noun|B2||quvonch, shodlik|Great happiness and pleasure|Watching the children play brought her much joy.|Bolalarning o'ynashini ko'rish unga katta quvonch keltirdi.|delight, happiness|sorrow, grief
+=judge|/dʒʌdʒ/|⚖️
+noun|B2||sudya, hakam|A person who decides cases in court or scores competitions|The judge listened carefully to both sides in court.|Sudya sudda har ikki tomonni diqqat bilan tingladi.|magistrate, referee|
+verb|B1||baholamoq, hukm chiqarmoq|To form an opinion or decide whether something is good or fair|Do not judge a book by its cover.|Kitobga muqovasiga qarab baho bermang.|evaluate, assess|
+=judgement|/ˈdʒʌdʒmənt/|🧠
+noun|B2||mulohaza, qaror, hukm|An opinion formed after thinking, or good sense in deciding|Trust your own judgement when making difficult choices.|Qiyin tanlovlar qilayotganda o'z mulohazangizga ishoning.|judgment, decision|
+=judicial|/dʒuˈdɪʃl/|⚖️
+adjective|B2||sudga oid, huquqiy|Connected with courts of law and judges|The case is currently going through the judicial system.|Ish hozirda sud tizimidan o'tmoqda.|legal, forensic|
+=junction|/ˈdʒʌŋkʃn/|🚦
+noun|B2||chorraha, tutashuv nuqtasi|A place where roads, railway lines, or rivers meet|Turn right at the next traffic junction.|Keyingi yo'l chorrahasida o'ngga buriling.|intersection, crossing|
+=jungle|/ˈdʒʌŋɡl/|🌴
+noun|B2||changalzor, jungli|A dense tropical forest with thick plants and wildlife|Explorers walked carefully through the dense jungle.|Sayyohlar qalin changalzordan ehtiyotkorlik bilan o'tishdi.|rainforest, wilderness|desert
+=just|/dʒʌst/|⚖️
+adjective|B2||adolatli, haqqoniy|Fair and morally right according to principles|Everyone deserves a just and fair trial.|Har kim adolatli va haqqoniy sudlanishga haqli.|fair, equitable|unjust, unfair
+=justice|/ˈdʒʌstɪs/|⚖️
+noun|B2||adolat, odillik|Fair treatment according to law and moral principles|Citizens demand equality and justice under the law.|Fuqarolar qonun oldida tenglik va adolatni talab qiladilar.|fairness, equity|injustice, bias
+=justify|/ˈdʒʌstɪfaɪ/|✔️
+verb|B2||oqlamoq, asoslamoq|To show a good reason for an action or decision|How can you justify spending so much on one trip?|Bitta safarga shuncha ko'p pul sarflashni qanday asoslaysiz?|defend, warrant|condemn, refute
+=keen|/kiːn/|🤩
+adjective|B2||ishtiyoqmand, qiziquvchan, o'tkir|Very interested and eager, or sharp and quick|She is keen to learn more about digital design.|U raqamli dizayn haqida ko'proq o'rganishga ishtiyoqmand.|eager, enthusiastic|indifferent, reluctant
+=key|/kiː/|🔑
+adjective|B1||asosiy, hal qiluvchi|Very important or necessary for success|Communication is a key skill in every workplace.|Muloqot har qanday ish joyida asosiy ko'nikmadir.|crucial, vital|minor, secondary
+=keyboard|/ˈkiːbɔːrd/|⌨️
+noun|A2||klaviatura|Keys used to type on a computer or play a musical instrument|Type your password on the computer keyboard.|Parolni kompyuter klaviaturasida tering.|keypad, piano|
+=kick|/kɪk/|⚽
+noun|B2||zarba (oyoq bilan), hayajon|A hit with the foot or a sudden burst of excitement|He scored the winning goal with a powerful kick.|U kuchli zarba bilan g'alaba golini urdi.|strike, thrill|
+=kidnap|/ˈkɪdnæp/|🚨
+verb|B2||odam o'g'irlamoq|To take someone away illegally and demand money or favors|Police rescued the kidnapped child within two days.|Politsiya o'g'irlangan bolani ikki kun ichida qutqardi.|abduct, seize|release, free
+=kidney|/ˈkɪdni/|🫀
+noun|B2||buyrak|One of two organs in the body that clean blood and make urine|Drinking enough water helps keep your kidneys healthy.|Yetarli suv ichish buyraklarni sog'lom saqlashga yordam beradi.|organ|
+=kind|/kaɪnd/|🏷️
+noun|A1||tur, xil|A group or type of people or things with similar features|What kind of music do you like listening to?|Qanday turdagi musiqa tinglashni yoqtirasiz?|type, sort|
+=kindergarten|/ˈkɪndəɡɑːrtn/|🧸
+noun|B2||bolalar bog'chasi|A school or class for young children before primary school|Our youngest son starts kindergarten in September.|Eng kenja o'g'limiz sentabrda bolalar bog'chasiga boradi.|preschool, nursery|
+=kit|/kɪt/|🧰
+noun|B2||anjomlar to'plami, forma|A set of tools or clothes needed for a specific activity|Keep a first-aid kit in your car trunk.|Mashina yukxonasida birinchi tibbiy yordam qutisini saqlang.|set, gear|
+=knock|/nɒk/|🚪
+noun|B2||taqillatish, zarba|A sound made by hitting a door or a sudden setback|There was a soft knock at the bedroom door.|Yotoqxona eshigini sekin taqillatish eshitildi.|tap, rap|
+=label|/ˈleɪbl/|🏷️
+noun|B2||yorliq, etiketka|A piece of paper or tag giving information on an item|Always read the food label for ingredients and calories.|Tarkibi va kaloriyasini bilish uchun oziq-ovqat yorlig'ini har doim o'qing.|tag, sticker|
+verb|B2||yorliq yopishtirmoq, atamoq|To attach a label or describe someone or something with a word|Label each box clearly before moving house.|Ko'chishdan oldin har bir qutiga aniq yorliq yopishtiring.|tag, classify|
+=laboratory|/ləˈbɒrətri/|🔬
+noun|B2||laboratoriya|A room or building with scientific equipment for tests and research|Scientists tested the water sample in the laboratory.|Olimlar suv namunasini laboratoriyada tekshirishdilar.|lab, research room|
+=labour|/ˈleɪbər/|👷
+noun|B2||mehnat, ishchi kuchi|Hard physical or mental work, or workers as a group|Building the bridge required months of skilled labour.|Ko'prikni qurish oylar davomida malakali mehnatni talab qildi.|work, toil|leisure, rest
+=lack|/læk/|📉
+noun|B2||yetishmaslik, tanqislik|Not having enough or any of something needed|The project failed due to a lack of funding.|Loyiha mablag' yetishmasligi sababli muvaffaqiyatsiz tugadi.|shortage, absence|abundance, surplus
+verb|B2||yetishmaslik, ega bo'lmaslik|To not have enough of something necessary|He lacks experience for such a senior role.|Unda bunday yuqori lavozim uchun tajriba yetishmaydi.|be short of, miss|possess, have
+=lacking|/ˈlækɪŋ/|⚠️
+adjective|B2||yetishmayotgan, kam|Not having enough of a quality or thing needed|Her essay was good, though lacking in examples.|Uning inshosi yaxshi edi, ammo misollar yetishmasdi.|deficient, wanting|abundant, full
+=lad|/læd/|👦
+noun|B2|[informal]|yigit, bola|A boy or young man|He has been my best friend since we were lads.|Biz yosh bola paytimizdan beri u mening eng yaqin do'stim.|boy, fellow|
+=lake|/leɪk/|🌊
+noun|A2||ko'l|A large area of water surrounded by land|We went boating on the mountain lake yesterday.|Biz kecha tog' ko'lida qayiqda suzdik.|pond, lagoon|ocean
+=lamp|/læmp/|💡
+noun|A2||lampa, chiroq|A device that gives light using electricity, oil, or gas|She turned on the desk lamp to read late at night.|U kechasi o'qish uchun stol lampasini yoqdi.|light, lantern|
+=land|/lænd/|🛬
+verb|A2||qo'nmoq, tushmoq|To bring an aircraft down to the ground or arrive safely|The plane landed smoothly despite the strong wind.|Kuchli shamolga qaramay samolyot ravon qo'ndi.|touch down, arrive|take off
+=landscape|/ˈlændskeɪp/|🏔️
+noun|B2||landshaft, tabiat manzarasi|An area of land as it looks, or a picture of it|We enjoyed the mountain landscape along the highway.|Biz avtomagistral bo'yidagi tog' manzarasidan bahramand bo'ldik.|scenery, terrain|
+=lane|/leɪn/|🛣️
+noun|B2||bo'lak (yo'lda), tor yo'l|A narrow road or a marked strip for traffic or swimmers|Stay in the right lane unless you are passing.|Quvib o'tmasangiz, o'ng bo'lakda harakatlaning.|track, path|
+=lately|/ˈleɪtli/|🕒
+adverb|B2||so'nggi paytlarda, yaqinda|In the recent past; not long ago|Have you seen any good movies lately?|So'nggi paytlarda yaxshi filmlar ko'rdingizmi?|recently, lately|
+=latest|/ˈleɪtɪst/|🆕
+adjective|B2||eng so'nggi, yangi|Most recent or newest|Have you heard the latest news about the project?|Loyiha haqidagi eng so'nggi yangiliklarni eshitdingizmi?|newest, recent|earliest, oldest
+=latter|/ˈlætər/|👉
+adjective|B2||keyingisi, oxirgisi (ikkitadan)|Being the second of two things or people mentioned|Of tea and coffee, I prefer the latter.|Choy va qahvadan keyingisini, ya'ni qahvani afzal ko'raman.|second-mentioned|former
+=launch|/lɔːntʃ/|🚀
+verb|B2||ishga tushirmoq, boshlamoq|To start a new product, campaign, or spacecraft|The company launched a new mobile app this morning.|Kompaniya bugun ertalab yangi mobil ilovani ishga tushirdi.|start, release|shut down, cancel
+noun|B2||ishga tushirish, taqdimot|An event to introduce a new product or start an action|Many journalists attended the product launch event.|Ko'plab jurnalistlar mahsulot taqdimoti tadbirida qatnashdilar.|rollout, start|
+=layer|/ˈleɪər/|🥞
+noun|B2||qatlam, qavat|A thickness of material lying over another|Wear a warm layer under your winter coat.|Qishki paltongiz tagidan issiq qavat kiying.|sheet, stratum|
+=layout|/ˈleɪlaʊt/|📐
+noun|B2||joylashuv, maket, reja|The way parts of a page, room, or building are arranged|The magazine has a clean and modern layout.|Jurnal toza va zamonaviy maketga ega.|arrangement, design|
+=lead|/liːd/|🏆
+noun|B2||etakchilik, boshlovchi rol|The leading position in a race or competition, or a clue|Our team took the lead in the final minutes.|Jamoamiz so'nggi daqiqalarda etakchilikni qo'lga oldi.|first place, clue|
+=leading|/ˈliːdɪŋ/|🌟
+adjective|B2||etakchi, asosiy|Most important, successful, or influential in a field|She is a leading scientist in climate research.|U iqlim tadqiqotlari bo'yicha etakchi olim.|top, foremost|minor, obscure
+=leaf|/liːf/|🍃
+noun|A2||barg, varaq|A flat green part of a plant or a thin sheet of metal/paper|Autumn leaves turned yellow and red in the park.|Bog'da kuzgi barglar sariq va qizil rangga kirdi.|foliage, sheet|
+=leaflet|/ˈliːflət/|📄
+noun|B2||varaqa, buklet|A small printed sheet of paper giving information|Volunteers handed out leaflets about recycling.|Ko'ngillilar qayta ishlash haqida varaqalar tarqatdilar.|flyer, brochure|
+=leak|/liːk/|💧
+verb|B2||oqib chiqmoq, sir bo'lib qolmoq|To let liquid or gas escape, or reveal secret news|Water leaked from a pipe under the sink.|Rakvina ostidagi quvurdan suv oqib chiqdi.|drip, reveal|seal, contain
+noun|B2||oqish, ma'lumot sizishi|A hole letting liquid out or secret information becoming public|Plumbers repaired the gas leak in the kitchen.|Santexniklar oshxonadagi gaz sizishini tuzatdilar.|seepage, breach|
+=lean|/liːn/|↗️
+verb|B2||egilmoq, suyanmoq, moyil bo'lmoq|To slope or rest weight against something for support|He leaned against the wall while waiting for the bus.|U avtobusni kutib, devorga suyanib turdi.|tilt, rest|stand upright
+=leap|/liːp/|🦘
+verb|B2||sakramoq, keskin ko'tarilmoq|To jump high or far, or increase suddenly|The cat leapt onto the high shelf easily.|Mushuk baland javonga osonlikcha sakrab chiqdi.|jump, bound|drop, plunge
+=learning|/ˈlɜːnɪŋ/|📚
+noun|B2||o'rganish, bilim olish|The process of gaining knowledge or skills through study|Online learning makes education accessible to more people.|Onlayn o'qish ta'limni ko'proq odamlar uchun qulay qiladi.|study, education|
+=leather|/ˈleðər/|👜
+noun|A2||charm, teri|Material made from animal skin used for bags, shoes, or jackets|She bought a durable brown leather bag.|U mustahkam jigarrang charm sumka sotib oldi.|hide|
+=lecture|/ˈlektʃər/|🎓
+noun|A2||ma'ruza|A talk given to teach students at a university or college|We attended an interesting lecture on world history.|Biz jahon tarixi bo'yicha qiziqarli ma'ruzada qatnashdik.|talk, speech|
+=legal|/ˈliːɡl/|⚖️
+adjective|B1||qonuniy, huquqiy|Allowed by law or connected with the law|It is legal to drive at eighteen in this country.|Bu mamlakatda o'n sakkiz yoshda mashina haydash qonuniy.|lawful, legitimate|illegal, unlawful
+=legend|/ˈledʒənd/|🐉
+noun|B2||afsona, mashhur shaxs|An old traditional story or a very famous person|According to legend, a dragon guarded the treasure.|Afsonaga ko'ra, ajdarho xazinani qo'riqlagan.|myth, icon|fact
+=legislation|/ˌledʒɪsˈleɪʃn/|📜
+noun|B2||qonunchilik, qonunlar majmui|Laws made by a government or parliament|New legislation protects personal data online.|Yangi qonunchilik onlayn shaxsiy ma'lumotlarni himoya qiladi.|laws, statutes|
+=length|/leŋθ/|📏
+noun|B2||uzunlik, davomiylik|How long something is in space or time|Measure the length of the room before buying carpet.|Gilam sotib olishdan oldin xonaning uzunligini o'lchang.|distance, duration|width, breadth
+=lens|/lenz/|📷
+noun|B2||linza, obyektiv|A curved piece of glass or plastic used in cameras or glasses|Clean the camera lens gently with a soft cloth.|Kamera obyektivini yumshoq mato bilan ehtiyotkorlik bilan arting.|optics|
+=lesser|/ˈlesər/|📉
+adjective|B2||kichikroq, unchalik muhim emas|Smaller or less important than another of the same kind|We chose the lesser of two evils in that situation.|Biz o'sha vaziyatda ikki yomonlikning kichikrog'ini tanladik.|minor, smaller|greater, major
+=lesson|/ˈlesn/|📖
+noun|A1||dars, saboq|A period of teaching or a useful experience learned|We learned an important lesson from that mistake.|Biz o'sha xatodan muhim saboq oldik.|class, moral|
+=let alone|/ˌlet əˈləʊn/|🤐
+conjunction|B2||u yoqda tursin, hatto|Used after a negative statement to say something is even less likely|He cannot ride a bike, let alone drive a car.|U velosiped ham ucha olmaydi, mashina haydash u yoqda tursin.|much less|
+=level|/ˈlevl/|📊
+noun|A1||daraja, sath|A point on a scale or a flat height surface|Her English level improved a lot this year.|Uning ingliz tili darajasi bu yil ancha oshdi.|degree, tier|
+=licence|/ˈlaɪsns/|🪪
+noun|B2||litsenziya, guvohnoma|An official document allowing you to do or own something|You need a driving licence to rent a car.|Mashina ijaraga olish uchun haydovchilik guvohnomasi kerak.|permit, authorization|
+=lifelong|/ˈlaɪflɒŋ/|❤️
+adjective|B2||umrbod, butun umrlik|Lasting or continuing for a person's whole life|They formed a lifelong friendship at university.|Ular universitetda umrbod do'stlik bog'lashdilar.|enduring, permanent|temporary, brief
+=likelihood|/ˈlaɪklihʊd/|🎲
+noun|B2||ehtimollik|The chance that something will happen|Vaccination reduces the likelihood of serious illness.|Emlash og'ir kasallik ehtimolini kamaytiradi.|probability, chance|improbability
+=likely|/ˈlaɪkli/|🔮
+adverb|B2||ehtimol, balki|Probably; very likely to happen|It will likely rain later this evening.|Bugun kechqurun, ehtimol, yomg'ir yog'adi.|probably, possibly|unlikely
+=likewise|/ˈlaɪkwaɪz/|🤝
+adverb|B2||xuddi shunday, sizga ham|In the same way, or used to return a wish like 'same to you'|Have a safe trip home — and likewise to you!|Uyga eson-omon yetib oling — sizga ham shunday tilayman!|similarly, same to you|differently
+=limb|/lɪm/|🦾
+noun|B2||oyoq-qo'l, shox|An arm or leg of a person or animal, or a large tree branch|The accident caused a serious injury to his left limb.|Baxtsiz hodisa uning chap oyoq-qo'liga jiddiy shikast yetkazdi.|arm, leg, branch|
+=limit|/ˈlɪmɪt/|🛑
+noun|B1||chegara, me'yor|The greatest or smallest amount or point allowed|There is a speed limit of sixty kilometers per hour.|Soatiga oltmish kilometr tezlik cheklovi bor.|boundary, cap|
+=limited|/ˈlɪmɪtɪd/|📉
+adjective|B2||cheklangan, kam|Small in amount, size, or choice|Tickets for the concert are limited, so book early.|Konsert chiptalari cheklangan, shuning uchun ertaroq band qiling.|restricted, scarce|unlimited, abundant
+=line|/laɪn/|📏
+noun|A1||chiziq, qator, saf|A long thin mark, a row of people, or a telephone connection|Please stand in a line behind the yellow mark.|Iltimos, sariq belgi ortida safga turing.|row, cord|
+=lip|/lɪp/|👄
+noun|B2||lab|One of the two soft edges around the mouth|She bit her lip nervously before speaking.|U gapirishdan oldin hayajonlanib labini tishladi.|mouth edge|
+=liquid|/ˈlɪkwɪd/|💧
+noun|B2||suyuqlik|A substance like water or oil that flows freely|Pour the liquid slowly into the glass bottle.|Suyuqlikni shisha idishga sekin quying.|fluid|solid, gas
+=list|/lɪst/|📋
+noun|A1||ro'yxat|A series of names, items, or numbers written one after another|Write down everything you need on a shopping list.|Kerakli hamma narsani xarid ro'yxatiga yozing.|catalog, index|
+=literature|/ˈlɪtrətʃər/|📚
+noun|B2||adabiyot|Books and written works valued for artistic or scholarly quality|She is studying English literature at university.|U universitetda ingliz adabiyotini o'rganyapti.|writings, fiction|
+=live|/laɪv/|📡
+adjective|B2||jonli (efir/ijro), tirik|Broadcast or performed while happening, or having life|We watched the football match live on television.|Biz futbol o'yinini televizorda jonli tomosha qildik.|real-time, alive|recorded, dead
+adverb|lɪv||jonli efirda|While an event is actually happening|The ceremony was broadcast live around the world.|Marosim butun dunyo bo'ylab jonli efirda namoyish etildi.|live|
+=lively|/ˈlaɪvli/|🎉
+adjective|B2||jonli, jo'shqin, quvnoq|Full of energy, excitement, and interest|We had a lively discussion about future plans.|Biz kelajakdagi rejalar haqida jonli suhbatlashdik.|energetic, spirited|dull, lifeless
+=living|/ˈlɪvɪŋ/|🌱
+adjective|B2||tirik, mavjud, amaldagi|Alive now or used for everyday life|Whales are the largest living mammals on Earth.|Kitlar Yerdagi eng katta tirik sutemizuvchilardir.|alive, active|dead, extinct
+=load|/ləʊd/|📦
+noun|B2||yuk, miqdor|The amount of weight or work carried or handled|The truck carried a heavy load of building materials.|Yuk mashinasi og'ir qurilish materiallari yukini olib ketdi.|burden, cargo|
+verb|B2||yuklamoq, to'ldirmoq|To put a load into a vehicle, machine, or program|They loaded the luggage into the back of the car.|Ular yuklarni mashinaning orqasiga yukladilar.|fill, pack|unload, empty
+=loan|/ləʊn/|🏦
+noun|B2||qarz, kredit (bankdan)|Money borrowed from a bank or person that must be repaid|They took out a bank loan to buy a new home.|Ular yangi uy sotib olish uchun bankdan kredit olishdi.|credit, advance|
+=local|/ˈləʊkl/|🏘️
+adjective|A2||mahalliy|Belonging to or happening in a particular nearby area|We bought fresh vegetables from a local farmer.|Biz mahalliy fermerdan yangi sabzavotlar sotib oldik.|regional, neighborhood|national, global
+=locate|/ləʊˈkeɪt/|📍
+verb|B2||joylashgan joyini aniqlamoq, joylashtirmoq|To find where something is or build something in a place|Rescue teams used GPS to locate the missing hikers.|Qutqaruv guruhlari yo'qolgan sayyohlarni aniqlash uchun GPS ishlatdilar.|find, situate|
+=location|/ləʊˈkeɪʃn/|🗺️
+noun|B1||joylashuv, manzil|A particular place or position where something is|The hotel is in a quiet location near the park.|Mehmonxona bog' yaqinidagi tinch joyda joylashgan.|place, site|
+=lock|/lɒk/|🔒
+noun|B2||qulf|A device used to keep a door, box, or car closed|Check that the front door lock works properly.|Old eshik qulfi to'g'ri ishlashini tekshiring.|fastener, latch|
+=log|/lɒɡ/|🪵
+noun|B2||xoda, qayd jurnali|A thick piece of cut tree trunk or an official record|We gathered dry logs for the evening campfire.|Biz kechki gulxan uchun quruq xodalar yig'dik.|timber, record|
+=logic|/ˈlɒdʒɪk/|🧠
+noun|B2||mantiq|Clear, sensible reasoning based on facts and rules|There is no logic in spending money you do not have.|O'zingda yo'q pulni sarflashda hech qanday mantiq yo'q.|reasoning, rationality|illogic, nonsense
+=logical|/ˈlɒdʒɪkl/|✔️
+adjective|B2||mantiqiy, asosli|Sensible, reasonable, and following clear rules|Taking an umbrella on a cloudy day is a logical choice.|Bulutli kunda soyabon olish mantiqiy tanlovdir.|rational, sensible|illogical, irrational
+=logo|/ˈləʊɡəʊ/|🎨
+noun|B2||logotip, ramz|A design or symbol used by a company to identify itself|The company updated its logo to look more modern.|Kompaniya zamonaviyroq ko'rinish uchun logotipini yangiladi.|emblem, brand mark|
+=lonely|/ˈləʊnli/|😔
+adjective|B2||yolg'iz, kimsasiz|Unhappy because you are alone or have no friends|Moving to a new city alone can feel lonely at first.|Yangi shaharga yolg'iz ko'chish boshida yolg'iz his qildirishi mumkin.|solitary, isolated|sociable, accompanied
+=long-term|/ˌlɒŋ ˈtɜːm/|⏳
+adjective|B2||uzoq muddatli|Continuing or planned over a long period of time|Saving money early brings long-term financial benefits.|Erta pul jamg'arish uzoq muddatli moliyaviy foyda keltiradi.|lasting, enduring|short-term
+adverb|B2||uzoq muddatga|For a long period of time into the future|We plan to live in this city long-term.|Biz bu shaharda uzoq muddatga yashashni rejalashtiramiz.|over time|temporarily
+=loose|/luːs/|👕
+adjective|B2||bo'sh, keng (kiyim)|Not fitting tightly, not firmly fixed, or not tied up|Wear loose comfortable clothes when exercising.|Mashq qilayotganda keng va qulay kiyim kiying.|slack, baggy|tight, firm
+=lorry|/ˈlɒri/|🚚
+noun|B2||yuk mashinasi|A large vehicle used for transporting goods by road|A heavy lorry delivered supplies to the supermarket.|Og'ir yuk mashinasi supermarketga mahsulotlar yetkazdi.|truck|
+=loss|/lɒs/|📉
+noun|B2||yo'qotish, zarar|Having less than before, failing to win, or losing money|The company reported a small loss last quarter.|Kompaniya o'tgan chorakda kichik zarar haqida hisobot berdi.|deficit, disappearance|gain, profit
+=lot|/lɒt/|🎲
+noun|B2||ko'p miqdor, uchastka, lot|A large amount or a piece of land or auction item|We have a lot of work to finish before Friday.|Jumagacha tugatishimiz kerak bo'lgan ko'p ishimiz bor.|plenty, batch|little, bit
+=loyal|/ˈlɔɪəl/|🐕
+adjective|B2||sodiq, vafodor|Showing firm support and faithfulness to a person or group|She has been a loyal customer of our shop for years.|U yillar davomida do'konimizning sodiq mijozi bo'lib kelgan.|faithful, devoted|disloyal, unfaithful
+=loyalty|/ˈlɔɪəlti/|🤝
+noun|B2||sadoqat, vafodorlik|The quality of being loyal and supportive|Customer loyalty grows when service is consistently good.|Xizmat doim yaxshi bo'lganda mijozlar sadoqati ortadi.|devotion, allegiance|betrayal, disloyalty
+=luck|/lʌk/|🍀
+noun|A2||omad, baxt|Good or bad things that happen to you by chance|Good luck with your driving test tomorrow morning!|Ertaga ertalabgi haydovchilik imtihonida omad tilayman!|fortune, chance|bad luck
+=luggage|/ˈlʌɡɪdʒ/|🧳
+noun|B2||bagaj, yuk|Bags and suitcases carried when traveling|Please keep your luggage with you at all times.|Iltimos, bagajingizni har doim o'zingiz bilan olib yuring.|baggage, bags|
+=lung|/lʌŋ/|🫁
+noun|B2||o'pka|One of the two organs in the chest used for breathing|Deep breathing exercises help expand your lungs.|Chuqur nafas olish mashqlari o'pkani kengaytirishga yordam beradi.|organ|
+=lyric|/ˈlɪrɪk/|🎵
+noun|B2||qo'shiq matni, lirik she'r|Words of a song or a short poem expressing feelings|He wrote both the music and the lyrics for the song.|U qo'shiqning musiqasini ham, matnini ham yozdi.|song words, verse|
+=machinery|/məˈʃiːnəri/|⚙️
+noun|B2||mashinalar, mexanizmlar|Machines in general or the working parts of a system|Factory machinery requires regular maintenance to run safely.|Zavod uskunalari xavfsiz ishlashi uchun muntazam texnik xizmat talab qiladi.|equipment, mechanics|
+=mad|/mæd/|😠
+adjective|B2||jahli chiqqan, aqldan ozgan|Very angry or crazy, or very enthusiastic about something|My dad will be mad if we come home late.|Uyga kech qaytsak, dadamning jahli chiqadi.|angry, crazy|calm, sane
+=magic|/ˈmædʒɪk/|🪄
+noun|A2||sehr, mo'jiza|Trickery that seems impossible or mysterious charm|The magician performed amazing magic tricks on stage.|Sehrgar sahnada hayratlanarli fokuslar ko'rsatdi.|sorcery, enchantment|
+=magical|/ˈmædʒɪkl/|✨
+adjective|B2||sehrli, ajoyib|Having magical power or feeling wonderfully special|We spent a magical evening watching the sunset by the sea.|Biz dengiz bo'yida quyosh botishini tomosha qilib sehrli oqshom o'tkazdik.|enchanting, wonderful|ordinary, mundane
+=magnet|/ˈmæɡnɪt/|🧲
+noun|B2||magnit|An object that attracts iron or steel or draws people|A magnet attracts metal objects like pins and nails.|Magnit to'g'nog'ich va mix kabi metall buyumlarni tortadi.|attractor|
+=magnetic|/mæɡˈnetɪk/|🧭
+adjective|B2||magnitli, jozibali|Having magnetic power or strongly attracting people|The compass needle points toward magnetic north.|Kompas mili magnit shimolga qarab yo'naladi.|attractive, charismatic|repulsive
+=magnificent|/mæɡˈnɪfɪsnt/|🏰
+adjective|B2||muhtasham, ajoyib|Extremely grand, beautiful, or impressive|We visited a magnificent palace in the old city.|Biz eski shahardagi muhtasham saroyga tashrif buyurdik.|splendid, grand|plain, unimpressive
+=magnitude|/ˈmæɡnɪtjuːd/|🌍
+noun|B2||miqyos, kattalik, magnitudasi|The great size, scale, or importance of something|Scientists measured the magnitude of the earthquake.|Olimlar zilzila magnitudasini o'lchadilar.|scale, extent|insignificance
+=main|/meɪn/|🌟
+adjective|A2||asosiy, bosh|Most important, largest, or most used|What is the main reason for your visit today?|Bugungi tashrifingizning asosiy sababi nima?|primary, chief|minor, secondary
+=mainly|/ˈmeɪnli/|📌
+adverb|B1||asosan, ko'proq|Most importantly or for the most part|The workshop is designed mainly for beginners.|Seminar asosan yangi boshlovchilar uchun mo'ljallangan.|mostly, primarily|rarely
+=maintain|/meɪnˈteɪn/|🛠️
+verb|B2||saqlab qolmoq, texnik xizmat ko'rsatmoq|To keep something in good condition or continue a state|Regular servicing helps maintain your car's performance.|Muntazam servis mashinaning ish sifatini saqlashga yordam beradi.|preserve, sustain|neglect, abandon
+=major|/ˈmeɪdʒər/|⭐
+adjective|B1||asosiy, katta, muhim|Important, serious, or large in scale|Air pollution is a major health problem in big cities.|Havo ifloslanishi katta shaharlarda jiddiy sog'liq muammosidir.|significant, key|minor, trivial
+=majority|/məˈdʒɒrəti/|👥
+noun|B2||ko'pchilik|The greater number or part of a group|The majority of students voted for the new schedule.|Talabalarning ko'pchiligi yangi jadvalga ovoz berdi.|most, bulk|minority
+=manage|/ˈmænɪdʒ/|💼
+verb|A2||boshqarmoq, uddalamoq|To run a business or succeed in doing something difficult|She manages a team of twelve software developers.|U o'n ikki nafar dasturchidan iborat jamoani boshqaradi.|run, cope|fail, mishandle
+=management|/ˈmænɪdʒmənt/|🏢
+noun|B2||boshqaruv, rahbariyat|Controlling and organizing a business or the people leading it|Good management improves employee morale and productivity.|Yaxshi boshqaruv xodimlarning kayfiyati va unumdorligini oshiradi.|administration, leadership|mismanagement
+=manager|/ˈmænɪdʒər/|👔
+noun|A2||menejer, boshqaruvchi|A person who controls a business, team, or department|Ask the store manager if that item is in stock.|O'sha mahsulot omborda bor-yo'qligini do'kon menejeridan so'rang.|supervisor, director|employee
+=manufacturer|/ˌmænjuˈfæktʃərər/|🏭
+noun|B2||ishlab chiqaruvchi|A person or company that makes goods in large quantities|This car manufacturer produces electric vehicles.|Bu avtomobil ishlab chiqaruvchisi elektromobillar chiqaradi.|producer, maker|consumer
+=manufacturing|/ˌmænjuˈfæktʃərɪŋ/|⚙️
+noun|B2||ishlab chiqarish sanoati|Making goods using machines and labor in factories|Manufacturing employs thousands of workers in this region.|Ishlab chiqarish sanoati bu hududda minglab ishchilarni ish bilan ta'minlaydi.|production, industry|
+=manuscript|/ˈmænjuskrɪpt/|📜
+noun|B2||qo'lyozma|An author's written or typed text before publication|The museum displays an ancient handwritten manuscript.|Muzeyda qadimiy qo'lyozma namoyish etiladi.|draft, text|
+=march|/mɑːrtʃ/|🚶
+verb|B2||saf tortib yurmoq, marsh yurish|To walk steadily in step like soldiers or protesters|Thousands of citizens marched through the city center.|Minglab fuqarolar shahar markazi bo'ylab saf tortib yurishdi.|stride, parade|stroll, retreat
+noun|B2||marsh, yurish|A walk by a group with a shared purpose or military movement|Organizers planned a peaceful march for clean air.|Tashkilotchilar toza havo uchun tinch yurish rejalashtirdilar.|parade, walk|
+=margin|/ˈmɑːrdʒɪn/|📄
+noun|B2||chekka, farq, foyda marjasi|The blank edge of a page or a small amount of extra space or profit|Write your notes in the wide margin of the page.|Eslatmalaringizni sahifaning keng chetiga yozing.|edge, border|center
+=marked|/mɑːrkt/|📈
+adjective|B2||sezilarli, yaqqol|Clearly noticeable and easy to see|There was a marked improvement in her test scores.|Uning test natijalarida yaqqol yaxshilanish ko'rindi.|noticeable, distinct|slight, imperceptible
+=market|/ˈmɑːrkɪt/|🛒
+noun|A1||bozor|A place where goods are bought and sold, or demand for a product|We buy fresh fruit at the weekend market.|Biz dam olish kunlari bozordan yangi mevalar sotib olamiz.|marketplace, demand|
+verb|B2||sotuvga chiqarmoq, reklama qilmoq|To advertise and sell a product to customers|The company markets its devices to young professionals.|Kompaniya o'z qurilmalarini yosh mutaxassislarga sotadi.|promote, sell|
+=marketing|/ˈmɑːrkɪtɪŋ/|📢
+noun|B2||marketing, bozor yuritish|Activities that promote and sell products or services|Good marketing helps new brands reach more customers.|Yaxshi marketing yangi brendlarga ko'proq mijozlarga yetib borishga yordam beradi.|advertising, promotion|
+=martial|/ˈmɑːrʃl/|🥋
+adjective|B2||jangovar, harbiy|Connected with fighting, war, or martial arts|He has practiced martial arts for over eight years.|U sakkiz yildan ortiq vaqt davomida jang san'ati bilan shug'ullangan.|military, combat|civil, peaceful
+=mass|/mæs/|🏔️
+noun|B2||massa, katta to'plam, omma|A large amount or shape of matter, or ordinary people in general|A dark mass of clouds gathered over the mountains.|Tog'lar uzra qora bulutlar to'plami yig'ildi.|heap, multitude|
+adjective|B2||ommaviy, ko'p sonli|Involving or produced for large numbers of people|Mass production lowered the cost of everyday goods.|Ommaviy ishlab chiqarish kundalik mahsulotlar narxini pasaytirdi.|widespread, large-scale|individual, niche
+=massive|/ˈmæsɪv/|🏔️
+adjective|B2||ulkan, juda katta, kuchli|Very large, heavy, or severe|They built a massive bridge across the wide river.|Ular keng daryo ustidan ulkan ko'prik qurdilar.|huge, enormous|tiny, slight
+=master|/ˈmɑːstər/|🎓
+noun|B2||usta, magistr, xo'jayin|A person skilled in an art or craft, or a university degree|He became a master carpenter after years of training.|U ko'p yillik mashg'ulotlardan so'ng mohir duradgor bo'ldi.|expert, master's|amateur, novice
+verb|B2||puxta o'zlashtirmoq, boshqarmoq|To learn a skill completely so you can do it well|It takes daily practice to master a foreign language.|Chet tilini puxta o'zlashtirish uchun kundalik mashq kerak.|command, conquer|
+=matching|/ˈmætʃɪŋ/|👗
+adjective|B2||mos keladigan, bir xil rang/naqshli|Having the same color, pattern, or design as another item|She wore a hat with a matching scarf.|U shlyapasiga mos rangdagi sharf taqdi.|coordinated, identical|mismatched, clashing
+=material|/məˈtɪəriəl/|🧱
+noun|A2||material, mato, ma'lumot|Substance used to make things, or ideas and facts for writing|Wood and stone are natural building materials.|Yog'och va tosh tabiiy qurilish materiallaridir.|substance, matter|
+adjective|B2||moddiy, muhim|Physical rather than spiritual, or important to a case|They had no material evidence to support the claim.|Ularda da'voni tasdiqlovchi moddiy dalil yo'q edi.|physical, tangible|spiritual, immaterial
+=mathematical|/ˌmæθəˈmætɪkl/|➗
+adjective|B2||matematik|Connected with mathematics or exact calculation|The problem requires a simple mathematical formula.|Masala oddiy matematik formulani talab qiladi.|numeric, algebraic|
+=mature|/məˈtʃʊər/|🌳
+adjective|B2||yetuk, voyaga yetgan, pishgan|Fully grown or behaving sensibly like an adult|She gives mature advice when friends face problems.|Do'stlari muammoga duch kelganda u yetuk maslahat beradi.|adult, ripe|immature, childish
+=maximize|/ˈmæksɪmaɪz/|📈
+verb|B2||maksimal darajada oshirmoq|To increase something to the highest possible level|Good planning helps maximize time and resources.|Yaxshi rejalashtirish vaqt va resurslarni maksimal darajada oshiradi.|optimize, boost|minimize, reduce
+=mayor|/meər/|🏛️
+noun|B2||mer, shahar hokimi|The elected head of a city or town government|The mayor opened the new public library on Monday.|Mer dushanba kuni yangi jamoat kutubxonasini ochib berdi.|city leader|
+=means|/miːnz/|🛠️
+noun|B2||vosita, usul, mablag'|A method or way to achieve something, or money available|Email is a fast means of sharing documents.|Elektron pochta hujjatlarni ulashishning tezkor vositasidir.|method, way|
+>by means of||orqali, yordamida|We communicated by means of video calls.|Biz videoqo'ng'iroqlar orqali bog'landik.
+=meantime|/ˈmiːntaɪm/|⏳
+noun|B2||shu orada, bu vaqt ichida|The period of time between two events|The order ships next week; in the meantime, track it here.|Buyurtma kelasi hafta jo'natiladi; shu orada uni bu yerda kuzating.|meanwhile, interim|
+=measurement|/ˈmeʒəmənt/|📏
+noun|B2||o'lchov, o'lchash|Finding the size, length, or amount of something, or the result|Accurate measurements are essential before cutting wood.|Yog'ochni kesishdan oldin aniq o'lchovlar juda muhim.|dimension, reading|
+=meat|/miːt/|🥩
+noun|A1||go'sht|Flesh of animals or birds eaten as food|We bought fresh meat and vegetables for dinner.|Biz kechki ovqat uchun yangi go'sht va sabzavotlar sotib oldik.|flesh, protein|
+=mechanic|/məˈkænɪk/|🔧
+noun|A2||mexanik, avtoustaxona ustasi|A person whose job is repairing engines and machines|The mechanic fixed the car's brakes in an hour.|Mexanik bir soat ichida mashina tormozlarini tuzatdi.|technician, engineer|
+=mechanical|/məˈkænɪkl/|⚙️
+adjective|B2||mexanik|Worked by machinery or relating to machines|The old clock has a purely mechanical movement.|Eski soat faqat mexanik mexanizmga ega.|machined, automatic|manual, electronic
+=mechanism|/ˈmekənɪzəm/|⚙️
+noun|B2||mexanizm, usul|A system of parts working together or a way something happens|The body has a natural mechanism to cool itself.|Tanada o'zini sovutishning tabiiy mexanizmi bor.|system, process|
+=medal|/ˈmedl/|🏅
+noun|A2||medal|A metal disc given as a prize in sports or bravery|She won a silver medal in the swimming competition.|U suzish musobaqasida kumush medalni qo'lga kiritdi.|award, decoration|
+=media|/ˈmiːdiə/|📺
+noun|B1||ommaviy axborot vositalari, OAV|Television, radio, newspapers, and online news platforms|News spreads quickly through social and traditional media.|Yangiliklar ijtimoiy va an'anaviy OAV orqali tez tarqaladi.|press, broadcast|
+=medical|/ˈmedɪkl/|🏥
+adjective|A2||tibbiy|Connected with medicine and treating illness|Call for medical help if someone feels dizzy.|Kimdir boshi aylansa, tibbiy yordam chaqiring.|clinical, health|
+=medication|/ˌmedɪˈkeɪʃn/|💊
+noun|B2||dori-darmon|Medicine or drugs used to treat or prevent illness|Take your medication after eating as the doctor advised.|Shifokor tavsiya qilganidek dorini ovqatdan keyin iching.|medicine, drug|
+=medium|/ˈmiːdiəm/|🎨
+noun|B2||vosita, muhit, o'rtacha o'lcham|A way of expressing ideas or a substance through which things pass|Digital art is a popular medium for young creators.|Raqamli san'at yosh ijodkorlar uchun mashhur vositadir.|channel, means|
+=melody|/ˈmelədi/|🎶
+noun|B2||kuy, ohang|A tune or series of musical notes that are pleasant to sing or hear|Everyone hummed the catchy melody after the concert.|Konsertdan keyin hamma yoqimli kuyni xirgoyi qildi.|tune, song|
+=melt|/melt/|🧊
+verb|B2||erimoq, eritmoq|To change from solid to liquid because of heat|Snow on the mountains begins to melt in spring.|Tog'lardagi qor bahorda eriy boshlaydi.|thaw, dissolve|freeze, solidify
+=member|/ˈmembər/|👤
+noun|A1||a'zo|A person belonging to a group, club, or organization|She has been a library member for five years.|U besh yildan beri kutubxona a'zosi.|participant, fellow|
+=membership|/ˈmembəʃɪp/|🪪
+noun|B2||a'zolik|Being a member of a group or the total number of members|Gym membership includes access to the swimming pool.|Sportzal a'zoligi suzish havzasidan foydalanishni o'z ichiga oladi.|affiliation, status|
+=memorable|/ˈmemərəbl/|🌟
+adjective|B2||unutilmas, yodda qolarli|Worth remembering because it is special, exciting, or unusual|Our trip to the mountains was truly memorable.|Tog'larga sayohatimiz haqiqatan ham unutilmas bo'ldi.|unforgettable, notable|forgettable, dull
+=memorial|/məˈmɔːriəl/|🏛️
+noun|B2||yodgorlik, xotira majmuasi|A statue, building, or event honoring people who died|Visitors laid flowers at the war memorial.|Tashrif buyuruvchilar urush yodgorligiga gullar qo'ydilar.|monument, tribute|
+=mental|/ˈmentl/|🧠
+adjective|B2||aqliy, ruhiy|Connected with the mind or thinking rather than the body|Puzzles are good exercise for your mental sharpness.|Boshqotirmalar aqliy ziyraklik uchun yaxshi mashqdir.|intellectual, psychological|physical, bodily
+=mention|/ˈmenʃn/|💬
+verb|B1||eslatmoq, tilga olmoq|To speak or write about something briefly|He mentioned that he might arrive a little late.|U biroz kechroq kelishi mumkinligini tilga oldi.|refer to, note|omit, conceal
+=menu|/ˈmenjuː/|🍽️
+noun|A1||menyu|A list of food and drinks available in a restaurant|We checked the menu before ordering our meal.|Biz ovqat buyurtma qilishdan oldin menyuni ko'rib chiqdik.|food list, options|
+=merchant|/ˈmɜːtʃənt/|🤝
+noun|B2||savdogar, tijoratchi|A person who buys and sells goods, especially in trade|Silk merchants traveled along ancient trade routes.|Ipak savdogarlari qadimgi savdo yo'llari bo'ylab sayohat qilganlar.|trader, dealer|
+=mercy|/ˈmɜːsi/|🕊️
+noun|B2||shafqat, rahm-shafqat|Kindness or forgiveness shown to someone who could be punished|The judge showed mercy because it was his first offense.|Birinchi jinoyati bo'lgani uchun sudya shafqat ko'rsatdi.|compassion, clemency|cruelty, ruthlessness
+=mere|/mɪər/|🤏
+adjective|B2||shunchaki, faqatgina|Used to emphasize how small or unimportant something is|It was a mere mistake, so do not worry about it.|Bu shunchaki kichik xato edi, shuning uchun xavotir olmang.|only, sheer|major, significant
+=merely|/ˈmɪərli/|⚡
+adverb|B2||shunchaki, faqat|Only; just; nothing more than|I am merely asking a question to understand better.|Men yaxshiroq tushunish uchun shunchaki savol beryapman.|just, simply|
+=merit|/ˈmerɪt/|🏅
+noun|B2||fazilat, xizmat, qiymat|Good quality or value that deserves praise or reward|Each proposal will be judged on its own merit.|Har bir taklif o'z qiymatiga qarab baholanadi.|worth, virtue|flaw, demerit
+=message|/ˈmesɪdʒ/|✉️
+noun|A1||xabar, ma'lumot|Written or spoken news or an idea sent to someone|I left a voice message on your phone.|Men telefoningizga ovozli xabar qoldirdim.|note, communication|
+=messy|/ˈmesi/|🧹
+adjective|B2||tartibsiz, iflos|Untidy, dirty, or difficult to handle|Clean up your messy desk before starting homework.|Uy vazifasini boshlashdan oldin tartibsiz stulingizni tozalang.|untidy, cluttered|neat, tidy
+=metal|/ˈmetl/|⚙️
+noun|A2||metall|A hard, shiny substance like iron, gold, or copper|The bridge is made of steel and other metals.|Ko'prik po'lat va boshqa metallardan yasalgan.|alloy, mineral|
+=method|/ˈmeθəd/|📋
+noun|A2||usul, metod|A planned way of doing something or solving a problem|We use a modern method to teach spoken English.|Biz og'zaki ingliz tilini o'rgatishda zamonaviy usuldan foydalanamiz.|technique, approach|
+=methodology|/ˌmeθəˈdɒlədʒi/|📚
+noun|B2||metodologiya, uslubiyat|A system of methods used in a particular study or activity|The paper explains the research methodology in detail.|Maqolada tadqiqot metodologiyasi batafsil tushuntirilgan.|system, methods|
+=midst|/mɪdst/|🌲
+noun|B2||o'rtasi, markazi|The middle part of a group, place, or busy period|We found a quiet cafe in the midst of the noisy market.|Biz shovqinli bozor markazida tinch kafe topdik.|middle, center|edge, outskirts
+>in the midst of||ayni paytda, o'rtasida|She called right in the midst of our team meeting.|U jamoa yig'ilishimizning ayni qizg'in paytida qo'ng'iroq qildi.
+=mild|/maɪld/|🌤️
+adjective|B2||yumshoq, mo'tadil, yengil|Not severe, harsh, or extreme in weather, pain, or taste|We experienced mild weather throughout the autumn.|Biz kuz davomida mo'tadil ob-havoni boshdan kechirdik.|gentle, moderate|harsh, severe
+=mile|/maɪl/|🛣️
+noun|A2||milya (masofa o'lchovi)|A unit of distance equal to about 1.6 kilometers|The nearest gas station is five miles down the road.|Eng yaqin yonilg'i quyish shoxobchasi yo'l bo'ylab besh milya uzoqlikda.|distance unit|
+=military|/ˈmɪlətri/|🪖
+adjective|B2||harbiy|Connected with soldiers, armies, or armed forces|He retired after twenty years of military service.|U yigirma yillik harbiy xizmatdan keyin nafaqaga chiqdi.|armed, defense|civil, civilian
+=milk|/mɪlk/|🥛
+noun|A1||sut|White liquid produced by cows or goats used as food|Add a splash of cold milk to your tea.|Choyingizga biroz sovuq sut qo'shing.|dairy|
+=mill|/mɪl/|🏭
+noun|B2||tegirmon, zavod|A building where grain is ground into flour or goods are made|Farmers brought wheat to the old grain mill.|Fermerlar eski tegirmonga bug'doy olib kelishdi.|factory, grinder|
+=mind|/maɪnd/|🧠
+noun|A2||aql, ong, xotira|The part of a person that thinks, feels, and remembers|Keep an open mind when hearing new ideas.|Yangi g'oyalarni eshitganda ochiq fikrli bo'ling.|intellect, memory|
+>keep in mind||esda tutmoq|Keep in mind that tickets sell out quickly.|Chiptalar tez sotilib ketishini esda tuting.
+=minimal|/ˈmɪnɪml/|📉
+adjective|B2||minimal, eng kam|Very small in amount or degree, or the lowest allowed|The storm caused only minimal damage to the roof.|Bo'ron tomga faqat minimal zarar yetkazdi.|minimum, slight|maximum, extensive
+=minimize|/ˈmɪnɪmaɪz/|📉
+verb|B2||minimallashtirmoq, kamaytirmoq|To reduce something bad or unwanted to the lowest level|Wear a helmet to minimize the risk of head injury.|Bosh jarohati xavfini kamaytirish uchun dubulg'a kiying.|reduce, lessen|maximize, increase
+=minimum|/ˈmɪnɪməm/|📉
+adjective|B2||minimal, eng kam|Smallest or lowest possible or allowed|You need a minimum score of sixty to pass.|O'tish uchun kamida oltmish ball olishingiz kerak.|lowest, least|maximum, highest
+=minister|/ˈmɪnɪstər/|🏛️
+noun|B2||vazir, ruhoniy|A senior government politician in charge of a department|The minister of education announced new school grants.|Ta'lim vaziri yangi maktab grantlarini e'lon qildi.|secretary, official|
+=ministry|/ˈmɪnɪstri/|🏢
+noun|B2||vazirlik|A government department led by a minister|She works at the Ministry of Health.|U Sog'liqni saqlash vazirligida ishlaydi.|department, bureau|
+=minor|/ˈmaɪnər/|🤏
+adjective|B2||kichik, ahamiyatsizroq|Small, not serious, or less important|We made only minor changes to the final draft.|Yakuniy qoralamaga faqat kichik o'zgartirishlar kiritdik.|small, slight|major, serious
+=minority|/maɪˈnɒrəti/|👥
+noun|B2||ozchilik|The smaller number or part of a group|Only a minority of members disagreed with the plan.|A'zolarning faqat ozchiligi rejaga qo'shilmadi.|small part|majority
+=minute|/ˈmɪnɪt/|⏱️
+noun|A1||daqiqa|A period of sixty seconds or a very short time|Wait a minute while I save this file.|Men bu faylni saqlaguncha bir daqiqa kuting.|moment, instant|
+=miracle|/ˈmɪrəkl/|✨
+noun|B2||mo'jiza|A surprising, lucky event that seems impossible to explain|Surviving the fall with no broken bones was a miracle.|Suyagi sinmasdan yiqilishdan omon qolish mo'jiza edi.|wonder, marvel|
+=mirror|/ˈmɪrər/|🪞
+noun|A2||oyna, ko'zgu|A glass surface that reflects what is in front of it|She checked her hair in the bathroom mirror.|U hammom oynasida sochini tekshirdi.|looking glass|
+=miserable|/ˈmɪzrəbl/|😔
+adjective|B2||baxtsiz, juda xafa, yomon|Very unhappy, uncomfortable, or poor in quality|We felt miserable walking in the cold rain.|Sovuq yomg'ir ostida yurganda o'zimizni juda noxush his qildik.|wretched, gloomy|cheerful, joyful
+=misleading|/ˌmɪsˈliːdɪŋ/|⚠️
+adjective|B2||chalg'ituvchi, noto'g'ri tasavvur beruvchi|Giving the wrong idea or impression intentionally or not|The advertisement headline was slightly misleading.|Reklama sarlavhasi biroz chalg'ituvchi edi.|deceptive, inaccurate|clear, truthful
+=miss|/mɪs/|💔
+verb|A2||o'tkazib yubormoq, sog'inmoq|To be late for transport, not hit, or feel sad someone is away|I miss my family when I travel for work.|Ish yuzasidan safarga chiqqanimda oilamni sog'inaman.|long for, fail to catch|hit, attend
+=missile|/ˈmɪsaɪl/|🚀
+noun|B2||raketa, snaryad|A weapon or object fired through the air toward a target|Defense systems tracked the test missile radar.|Mudofaa tizimlari sinov raketasini radar orqali kuzatdi.|projectile, rocket|
+=missing|/ˈmɪsɪŋ/|❓
+adjective|B2||yo'qolgan, yetishmayotgan|Cannot be found or is not in its usual place|Someone left a missing person poster near the station.|Kimdir bekat yaqinida bedarak yo'qolgan odam e'lonini qoldirdi.|lost, absent|found, present
+=mission|/ˈmɪʃn/|🎯
+noun|B2||missiya, vazifa|An important official task or a strong personal purpose|The rescue team completed its mission safely.|Qutqaruv guruhi o'z missiyasini xavfsiz yakunladi.|task, assignment|
+=mistake|/mɪˈsteɪk/|❌
+noun|A2||xato, yanglishish|An action or judgment that is wrong or unwise|Everyone makes mistakes when learning a new skill.|Yangi ko'nikmani o'rganishda hamma xato qiladi.|error, fault|correction, accuracy
+=mix|/mɪks/|🥣
+verb|A2||aralashtirmoq|To combine two or more things together so they blend|Mix the flour, sugar, and butter in a large bowl.|Katta idishda un, shakar va sariyog'ni aralashtiring.|blend, stir|separate
+=mixed|/mɪkst/|🌈
+adjective|B2||aralash, turlicha|Made of different parts or having conflicting feelings|She had mixed feelings about moving abroad.|U chet elga ko'chish borasida aralash his-tuyg'ularda edi.|varied, combined|pure, uniform
+=mixture|/ˈmɪkstʃər/|🧪
+noun|B2||aralashma, birikma|A combination of different things or qualities|The paint is a mixture of blue and yellow.|Bo'yoq ko'k va sariq ranglarning aralashmasidir.|blend, combination|
+=mobile|/ˈməʊbaɪl/|📱
+adjective|B2||harakatchan, ko'chma|Able to move or be moved easily from place to place|Mobile clinics bring healthcare to remote villages.|Ko'chma klinikalar tibbiy yordamni olis qishloqlarga olib boradi.|portable, movable|fixed, stationary
+=mode|/məʊd/|⚙️
+noun|B2||rejim, usul, tarz|A particular way of doing something or machine setting|Switch your phone to silent mode during the meeting.|Yig'ilish paytida telefoningizni ovozsiz rejimga o'tkazing.|mode, method|
+=model|/ˈmɒdl/|📐
+noun|A1||model, namuna, maket|A small copy, design example, or person showing clothes|Architects built a small model of the new museum.|Arxitektorlar yangi muzeyning kichik maketini yasadilar.|prototype, example|
+=moderate|/ˈmɒdərət/|🌤️
+adjective|B2||mo'tadil, o'rtacha|Average in amount or intensity; not extreme|Exercise at a moderate pace for thirty minutes.|O'ttiz daqiqa davomida mo'tadil sur'atda mashq qiling.|temperate, reasonable|extreme, excessive
+=modest|/ˈmɒdɪst/|🌿
+adjective|B2||kamtarin, mo'tadil|Not large or expensive, or not boasting about achievements|They live in a modest house with a small garden.|Ular kichik bog'li kamtarin uyda yashaydilar.|humble, moderate|lavish, boastful
+=modify|/ˈmɒdɪfaɪ/|🔧
+verb|B2||o'zgartirmoq, moslashtirmoq|To change something slightly to improve or suit a purpose|We modified the schedule to fit everyone's availability.|Hamma bo'sh vaqtiga moslashish uchun jadvalni o'zgartirdik.|adjust, alter|keep unchanged
+=monitor|/ˈmɒnɪtər/|🖥️
+verb|B2||kuzatmoq, nazorat qilmoq|To watch and check something over time to see how it works|Doctors monitor his recovery after the surgery.|Shifokorlar operatsiyadan keyin uning tiklanishini kuzatadilar.|track, observe|ignore, neglect
+noun|B2||monitor, kuzatuvchi|A screen showing computer or video images, or a device|Look at the monitor to check the system status.|Tizim holatini tekshirish uchun monitorni ko'ring.|screen, display|
+=monk|/mʌŋk/|🧘
+noun|B2||rohib|A member of a religious group of men living in a monastery|The monks lived quietly in the mountain monastery.|Rohiblar tog' monastirida tinch hayot kechirishardi.|friar|
+=monopoly|/məˈnɒpəli/|🏢
+noun|B2||monopoliya|Complete control of a market or service by one group|Laws prevent one company from holding a monopoly.|Qonunlar bitta kompaniyaning monopoliyaga ega bo'lishiga yo'l qo'ymaydi.|exclusive control|competition
+=monster|/ˈmɒnstər/|👾
+noun|B2||maxluq, bahaybat narsa|An imaginary frightening creature or something huge and cruel|In the story, a monster lived under the bridge.|Hikoyada ko'prik ostida maxluq yashar edi.|creature, beast|
+=monthly|/ˈmʌnθli/|📅
+adjective|B2||oylik|Happening or published once every month|We pay our rent on a monthly basis.|Biz ijara haqini har oyda to'laymiz.|every month|daily, yearly
+adverb|B2||har oyda|Once a month|The magazine is published monthly.|Jurnal har oyda chop etiladi.|once a month|
+=monument|/ˈmɒnjumənt/|🗿
+noun|B2||yodgorlik, obida|A large statue or structure built to remember someone or an event|Tourists take photos near the historic monument.|Sayyohlar tarixiy yodgorlik yaqinida suratga tushadilar.|memorial, statue|
+=mood|/muːd/|😊
+noun|B1||kayfiyat|The way someone feels at a particular time|Listening to music always puts me in a good mood.|Musiqa tinglash meni har doim yaxshi kayfiyatga soladi.|temper, spirit|
+=moral|/ˈmɒrəl/|🧭
+adjective|B2||axloqiy, odob-axloqqa oid|Connected with right and wrong behavior and principles|Honesty is a core moral value in our family.|Halollik oilamizdagi asosiy axloqiy qadriyatdir.|ethical, virtuous|immoral, unethical
+noun|B2||axloqiy saboq, xulosa|A practical lesson about right and wrong from a story|The moral of the story is patience brings success.|Hikoyaning axloqiy xulosasi shuki, sabr muvaffaqiyat keltiradi.|lesson, message|
+=moreover|/mɔːrˈəʊvər/|➕
+adverb|B2|[formal]|bundan tashqari, yana|In addition; also used to add a stronger point|The hotel is central; moreover, breakfast is included.|Mehmonxona markazda; bundan tashqari, nonushta ham kiradi.|furthermore, besides|
+=mortgage|/ˈmɔːrɡɪdʒ/|🏡
+noun|B2||ipoteka krediti|A bank loan used to buy a house or property|They took a twenty-year mortgage on their new apartment.|Ular yangi kvartirasi uchun yigirma yillik ipoteka olishdi.|home loan|
+=mosque|/mɒsk/|🕌
+noun|B2||masjid|A building where Muslims worship and pray|Many people gathered at the mosque for Friday prayer.|Juma namozi uchun masjidda ko'plab odamlar yig'ildi.|place of worship|
+=motion|/ˈməʊʃn/|🌀
+noun|B2||harakat, siljish, taklif|Moving from one place to another or a formal proposal|The train was in motion as we stepped aboard.|Biz chiqqanimizda poyezd harakatlanayotgan edi.|movement, action|stillness, rest
+=motivate|/ˈməʊtɪveɪt/|🚀
+verb|B2||rag'batlantirmoq, turtki bermoq|To make someone want to do something and work hard|Clear goals motivate students to study consistently.|Aniq maqsadlar talabalarni izchil o'qishga rag'batlantiradi.|inspire, drive|discourage, demotivate
+=motivation|/ˌməʊtɪˈveɪʃn/|🔥
+noun|B2||motivatsiya, rag'bat|Eagerness and willingness to do something with effort|Intrinsic motivation lasts longer than short-term rewards.|Ichki motivatsiya qisqa muddatli mukofotlardan uzoqroq saqlanadi.|drive, incentive|apathy, disinterest
+=motor|/ˈməʊtər/|⚙️
+noun|B2||motor, dvigatel|A machine that supplies power or makes something move|The electric motor runs quietly inside the machine.|Elektr motori qurilma ichida sokin ishlaydi.|engine, drive|
+=mount|/maʊnt/|⛰️
+verb|B2||ko'tarilmoq, o'rnatmoq, kuchaymoq|To climb up, fix in place, or increase gradually|Costs began to mount after unexpected delays.|Kutilmagan kechikishlardan so'ng xarajatlar osha boshladi.|climb, rise, fix|descend, decrease
+=mouse|/maʊs/|🖱️
+noun|A1||sichqoncha (hayvon/kompyuter)|A small furry animal or a handheld computer device|Click the link using your computer mouse.|Kompyuter sichqonchasi yordamida havolani bosing.|pointing device, rodent|
+=mouth|/maʊθ/|👄
+noun|A1||og'iz, daryo quyilish joyi|The opening in the face or where a river meets sea or lake|Rinse your mouth with water after brushing your teeth.|Tishlaringizni yuvgandan keyin og'zingizni suv bilan chaying.|oral cavity|
+=move|/muːv/|🚶
+noun|B1||harakat, qadam, ko'chish|An action, change of place, or step in a plan|Moving to a new city was a big move for us.|Yangi shaharga ko'chish biz uchun katta qadam bo'ldi.|step, shift|
+=movement|/ˈmuːvmənt/|🌊
+noun|B1||harakat, oqim|Changing position or a group working for a shared goal|There is a growing movement to plant more trees.|Ko'proq daraxt ekish bo'yicha harakat kuchayib bormoqda.|motion, campaign|stillness
+=movie|/ˈmuːvi/|🎬
+noun|A1||film, kino|A story told with moving pictures in a cinema or on screen|We watched a comedy movie with friends last night.|Kecha kechqurun do'stlar bilan komedik film ko'rdik.|film, cinema|
+=mud|/mʌd/|🌧️
+noun|B2||loy, balchiq|Soft wet earth mixed with water|Our boots were covered in mud after the hike.|Sayrdan keyin etiklarimiz loyga botib ketdi.|mire, dirt|
+=multiple|/ˈmʌltɪpl/|🔢
+adjective|B2||ko'p sonli, bir nechta|Many in number or having several parts|The report listed multiple reasons for the delay.|Hisobotda kechikishning bir nechta sababi keltirildi.|numerous, several|single, one
+=multiply|/ˈmʌltɪplaɪ/|✖️
+verb|B2||ko'paytirmoq, ko'paymoq|To increase greatly in number or multiply numbers|Online orders multiplied during the holiday season.|Bayram mavsumida onlayn buyurtmalar ko'paydi.|increase, times|divide, decrease
+=murder|/ˈmɜːrdər/|🚨
+noun|B2||qotillik|The crime of killing someone deliberately and illegally|Police investigated the mystery surrounding the murder.|Politsiya qotillik atrofidagi sirlarni tekshirdi.|homicide, killing|
+verb|B2||qotillik qilmoq, o'ldirmoq|To kill someone unlawfully and on purpose|He was convicted of murdering a neighbor years ago.|U yillar avval qo'shnisini o'ldirganlikda aybdor deb topildi.|kill, assassinate|
