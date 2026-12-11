@@ -1,110 +1,137 @@
-name: Build APK
+name: Build StudyApp APK
 
 on:
-  workflow_dispatch:
   push:
-    branches: [main]
-    paths:
-      - ".github/workflows/build.yml"
-      - "StudyApp-v4.zip"
-      - "extra_words/**"
+    branches: [ main, master ]
+  workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - uses: actions/setup-java@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
         with:
-          distribution: temurin
-          java-version: 17
+          java-version: '17'
+          distribution: 'temurin'
 
-      - uses: gradle/actions/setup-gradle@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          gradle-version: 8.9
+          python-version: '3.11'
 
-      - name: Merge extra dictionary files into StudyApp-v4.zip
+      - name: Merge extra words, deduplicate, and increment version
         run: |
-          python3 - <<'EOF'
-          import glob, re, shutil, zipfile
-          from pathlib import Path
+          python3 - << 'EOF'
+          import glob
+          import os
+          import re
 
-          zip_path = Path("StudyApp-v4.zip")
-          if not zip_path.exists():
-              raise FileNotFoundError("StudyApp-v4.zip topilmadi!")
+          DICT_PATH = "StudyApp/app/src/main/assets/dictionary.txt"
+          EXTRA_GLOB = "extra_words/*.txt"
 
-          work_dir = Path("work_zip")
-          if work_dir.exists():
-              shutil.rmtree(work_dir)
-          work_dir.mkdir()
+          def clean(text: str) -> str:
+              return " ".join(text.strip().lower().split())
 
-          with zipfile.ZipFile(zip_path, "r") as zf:
-              zf.extractall(work_dir)
+          def meaning_sig(line: str) -> tuple[str, str]:
+              parts = line.split("|")
+              uz = clean(parts[3]) if len(parts) > 3 else ""
+              en_def = clean(parts[4]) if len(parts) > 4 else ""
+              return uz, en_def
 
-          dict_file = work_dir / "StudyApp/app/src/main/assets/dictionary.txt"
-          if not dict_file.exists():
-              alt = list(work_dir.rglob("assets/dictionary.txt"))
-              if not alt:
-                  raise FileNotFoundError("dictionary.txt topilmadi!")
-              dict_file = alt[0]
+          version_line = None
+          order = []
+          words = {}
 
-          text = dict_file.read_text(encoding="utf-8")
+          def process_lines(lines):
+              nonlocal version_line
+              current = None
+              for raw in lines:
+                  line = raw.rstrip("\r\n")
+                  if not line.strip():
+                      continue
 
-          m = re.search(r"^#version=(\d+)", text, re.M)
-          if m:
-              old_v = int(m.group(1))
-              text = re.sub(r"^#version=\d+", f"#version={old_v + 1}", text, count=1, flags=re.M)
+                  if line.startswith("#version="):
+                      if version_line is None:
+                          m = re.search(r"(\d+)", line)
+                          if m:
+                              new_ver = int(m.group(1)) + 1
+                              version_line = f"#version={new_ver}"
+                          else:
+                              version_line = line
+                      continue
 
-          extra_files = sorted(glob.glob("extra_words/*.txt"))
-          additions = []
-          for p in extra_files:
-              content = Path(p).read_text(encoding="utf-8").strip()
-              if content:
-                  additions.append(content)
+                  if line.startswith("#"):
+                      continue
 
-          if additions:
-              if not text.endswith("\n"):
-                  text += "\n"
-              text += "\n".join(additions) + "\n"
+                  if line.startswith("="):
+                      word_key = clean(line[1:].split("|", 1)[0])
+                      if not word_key:
+                          current = None
+                          continue
+                      if word_key not in words:
+                          words[word_key] = {
+                              "header": line,
+                              "meanings": [],
+                              "sigs": set(),
+                              "phrases": []
+                          }
+                          order.append(word_key)
+                      current = words[word_key]
 
-          dict_file.write_text(text, encoding="utf-8")
+                  elif line.startswith(">"):
+                      if current is not None and line not in words[current]["phrases"]:
+                          words[current]["phrases"].append(line)
 
-          out_zip = Path("StudyApp-merged.zip")
-          with zipfile.ZipFile(out_zip, "w", zipfile.ZIP_DEFLATED) as zf:
-              for file_path in work_dir.rglob("*"):
-                  if file_path.is_file():
-                      zf.write(file_path, file_path.relative_to(work_dir))
+                  else:
+                      if current is not None:
+                          entry = words[current]
+                          sig = meaning_sig(line)
+                          if sig not in entry["sigs"] and line not in entry["meanings"]:
+                              entry["sigs"].add(sig)
+                              entry["meanings"].append(line)
+
+          if os.path.exists(DICT_PATH):
+              with open(DICT_PATH, "r", encoding="utf-8") as f:
+                  process_lines(f.readlines())
+
+          for path in sorted(glob.glob(EXTRA_GLOB)):
+              with open(path, "r", encoding="utf-8") as f:
+                  process_lines(f.readlines())
+
+          if version_line is None:
+              version_line = "#version=1"
+
+          output = [version_line]
+          for w in order:
+              entry = words[w]
+              output.append(entry["header"])
+              output.extend(entry["meanings"])
+              output.extend(entry["phrases"])
+
+          os.makedirs(os.path.dirname(DICT_PATH), exist_ok=True)
+          with open(DICT_PATH, "w", encoding="utf-8") as f:
+              f.write("\n".join(output) + "\n")
+
+          print(f"Tayyor! Versiya: {version_line} | Jami noyob so'zlar: {len(order)}")
           EOF
-          unzip -oq "StudyApp-merged.zip"
 
-      - name: Build APK
+      - name: Setup Gradle wrapper and build Debug APK
+        working-directory: StudyApp
         run: |
-          if [ -d "StudyApp" ]; then
-            PROJECT_DIR="StudyApp"
-          else
-            GRADLE_FILE=$(find . -maxdepth 4 -name "build.gradle.kts" -o -name "build.gradle" | head -n 1)
-            PROJECT_DIR=$(dirname "$GRADLE_FILE")
-          fi
-
-          cd "$PROJECT_DIR"
-          if [ ! -f "gradlew" ]; then
+          if [ ! -f ./gradlew ]; then
             gradle wrapper --gradle-version 8.9 --no-daemon
           fi
-          chmod +x gradlew
+          chmod +x ./gradlew
           ./gradlew assembleDebug --no-daemon
 
-      - name: Upload APK artifact
-        run: |
-          APK_PATH=$(find . -path "*/outputs/apk/debug/*.apk" -type f | head -n 1)
-          if [ -z "$APK_PATH" ]; then
-            echo "APK topilmadi!"
-            exit 1
-          fi
-          echo "APK_PATH=$APK_PATH" >> "$GITHUB_ENV"
-
-      - uses: actions/upload-artifact@v4
+      - name: Upload Debug APK
+        uses: actions/upload-artifact@v4
         with:
-          name: app-debug
-          path: ${{ env.APK_PATH }}
+          name: StudyApp-debug-apk
+          path: StudyApp/app/build/outputs/apk/debug/app-debug.apk
           
