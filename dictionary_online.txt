@@ -219,7 +219,7 @@ adjective|C1||issiq/achchiq, qizg'in/dolzarb|High in temperature, spicy/pungent 
 adjective|A1||sovuq, loqayd/rasmiy, befarq/loqayd|Having a low temperature|The water is cold.|Suv sovuq.|chilly, freezing, icy, frosty, aloof, frigid, unfeeling|hot, warm, boiling, friendly, warm-hearted, affectionate, cordial
 noun|A1||shamollash, sovuq havo|A common illness affecting the nose and throat|I stayed in bed because I had a bad cold.|Qattiq shamollaganim uchun yotoqda yotdim.|flu, chill, coldness, common cold|heat, warmth
 >in cold blood||shafqatsizlarcha, sovuqqonlik bilan|The crime was committed in cold blood.|Jinoyat sovuqqonlik bilan sodir etilgan.
-=come|/kʌm/|🚶‍♂️
+=come|/kʌm/|/kʌm/
 verb|A1||kelmoq, yetib kelmoq, bo'lib chiqmoq|To move towards the speaker|Come here, please.|Bu yerga keling, iltimos.|arrive, approach, get, turn out|go, leave, depart
 >come true||amalga oshmoq, ro'yobga chiqmoq|I hope all your dreams come true.|Barcha orzularingiz ro'yobga chiqishiga umid qilaman.
 =eat|/iːt/|🍴
@@ -339,7 +339,7 @@ noun|A2|💡|foydalanish, qo'llash, ishlatish, foyda, ma'no|The act of using som
 =find|/faɪnd/|🔍
 verb|A1||topmoq, kashf etmoq, aniqlamoq, bilib olmoq, hisoblamoq, aniqlamoq/hisoblamoq, qaror chiqarmoq|To discover something you were looking for|I can't find my keys.|Men kalitlarimni topa olmayapman.|discover, locate, realize, uncover, deem, consider, rule|lose, miss, misplace, overlook
 >find out||aniqlamoq, bilib olmoq|Let's find out what time the train leaves.|Poyezd soat nechada jo'nashini bilib olaylik.
-=change|/tʃeɪndʒ/|🔄
+=change|/tʃeɪndʒ/|/tʃeɪndʒ/
 verb|A2||o'zgartirmoq, o'zgarmoq, almashtirmoq|To make or become different|People change over time.|Odamlar vaqt o'tishi bilan o'zgaradi.|alter, modify, exchange, vary, switch|remain, keep, preserve, maintain, stay
 noun|A2||o'zgarish, qaytim, mayda pul (qaytim)|A difference or modification; money returned after payment|Small daily changes lead to big results.|Kundalik kichik o'zgarishlar katta natijalarga olib keladi.|shift, modification, alteration, transition, small change, transformation|constancy, permanence
 >for a change||o'zgarish uchun, xilma-xillik uchun|Let's eat at a restaurant tonight for a change.|O'zgarish uchun bugun kechqurun restoranda ovqatlanaylik.
@@ -388,7 +388,7 @@ verb|B2||tahlil qilmoq, o'rganmoq|To study something in detail|Scientists analyz
 noun|B2||dalil, isbot, guvohlik, ma'lumot, alomat|Facts that show something is true|There is no evidence for this theory.|Bu nazariyaning dalili yo'q.|proof, confirmation, testimony, indication, data, grounds|refutation, contradiction, guess, conjecture, guesswork, rumor
 =environment|/ɪnˈvaɪ.rən.mənt/|🌿
 noun|B1||atrof-muhit, muhit, sharoit, sharoit/muhit|The natural world around us|We must protect the environment.|Biz atrof-muhitni asrashimiz kerak.|surroundings, ecology, setting, habitat, atmosphere, ecosystem, milieu|
-=benefit|/ˈben.ɪ.fɪt/|🎁
+=benefit|/ˈben.ɪ.fɪt/|/ˈben.ɪ.fɪt/
 noun|B2||foyda, naf, imtiyoz, manfaat, nafaqa|An advantage or good effect|Exercise has many health benefits.|Mashq qilishning sog'liq uchun foydasi ko'p.|advantage, gain, good, perk|harm, disadvantage, drawback
 verb|A2||foyda keltirmoq, foydalanmoq, foyda ko'rmoq, foyda olmoq|To receive help or gain an advantage from something|Many students benefit from online practice tests.|Ko'plab talabalar onlayn mashq testlaridan foyda ko'radi.|profit, gain from, gain, thrive, help, profit from|harm, suffer, hurt, lose
 =challenge|/ˈtʃæl.ɪndʒ/|🧗
@@ -402,7 +402,7 @@ noun|B2||iqtisodiyot, tejash|The system of money, trade and industry|The economy
 noun|B1||ta'lim, maorif, tarbiya, o'qish sohasi|The process of teaching and learning|Education is the key to success.|Ta'lim – muvaffaqiyat kaliti.|schooling, instruction, learning, upbringing, pedagogy|ignorance, miseducation
 =achieve|/əˈtʃiːv/|🏅
 verb|B2||erishmoq, qo'lga kiritmoq, muvaffaq bo'lmoq, muvaffaqiyat qozonmoq, uddalamoq|To succeed in reaching a goal|She achieved her dream.|U orzusiga erishdi.|accomplish, attain, realize, reach|fail, fall short, forfeit
-=significant|/sɪɡˈnɪf.ɪ.kənt/|⭐
+=significant|/sɪɡˈnɪf.ɪ.kənt/|/sɪɡˈnɪf.ɪ.kənt/
 adjective|B2||muhim, sezilarli, ahamiyatli|Important or large enough to notice|There was a significant change.|Sezilarli o'zgarish yuz berdi.|considerable, important, meaningful, notable, substantial|insignificant, minor, trivial, negligible
 adjective|C1||muhim/ahamiyatli, salmoqli/ma'noli|Important/consequential, large/notable enough to matter, or conveying meaning|Adding two concrete examples made a significant difference to clarity.|Ikkita aniq misol qo'shish aniqlikka salmoqli farq kiritdi.|important, consequential, notable, substantial, meaningful|insignificant, trivial, minor, negligible, petty
 =require|/rɪˈkwaɪər/|🔑
@@ -422,7 +422,7 @@ verb|/RꞮˈSꞫːTƩ/|🔍|tadqiq qilmoq/o'rganmoq|To investigate/study a subje
 noun|B2||jamiyat, uyushma, uyushma/jamoa|People living together in a community|Society is changing quickly.|Jamiyat tez o'zgarmoqda.|community, public, civilization, association, populace, club|individual, isolation
 =technology|/tekˈnɒl.ə.dʒi/|💻
 noun|B1||texnologiya, texnika|Scientific knowledge used in practice|Technology makes life easier.|Texnologiya hayotni yengillashtiradi.|engineering, tech, machinery, innovation, electronics|
-=influence|/ˈɪn.flu.əns/|🌊
+=influence|/ˈɪn.flu.əns/|/ˈɪn.flu.əns/
 noun|B2||ta'sir, nufuz|The power to change someone or something|Parents have a strong influence on children.|Ota-onalar bolalarga kuchli ta'sir qiladi.|effect, impact, sway, leverage, authority|powerlessness, irrelevance
 verb|A2||ta'sir ko'rsatmoq, yo'naltirmoq|To affect or change someone's ideas, choices, or behavior|Family habits often influence how people eat and rest.|Oilaviy odatlar odamlarning qanday ovqatlanishi va dam olishiga ko'pincha ta'sir qiladi.|affect, shape, sway|
 verb|B2||ta'sir qilmoq, o'zgartirmoq|To affect or change how someone acts or decides|Advertising can strongly influence what people buy.|Reklama odamlar nima sotib olishiga kuchli ta'sir qilishi mumkin.|affect, shape|
@@ -433,14 +433,14 @@ verb|B1||yaxshilamoq, takomillashtirmoq, yaxshilanmoq, rivojlantirmoq, yaxshilam
 verb|B1||qo'llab-quvvatlamoq, yordam bermoq, tasdiqlamoq|To help or encourage someone|My family supports me.|Oilam meni qo'llab-quvvatlaydi.|back, assist, encourage, uphold|oppose, undermine, neglect
 noun|A2|🛡️|qo'llab-quvvatlash, yordam, tayanch, qo'llab-quvvatlash/tayanch|Help, encouragement, or physical holding up|Peer support makes daily language practice much more enjoyable.|Tengdoshlar qo'llab-quvvatlashi kundalik til mashqini ancha maroqli qiladi.|backing, assistance, encouragement, prop, aid, sustenance, corroboration|opposition, abandonment, hindrance, undermining, neglect
 verb|C1||qo'llab-quvvatlamoq/mustahkamlamoq, ta'minlamoq/boqmoq|To back/encourage/help, hold weight/structure up, or substantiate claim with evidence|Support every main claim with at least one clear, realistic example.|Har bir asosiy da'voni kamida bitta aniq va real misol bilan qo'llab-quvvatlang.|back, endorse, uphold, bolster, sustain, corroborate, aid|oppose, undermine, weaken, contradict, abandon, neglect
-=consider|/kənˈsɪd.ər/|🤔
+=consider|/kənˈsɪd.ər/|/kənˈsɪd.ər/
 verb|B2||ko'rib chiqmoq, hisoblamoq, o'ylab ko'rmoq, hisobga olmoq, deb hisoblamoq, e'tiborga olmoq|To think carefully about something|Please consider my offer.|Iltimos, taklifimni ko'rib chiqing.|think about, contemplate, regard, ponder, weigh, deem, factor in|ignore, overlook, dismiss, disregard
 =determine|/dɪˈtɜː.mɪn/|🧭
 verb|C1||aniqlamoq, belgilamoq, hal qilmoq, qat'iy qaror qilmoq|To find out or decide exactly|Tests will determine the cause.|Sinovlar sababni aniqlaydi.|decide, establish, govern, ascertain|
-=approach|/əˈprəʊtʃ/|🧭
+=approach|/əˈprəʊtʃ/|/əˈprəʊtʃ/
 noun|B2|💡|yondashuv, usul, yaqinlashish, yo'l|A way of dealing with something|We need a new approach.|Bizga yangi yondashuv kerak.|method, strategy, way, advance|
 verb|B1||yaqinlashmoq, yondashmoq, murojaat qilmoq|To come near in space or time; or deal with a task/problem|Approach difficult texts calmly by reading main ideas first.|Avval asosiy g'oyalarni o'qib, murakkab matnlarga xotirjam yondashing.|come near, near, tackle, address, advance, draw near|retreat, withdraw, avoid, leave, depart, evade
-=available|/əˈveɪ.lə.bəl/|✅
+=available|/əˈveɪ.lə.bəl/|/əˈveɪ.lə.bəl/
 adjective|B1||mavjud, topiladigan, bo'sh, foydalanish mumkin bo'lgan, foydalanish mumkin|Able to be used or obtained|Tickets are available online.|Chiptalar onlayn mavjud.|accessible, free, obtainable, ready|unavailable, busy, taken
 =strategy|/ˈstræt.ə.dʒi/|♟️
 noun|B2||strategiya, reja, usul|A plan to achieve a goal|The company has a clear strategy.|Kompaniyada aniq strategiya bor.|plan, approach, tactic, method, policy|
