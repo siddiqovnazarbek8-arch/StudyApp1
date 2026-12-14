@@ -1,0 +1,128 @@
+=cache out||
+phrasal verb|C1|[separable]|kesh yoki vaqtinchalik xotirani tozalab chiqarmoq|To clear or flush cached data or temporary memory from a system|We cached out old session files before running the update.|Yangilashni ishga tushirishdan oldin eski sessiya fayllarini keshdan tozaladik.|clear cache, flush out|
+=cage in||
+phrasal verb|B2|[separable]|qafasga solib qamab qo'ymoq yoki harakatni cheklamoq|To shut an animal in a cage, or enclose tightly so movement is limited|The balcony was caged in with light mesh for safety.|Xavfsizlik uchun balkon yengil to'r bilan o'rab qo'yildi.|pen in, enclose|free, release
+=calculate out||
+phrasal verb|B2|[separable]|hisob-kitob qilib aniq qiymatini chiqarmoq|To work out a number, cost, or measure using math|Have you calculated out the total cost per person yet?|Har bir kishi uchun umumiy xarajatlarni hali hisoblab chiqdingizmi?|work out, figure out|
+=call after||
+phrasal verb|B2|[separable]|kimningdir ismi bilan nomlamoq ("call sb/sth after")|To give someone or something the same name as another person/place|They called the new reading room after a local author.|Yangi o'qish zaliga mahalliy yozuvchi nomini berishdi.|name after|
+=call away||
+phrasal verb|B2|[separable]|boshqa joyga chaqirib olib ketmoq (shoshilinch ish yoki voqea)|To ask or require someone to leave what they are doing and go elsewhere|A sudden delivery called him away from the desk mid-afternoon.|Tushdan keyin kutilmagan yetkazib berish uni ish stolida qoldirib chaqirib oldi.|summon away, draw away|
+=call down||
+phrasal verb|C1|[separable]|tanqid yoki norozilik yog'dirmoq, yoki yordam/rahmat so'ramoq|To attract criticism or disapproval, or call someone down from above|The abrupt schedule change called down complaints from several teams.|Jadvalning keskin o'zgarishi bir nechta jamoalarning noroziligini keltirib chiqardi.|draw down, bring down|
+=call forth||
+phrasal verb|C1|[separable]|javob, his-tuyg'u yoki harakatni yuzaga keltirmoq|To cause a reaction, effort, or strong feeling to appear|The community drive called forth generous support from neighbors.|Mahalla tashabbusi qo'shnilardan saxovatli yordamni yuzaga keltirdi.|evoke, elicit|
+=call in on||
+phrasal verb|B2|[inseparable]|yo'l-yo'lakay kimnikigadir yoki biror joyga qisqa kirib o'tmoq|To pay a brief visit to someone or a place on your way somewhere|I'll call in on the print shop on my way back from the bank.|Bankdan qaytayotib bosmaxonaga ham qisqa kirib o'taman.|drop in on, stop by|
+=call out for||
+phrasal verb|C1|[inseparable]|ochiqchasiga talab qilmoq yoki chora ko'rishga chaqirmoq|To publicly demand a change, action, or explanation|Residents called out for safer crossings near the school.|Aholi maktab yaqinida xavfsizroq o'tish joylarini talab qilib chiqdi.|call for, demand|
+=can out||
+phrasal verb|C1|[separable, informal]|ortiqcha tafsilot yoki qismlarni qisqartirib olib tashlamoq|To cut out unnecessary material, scenes, or extras|We canned out the longest slide before the final run-through.|Yakuniy mashqdan oldin eng uzun slayd-ni olib tashladik.|cut out, trim|
+=cancel out||
+phrasal verb|B2|[separable]|bir-birining ta'sirini yo'qqa chiqarmoq yoki tenglashtirib bekor qilmoq|To have an opposite effect that removes or balances another effect|The extra fee canceled out the small discount we got.|Qo'shimcha to'lov olgan kichik chegirmamizni yo'qqa chiqardi.|offset, neutralize|reinforce
+=cap off||
+phrasal verb|B2|[separable]|tadbir yoki ishni muvaffaqiyatli va chiroyli yakunlamoq|To finish or crown an event or period in a fitting way|We capped off the week with a short team lunch.|Haftani qisqa jamoaviy tushlik bilan chiroyli yakunladik.|round off, top off|kick off
+=cap out||
+phrasal verb|C1||eng yuqori chegaraga yetib to'xtamoq (son, sig'im, narx)|To reach a maximum limit and stop increasing further|Registrations capped out at sixty participants this month.|Bu oyda ro'yxatdan o'tishlar oltmishta ishtirokchida to'xtadi.|max out, hit a ceiling|
+=care about||
+phrasal verb|A2|[inseparable]|ga ahamiyat bermoq, g'amxo'rlik qilmoq yoki qiziqmoq|To feel that someone or something is important and worth caring for|She genuinely cares about keeping the workspace calm and tidy.|U ish joyini tinch va ozoda saqlashga chin dildan ahamiyat beradi.|mind, value|be indifferent to
+=carve up||
+phrasal verb|C1|[separable]|qismlarga bo'lib taqsimlamoq yoki o'yib/kesib bo'laklamoq|To divide something into shares or parts, often among groups|They carved up the large district into four smaller zones.|Ular katta tumanni to'rtta kichikroq zonaga bo'lib taqsimlashdi.|divide up, partition|
+=cast about||
+phrasal verb|C1|[inseparable]|g'oya, so'z yoki yechim qidirib atrofga/xayolga qaramoq|To search around in your mind or surroundings for an idea or answer|He cast about for a clearer example to explain the rule.|Qoidani tushuntirish uchun u aniqroq misol qidirib o'yladi.|cast around, search|
+=cast around||
+phrasal verb|C1||variant yoki dalil qidirib izlanmoq ("cast around for")|To look around actively for ideas, support, or alternatives|We're casting around for a quieter room for the afternoon session.|Tushdan keyingi sessiya uchun tinchroq xona qidiryapmiz.|cast about, shop around|
+=cast aside||
+phrasal verb|C1|[separable]|keraksiz deb chetga surib tashlamoq (odam, g'oya, odat)|To reject or get rid of someone or something no longer wanted|Old assumptions were cast aside once the new data came in.|Yangi ma'lumotlar kelishi bilan eski taxminlar chetga surildi.|discard, set aside|retain, embrace
+=cast away||
+phrasal verb|C1|[separable]|tashlab ketmoq yoki kemasi halokatga uchrab qolmoq|To abandon someone/something, or leave stranded after a shipwreck|They were cast away on a rocky island after the storm.|Bo'rondan keyin ular qoyali orolda qolib ketishdi.|maroon, abandon|rescue
+=cast back||
+phrasal verb|C1||xotiralarni o'tmishga qaytarmoq ("cast one's mind back")|To think back to an earlier time or event|Casting my mind back to last autumn, the trail was much muddier.|O'tgan kuzni eslasam, so'qmoq ancha loy edi.|think back, look back|
+=cast down||
+phrasal verb|C1|[separable, usually passive]|ruhi tushmoq, g'amgin bo'lmoq|To make someone feel sad or discouraged|Don't feel cast down if the first draft needs heavy editing.|Birinchi qoralama jiddiy tahrir talab qilsa ham tushkunlikka tushmang.|deject, dishearten|cheer up, hearten
+=cast off||
+phrasal verb|C1||qayiq arqonini yechib suzib ketmoq yoki eski narsadan qutulmoq|To untie ropes and leave a dock, or get rid of something old|We cast off from the pier just as the sun came up.|Quyosh chiqishi bilanoq prichaldan arqonni yechib suzib ketdik.|push off, cast aside|tie up, moor
+=cast out||
+phrasal verb|C1|[separable]|haydab chiqarmoq yoki guruhdan chiqarib yubormoq|To drive out or reject someone or something unwanted|Negative habits are easier to replace than simply cast out.|Yomon odatlarni shunchaki haydashdan ko'ra o'rnini bosish osonroq.|expel, banish|welcome, accept
+=cast up||
+phrasal verb|C1|[separable]|to'lqin qirg'oqqa chiqarib tashlamoq yoki hisoblab ko'rmoq|To bring onto shore by waves, or add up numbers|Waves cast up smooth shells along the wet sand.|To'lqinlar nam qum bo'ylab silliq chig'anoqlarni qirg'oqqa chiqardi.|wash up, add up|
+=catch onto||
+phrasal verb|C1|[inseparable]|yashirin ma'no, reja yoki usulni tezda tushunib olmoq|To quickly understand how something works or realize a hidden plan|New hires usually catch onto the workflow within a week.|Yangi xodimlar odatda bir hafta ichida ish jarayonini tushunib oladi.|catch on to, grasp|
+=cater for||
+phrasal verb|B2|[inseparable]|ehtiyoj, did yoki tadbir uchun zarur narsalarni ta'minlamoq|To provide food, services, or facilities needed for a group or event|The venue caters for both small workshops and full-day seminars.|Maydoncha kichik seminarlar uchun ham, kun bo'yi o'tadigan sessiyalar uchun ham xizmat qiladi.|cater to, provide for|
+=caution against||
+phrasal verb|B2|[inseparable]|xavf yoki xatodan ehtiyot bo'lish haqida ogohlantirmoq|To warn someone about a possible risk, mistake, or danger|The guide cautions against starting steep trails late in the day.|Qo'llanma kun oxirida tik so'qmoqlarni boshlashdan ogohlantiradi.|warn against, advise against|
+=center around||
+phrasal verb|B2|[inseparable]|asosiy mavzusi yoki markazi ...atrofida aylanmoq ("center around/on")|To have something as its main focus, theme, or central point|This week's workshop centers around clear written communication.|Bu haftadagi seminar aniq yozma muloqot atrofida markazlashgan.|revolve around, focus on|
+=center on||
+phrasal verb|B2|[inseparable]|diqqat yoki asosiy e'tiborni muayyan masalaga qaratmoq|To focus attention, discussion, or effort on a particular subject|Our review centered on ways to shorten onboarding time.|Ko'rib chiqishimiz yangi xodimlarni moslashtirish vaqtini qisqartirishga qaratildi.|focus on, center around|
+=chain up||
+phrasal verb|B1|[separable]|zanjir bilan bog'lab qo'ymoq (velosiped, darvoza)|To fasten or secure something with a chain so it cannot be stolen/moved|Always chain up your bike securely when leaving it outside.|Velosipedni tashqarida qoldirganda uni doim zanjir bilan mahkam bog'lang.|lock up, secure|unchain
+=chalk out||
+phrasal verb|C1|[separable]|dastlabki reja yoki chizmani chizib/belgilab olmoq|To outline a plan, schedule, or rough design before detailing it|We chalked out a rough timeline on the whiteboard.|Doskaga taxminiy vaqt jadvalini chizib belgilab oldik.|sketch out, map out|
+=change around||
+phrasal verb|B1|[separable]|joylashuv yoki tartibni o'zgartirib boshqacha qo'ymoq|To move things or arrangements into different positions|Let's change around the seating for a more open discussion.|Ochiqroq muhokama uchun o'tirish tartibini o'zgartirib ko'raylik.|rearrange, swap around|
+=change back||
+phrasal verb|A2||avvalgi holatiga yoki ko'rinishiga qaytmoq / qaytarmoq|To return to an earlier state, appearance, or setting|After the shoot, we changed back into casual clothes.|Syomkadan keyin yana kundalik kiyimlarimizga qaytdik.|revert, switch back|
+=change down||
+phrasal verb|B2||mashinada pastroq uzatmaga o'tkazmoq|To shift a vehicle to a lower gear for more power or control|Change down a gear before going down the steep hill.|Tik qiyalikdan tushishdan oldin pastroq uzatmaga o'tkazing.|shift down|change up, shift up
+=change into||
+phrasal verb|A2|[separable]|boshqa kiyimga almashtirmoq yoki boshqa narsaga aylanmoq|To put on different clothes, or transform into something else|I'll change into comfortable shoes before our walk.|Sayrimizdan oldin qulay poyabzalga almashtirib olaman.|get into, transform into|
+=change out of||
+phrasal verb|A2|[inseparable]|kiyimni yechib boshqa kiyimga o'tmoq|To take off clothes you are wearing and put on different ones|Let me change out of this damp jacket first.|Avval bu nam kurtkani yechib olay.|take off, get out of|
+=change over||
+phrasal verb|B2||bir tizim, usul yoki holatdan boshqasiga o'tmoq|To switch from one system, method, or routine to another|The office changed over to paperless billing last quarter.|O'tgan chorakda ofis qog'ozsiz hisob-kitob tizimiga o'tdi.|switch over, transition|
+=change up||
+phrasal verb|B2||mashinada yuqoriroq uzatmaga o'tkazmoq yoki tartibni yangilamoq|To shift a vehicle to a higher gear, or vary a routine|Change up once you reach steady speed on the flat road.|Tekis yo'lda bir maromdagi tezlikka chiqqach yuqori uzatmaga o'tkazing.|shift up, vary|change down, shift down
+=charge back||
+phrasal verb|C1|[separable]|to'lovni qaytarib undirmoq (bank/karta operatsiyasida)|To demand or process a charge reversal on a card transaction|The customer requested a charge back after the duplicate billing.|Ikki marta hisoblangan to'lovdan keyin mijoz mablag'ni qaytarishni so'radi.|reverse a charge|
+=charge off||
+phrasal verb|C1|[separable]|xarajat yoki yo'qotishni hisobdan o'chirib tashlamoq|To treat an expense or bad debt as a loss on financial records|Small damaged items were charged off at the end of the month.|Oy oxirida kichik shikastlangan buyumlar zarar sifatida hisobdan chiqarildi.|write off|
+=check along||
+phrasal verb|B1||yo'l-yo'lakay yoki qator bo'ylab tekshirib chiqmoq|To check items or stations in order as you go along|Let's check along the shelf to see if any folders are missing.|Biror papka tushib qolmaganini ko'rish uchun tokcha bo'ylab tekshirib chiqaylik.|check through|
+=check around||
+phrasal verb|B1||bir nechta joy yoki manbadan surishtirib tekshirmoq|To ask around or look in different places to find information|I'll check around with a few colleagues to confirm the room number.|Xona raqamini tasdiqlash uchun bir nechta hamkasblardan surishtirib ko'raman.|ask around, shop around|
+=check in on||
+phrasal verb|B1|[inseparable]|qisqa xabar yoki tashrif bilan hol-ahvol so'rab qo'ymoq|To contact or visit someone briefly to see how they are doing|I'll check in on you later this afternoon to see how the setup went.|Sozlash ishlari qanday o'tganini bilish uchun bugun tushdan keyin xabar olaman.|check on, look in on|
+=check out of||
+phrasal verb|A2|[inseparable]|mehmonxona, xona yoki dasturdan rasman chiqib ketmoq|To leave a hotel, hospital, or facility after settling your bill/check-out|We checked out of the hotel right after breakfast.|Nonushtadan darhol keyin mehmonxonadan chiqib ketdik.|check out, vacate|check into
+=cheer up||
+phrasal verb|B1|[separable]|boshqa odamning kayfiyatini ko'tarib xursand qilmoq|To make someone feel happier or more hopeful|A quick call from a friend cheered her up right away.|Do'stining qisqa qo'ng'irog'i uning kayfiyatini darhol ko'tardi.|brighten up, lift spirits|get down, bum out
+=chew out||
+phrasal verb|C1|[informal, separable, chiefly US]|qattiq koyimoq, dakki bermoq|To scold or criticize someone angrily and strongly|He chewed himself out for missing the earlier train.|Ertagi poyezdga ulgurmagani uchun u o'zini qattiq koyidi.|tell off, dress down|praise
+=chew up||
+phrasal verb|B2|[separable]|yaxshilab chaynab maydalamoq yoki tezda yeb/sarflab tugatmoq|To chew food thoroughly, or wear/use something up quickly|Chew up your food slowly before swallowing.|Yutishdan oldin ovqatni sekin va yaxshilab chaynang.|masticate, wear out|
+=chime in with||
+phrasal verb|C1|[inseparable]|boshqa ovoz yoki fikrga qo'shilib ohangdosh bo'lmoq|To agree with or match another sound, comment, or idea|Her calm suggestion chimed in with what everyone else was thinking.|Uning bosiq taklifi boshqalar o'ylab turgan fikrga hamohang chiqdi.|align with, echo|clash with
+=choke off||
+phrasal verb|C1|[separable]|havo, oqim yoki rivojlanishni bo'g'ib to'xtatmoq|To stop air, liquid, or progress by blocking or restricting it|Heavy weeds choked off water flow in the narrow ditch.|Qalin begona o'tlar tor ariqdagi suv oqimini to'sib qo'ydi.|cut off, strangle|clear, open up
+=chop up||
+phrasal verb|B2|[separable]|qismlarga bo'lib kesmoq (matn, vaqt yoki buyum)|To divide something into smaller pieces or short parts|Don't chop up the afternoon into too many tiny meetings.|Tushdan keyingi vaqtni juda ko'p mayda uchrashuvlarga bo'lib yubormang.|break up, slice up|
+=chug along||
+phrasal verb|B2||bir maromda past ovoz bilan harakatlanib bormoq (dvigatel, poyezd, ish)|To move steadily and slowly with a rhythmic sound, or progress slowly|The old boat chugged along the calm canal at dusk.|Shomda eski qayiq tinch kanal bo'ylab bir maromda suzib borardi.|plug along, trundle|
+=churn out||
+phrasal verb|C1|[separable]|ko'p miqdorda va tez-tez ishlab chiqarmoq yoki yozmoq|To produce large amounts of something quickly, often without deep care|The printer churned out dozens of copies in a few minutes.|Printer bir necha daqiqada o'nlab nusxalarni chop etib chiqardi.|crank out, turn out|
+=circle back||
+phrasal verb|B2||keyinroq yana o'sha mavzu yoki joyga qaytib kelmoq|To return to a topic, task, or place later in a conversation or trip|Let's circle back to that budget point once we review the timeline.|Jadvalni ko'rib chiqqach, yana o'sha byudjet masalasiga qaytaylik.|come back to, revisit|
+=circle around||
+phrasal verb|B2||aylana bo'ylab harakatlanmoq yoki aylanib yurmoq|To move in a circle around something, or circulate among people|Birds circled around the open field in the afternoon breeze.|Tushdan keyingi shabada paytida qushlar ochiq maydon uzra aylandi.|orbit, circle|
+=clam up on||
+phrasal verb|C1|[informal, inseparable]|kimningdir oldida birdan gapirmay qo'ymoq|To suddenly stop talking or refuse to share details with someone|She clammed up on us when we asked about the surprise plan.|Kutilmagan reja haqida so'raganimizda u bizga birdan lom-mim demay qo'ydi.|shut up with|open up to
+=clamp down on||
+phrasal verb|B2|[inseparable]|qoidabuzarlik yoki muammoga qarshi qat'iy choralar ko'rmoq|To take firm, strict action to stop an unwanted practice or rule breach|The team clamped down on late submissions before the final review.|Yakuniy ko'rib chiqishdan oldin jamoa kech topshirishlarga qarshi qat'iy chora ko'rdi.|crack down on, curb|
+=clean up on||
+phrasal verb|C1|[informal, inseparable]|o'yin, savdo yoki bahsda katta yutuq/foyda olmoq|To win a lot of money or do very well in a game, sale, or contest|Local vendors cleaned up on cold drinks during the heat wave.|Issiq kunlarda mahalliy sotuvchilar salqin ichimliklardan yaxshi foyda ko'rdi.|make a killing on|
+=clear out of||
+phrasal verb|B2|[informal, inseparable]|biror joydan tezda chiqib ketmoq|To leave a place quickly or all at once|Let's clear out of the hall before the next group arrives.|Keyingi guruh kelmasdan zaldan chiqib ketaylik.|clear out, head out of|
+=clear through||
+phrasal verb|B2||bojxona, tekshiruv yoki navbatdan o'tib yakunlanmoq|To pass through customs, security, or approval successfully|The shipment cleared through customs by noon.|Yuk tushgacha bojxona rasmiylashtiruvidan o'tdi.|clear, pass through|
+=cleave to||
+phrasal verb|C1|[formal, inseparable]|e'tiqod, tamoyil yoki yaqin insonga qat'iy sodiq qolmoq|To stick firmly to a belief, principle, or loyal attachment|She cleaved to simple, practical routines even during busy seasons.|Tig'iz fasllarda ham u sodda va amaliy odatlarga sodiq qoldi.|adhere to, stick to|abandon
+=clinch down||
+phrasal verb|C1|[separable]|kelishuv yoki qarorni qat'iy mustahkamlab qo'ymoq|To settle or secure a deal, plan, or decision firmly|We clinched down the venue booking before Friday afternoon.|Juma tushdan keyindan oldin zal bronini qat'iy kelishib oldik.|lock in, nail down|
+=close down on||
+phrasal verb|C1|[inseparable]|harakatlanish erkinligini toraytirmoq yoki atrofni qurshab olmoq|To restrict freedom/options, or close in around something|Tighter rules closed down on informal shortcuts.|Qattiqroq qoidalar norasmiy qisqa yo'llarni cheklab qo'ydi.|crack down on, close in on|
+=close out on||
+phrasal verb|C1|[inseparable]|bitim yoki davrni muayyan shart/natija bilan yopmoq|To end a period, deal, or position at a particular level|We closed out on a high note after finishing all tests.|Barcha sinovlarni tugatgach, haftani yaxshi natija bilan yakunladik.|wrap up at|
+=cloud up||
+phrasal verb|B1||bulut bilan qoplanmoq yoki ko'zoynak/oyna xiralashmoq|To become cloudy (of sky), or become misty/foggy (of glass/eyes)|My glasses clouded up when I walked into the warm kitchen.|Issiq oshxonaga kirganimda ko'zoynagim xiralashib ketdi.|fog up, mist over|clear up
