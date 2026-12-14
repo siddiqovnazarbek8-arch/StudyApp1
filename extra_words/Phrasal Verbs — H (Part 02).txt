@@ -1,0 +1,88 @@
+=have out||
+phrasal verb|B2|[separable]|kelishmovchilikni ochiq gaplashib oxirigacha hal qilmoq|To discuss a problem or disagreement openly so it is settled|It's better to have it out calmly than let tension build up.|Zo'riqish kuchayishiga yo'l qo'ygandan ko'ra bosiqlik bilan ochiq gaplashib olgan ma'qul.|clear the air, talk through|
+=have over||
+phrasal verb|A2|[separable]|do'stlar yoki mehmonlarni uyga mehmonga chaqirmoq|To invite friends, family, or guests to visit your home|We're having neighbors over for dinner on Saturday night.|Shanba kechqurun kechki ovqatga qo'shnilarni chaqiryapmiz.|have in, invite over|
+=have up||
+phrasal verb|C1|[separable, passive/informal]|intizomiy yoki huquqiy javobgarlikka tortilmoq|To be called before an authority or court for a rule breach|He was had up before the board for missing safety checks.|Xavfsizlik tekshiruvlarini o'tkazib yuborgani uchun u kengash oldida javob berdi.|summon, charge|
+=head back||
+phrasal verb|A2||boshlang'ich joy yoki uyga qaytib yo'l olmoq|To start going or traveling back toward where you came from|It's getting dark, so let's head back toward the station.|Qorong'i tushyapti, shuning uchun bekat tomon qaytaylik.|head home, return|set out
+=head for||
+phrasal verb|B1|[inseparable]|muayyan joy yoki natija tomon yo'l olmoq / yaqinlashmoq|To move or travel toward a place, or seem likely to reach a state|We're heading for the coast early tomorrow morning.|Ertaga erta tongda sohil tomonga yo'l olyapmiz.|make for, set out for|
+=head off||
+phrasal verb|B1||yo'lga chiqib jo'nab ketmoq yoki muammoning oldini olmoq|To leave for a place, or prevent a problem from developing early|We headed off at seven to avoid the morning rush.|Ertalabki tig'izlikka tushmaslik uchun soat yettida yo'lga chiqdik.|set off, head out, stave off|
+=head out||
+phrasal verb|A2||tashqariga yoki biror manzil tomon yo'l olmoq|To set out from a building or place toward a destination|Let's head out now while the weather is still clear.|Ob-havo hali ochiq ekan, hozir yo'lga chiqaylik.|head off, set out|stay in
+=head up||
+phrasal verb|B2|[separable]|jamoa, bo'lim yoki loyihani boshqarib yetakchilik qilmoq|To lead or be in charge of a team, department, or initiative|She heads up the curriculum design team this term.|Bu semestr u o'quv dasturi dizayni jamoasiga rahbarlik qilyapti.|lead, run|
+=heal up||
+phrasal verb|B1||yara yoki jarohat butunlay bitib tuzalmoq|To become completely well or closed again (of a wound or cut)|The small scrape on his knee healed up within a week.|Tizzasidagi kichik shilinish bir hafta ichida butunlay bitib ketdi.|heal over, mend|
+=heap up||
+phrasal verb|B2|[separable]|uyib qo'ymoq yoki ko'payib uyulib ketmoq|To pile things up into a heap, or accumulate in large amounts|He heaped up the collected notes neatly on the side table.|Yig'ilgan qaydlarni yon stolda tartibli qilib uyib qo'ydi.|pile up, stack up|
+=hear about||
+phrasal verb|A2|[inseparable]|voqea, yangilik yoki odam haqida eshitib bilmoq|To learn news or information about someone or something|Did you hear about the new schedule for next month?|Kelasi oy uchun yangi jadval haqida eshitdingizmi?|hear of, find out about|
+=hear from||
+phrasal verb|A2|[inseparable]|kimdandir xat, xabar yoki qo'ng'iroq olmoq|To receive news, a call, a message, or a letter from someone|I haven't heard from her since the workshop ended.|Seminar tugaganidan beri undan xabar olmadim.|get word from|
+=hear of||
+phrasal verb|A2|[inseparable]|biror narsa yoki odam haqida avval eshitgan bo'lmoq|To know that someone or something exists because you heard about it|Have you heard of that small library tucked near the park?|Bog' yaqinidagi o'sha kichik kutubxona haqida eshitganmisiz?|know of, hear about|
+=hear out||
+phrasal verb|B2|[separable]|boshqa odamni oxirigacha bo'lmay tinglab eshitmoq|To listen to someone completely until they finish saying what they want|Hear him out before deciding whether the timeline works.|Jadval ish berish-bermasligini hal qilishdan oldin uni oxirigacha eshiting.|listen to in full|cut off, interrupt
+=heat up||
+phrasal verb|A2||ovqat yoki havoni isitmoq / qizib ketmoq, jonlanmoq|To make food or air warm/hot, or become warmer or more active|Heat up the soup gently on low flame for a few minutes.|Sho'rvani past olovda bir necha daqiqa sekin isitib oling.|warm up, heat|cool down
+=hedge in||
+phrasal verb|C1|[separable]|atrofini to'sib qo'ymoq yoki tanlov/harakatni cheklamoq|To surround closely, or restrict someone's choices or movement|Tight budget rules hedged in what we could change this month.|Qattiq byudjet qoidalari bu oy nimalarni o'zgartirishimiz mumkinligini cheklab qo'ydi.|box in, hem in|
+=help out||
+phrasal verb|A2||biror ishda boshqaga yordam berib ko'maklashmoq|To assist someone with a task, problem, or workload|Can you help out with setting up the chairs before the talk?|Suhbatdan oldin stullarni joylashtirishga yordamlasha olasizmi?|assist, pitch in|
+=hem in||
+phrasal verb|C1|[separable]|harakat yoki chiqish imkonini qoldirmay qurshab olmoq|To surround closely and restrict movement, view, or freedom|Tall buildings hemmed in the narrow courtyard on all sides.|Baland binolar tor hovlini har tomondan o'rab olgan edi.|box in, hedge in|open up
+=hinge on||
+phrasal verb|C1|[inseparable]|asosiy natijasi biror narsaga bog'liq bo'lmoq ("hinge on/upon")|To depend completely or mainly on a key factor or decision|Success of the workshop hinges on clear advance preparation.|Seminar muvaffaqiyati aniq oldindan tayyorgarlikka bog'liq.|depend on, rest on|
+=hire out||
+phrasal verb|B2|[separable, chiefly UK]|anjom, transport yoki xonani ijaraga bermoq|To rent out equipment, vehicles, or space to others for a fee|They hire out bicycles by the hour near the river path.|Ular daryo so'qmog'i yaqinida velosipedlarni soatbay ijaraga berishadi.|rent out, lease out|hire in
+=hit back||
+phrasal verb|B2||tanqid yoki hujumga javob zarbasi/so'zi bilan qaytarmoq|To respond strongly to criticism, blame, or an attack|She hit back calmly at unfair claims with clear facts.|Noo'rin da'volarga u aniq faktlar bilan bosiqlik bilan javob qaytardi.|retaliate, push back|
+=hit on||
+phrasal verb|B2|[inseparable]|kutilmaganda yaxshi g'oya yoki yechim topib olmoq ("hit on/upon")|To suddenly think of a good idea, answer, or solution|We hit on a simpler layout that cut setup time in half.|Sozlash vaqtini ikki baravar qisqartirgan sodda maketni topdik.|hit upon, stumble on|
+=hit out at||
+phrasal verb|C1|[inseparable]|tanqid yoki so'z bilan keskin hujum qilmoq|To criticize someone or something angrily and strongly|The editorial hit out at delays in publishing clear rules.|Tahririyat maqolasi aniq qoidalarni e'lon qilishdagi kechikishlarni keskin tanqid qildi.|lash out at, attack|
+=hit up||
+phrasal verb|B2|[informal, separable]|kimdandir yordam/maslahat so'ramoq yoki murojaat qilmoq|To contact someone for help, advice, or a quick catch-up|I'll hit her up later to see if she has notes from the session.|Sessiya qaydlari bormi-yo'qligini bilish uchun keyinroq unga murojaat qilaman.|reach out to, tap up|
+=hold back||
+phrasal verb|B1||his-tuyg'u yoki harakatni ichda tutib to'xtatmoq / orqada qolmoq|To stop yourself from acting/speaking, or prevent/slow progress|Don't hold back your questions during the review session.|Ko'rib chiqish sessiyasi paytida savollaringizni ichingizda saqlab qolmang.|restrain, hold in, lag|let out, push ahead
+=hold down||
+phrasal verb|B2|[separable]|ish joyini saqlab turmoq yoki bosim/darajani pastda tutmoq|To keep a job over time, or keep noise, costs, or numbers low|She worked part-time while holding down a full-time course load.|To'liq o'quv yuklamasi bilan birga yarim stavkada ishlashni ham epladi.|keep, keep down|
+=hold forth||
+phrasal verb|C1||bir mavzu haqida uzoq va o'ziga ishonch bilan gapirmoq|To talk at length about a subject, often giving opinions freely|He held forth on early print design for nearly twenty minutes.|U ilk bosma dizayn haqida qariyb yigirma daqiqa batafsil gapirdi.|expound, hold forth on|
+=hold off||
+phrasal verb|B2||boshlash yoki qaror qabul qilishni vaqtincha kechiktirib turmoq|To delay starting or deciding something until a better time|Let's hold off on ordering extras until we confirm the headcount.|Ishtirokchilar sonini tasdiqlaguncha qo'shimcha buyurtma berishni kechiktirib turaylik.|put off, hold back|go ahead with
+=hold on||
+phrasal verb|A2||biroz kutib turmoq yoki mahkam ushlab turmoq|To wait a short time, or grip something tightly|Hold on a moment while I grab the updated checklist.|Yangilangan nazorat ro'yxatini olgunimcha bir zum kutib turing.|hang on, wait, hold tight|let go
+=hold onto||
+phrasal verb|B2|[inseparable]|mahkam ushlab qolmoq yoki narsani/g'oyani tashlab yubormaslik|To keep something in your possession or hold tightly to a belief|Hold onto the receipt until the order is delivered.|Buyurtma yetkazilguncha kvitansiyani saqlab qo'ying.|hang onto, keep|let go of
+=hold out||
+phrasal verb|B2||qarshilik ko'rsatib bardosh bermoq yoki zaxira/vaqt yetarli bo'lmoq|To resist or survive in a difficult situation, or last without running out|Supplies won't hold out for another week without restocking.|Zaxirani to'ldirmasak, mahsulot yana bir haftaga yetmaydi.|last, hold out against|give in, run out
+=hold out for||
+phrasal verb|C1|[inseparable]|yaxshiroq taklif yoki shart chiqquncha kutib turmoq|To wait and refuse to settle until you get better terms or pay|They decided to hold out for a clearer schedule before committing.|Kelishuvga kirishdan oldin aniqroq jadval chiqquncha kutishga qaror qilishdi.|hold out until|settle for
+=hold over||
+phrasal verb|C1|[separable]|tadbir yoki masalani keyingi davr/sessiyaga qoldirmoq|To keep an item or event going into a later period or session|We held over two items to next week's agenda.|Ikkita masalani kelasi haftaki kun tartibiga qoldirdik.|carry over, postpone|
+=hold up||
+phrasal verb|B1|[separable]|harakat yoki ishni vaqtincha kechiktirib to'xtatib qo'ymoq|To delay or slow down a trip, schedule, or process|Road work held up traffic for twenty minutes this morning.|Bugun ertalab yo'l ishlari tirbandlikni yigirma daqiqa ushlab qoldi.|delay, hold back|speed up
+=hold up||
+phrasal verb|B2||bosim yoki qiyinchilikka bardosh berib saqlanib turmoq|To remain strong, valid, or in good condition under test or time|How well does the older plan hold up against current needs?|Eski reja bugungi ehtiyojlarga qanchalik yaxshi javob bera olyapti?|stand up, hold water|fall apart, fail
+=hollow out||
+phrasal verb|B2|[separable]|ichini o'yib bo'shatmoq yoki ichki mazmunini kuchsizlantirmoq|To make a hole or hollow space inside wood, stone, or structure|Craftsmen hollowed out a small tray from a block of wood.|Ustalar bir bo'lak yog'ochdan kichik patnisni o'yib yasadilar.|scoop out, excavate|fill in
+=hone in on||
+phrasal verb|C1|[inseparable]|diqqat yoki tahlilni aniq muammo/nuqtaga qaratmoq|To focus attention or effort directly on a specific target or issue|The review honed in on two steps that caused most delays.|Ko'rib chiqish kechikishlarning asosiy qismiga sabab bo'lgan ikkita bosqichga qaratildi.|zero in on, focus on|
+=hook up||
+phrasal verb|B1|[separable]|jihoz, tarmoq yoki tizimga ulab qo'ymoq ("hook up to/with")|To connect a device, power supply, or system so it works|Let's hook up the projector before the group arrives.|Guruh kelishidan oldin proyektor-ni ulab qo'yaylik.|connect up, plug in|unplug, disconnect
+=hop in||
+phrasal verb|B1|[informal]||mashina yoki joyga tezda sakrab/kirib o'tirmoq|To get into a car, van, or space quickly and casually|Hop in—we have room for one more bag in the back.|Kiravering, orqada yana bitta sumkaga joy bor.|jump in, get in|
+=hop off||
+phrasal verb|B1|[informal]||avtobus yoki transportdan tezda tushib qolmoq|To get off a bus, train, or bike quickly|We'll hop off at the park stop and walk the rest of the way.|Bog' bekatida tushib, qolgan yo'lni piyoda yurib olamiz.|get off, jump off|hop on
+=hop on||
+phrasal verb|B1|[informal]||transportga tez chiqmoq yoki suhbat/ishga qo'shilmoq|To get onto a bus, train, or bike quickly, or join an activity|Let's hop on the next train before it fills up.|To'lib ketmasdan keyingi poyezdga chiqib olaylik.|get on, jump on|hop off
+=hunker down||
+phrasal verb|C1|[informal]||qiyin davr yoki yomon ob-havoda diqqat bilan ishga/panaga kirishmoq|To settle in closely and focus hard during a tough time or storm|We hunkered down for a focused afternoon of editing.|Tahrir qilishning tig'iz tushdan keyingi qismiga jiddiy kirishdik.|buckle down, dig in|
+=hurry up||
+phrasal verb|A2||shoshilmoq, tezroq harakat qilmoq|To move or do something faster because time is short|Hurry up or we'll miss the eight-fifteen train.|Shoshiling, aks holda sakkizu o'n beshdagi poyezdga ulgurmaymiz.|speed up, get a move on|slow down, take one's time
+=hush up||
+phrasal verb|C1|[separable]|xato, mojaro yoki xabarni oshkor qilmay yashirib yopmoq|To keep a mistake, scandal, or problem quiet so people don't talk|Trying to hush up a routine delay only creates more confusion.|Oddiy kechikishni yashirish faqat ko'proq chalkashlik yaratadi.|cover up, keep quiet|bring to light, expose

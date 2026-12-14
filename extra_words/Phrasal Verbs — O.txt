@@ -1,0 +1,36 @@
+=object to||
+phrasal verb|B2|[inseparable]|biror qaror, taklif yoki harakatga qarshi e'tiroz bildirmoq|To express disagreement or disapproval of a plan, rule, or suggestion|Nobody objected to moving the review session twenty minutes earlier.|Ko'rib chiqish sessiyasini yigirma daqiqa ertaroqqa surishga hech kim e'tiroz bildirmadi.|oppose, take exception to|agree with, approve of
+=occur to||
+phrasal verb|B2|[inseparable]|fikr yoki yechim birdan xayolga kelmoq ("occur to sb")|To come into someone's mind suddenly as a thought, idea, or memory|A simpler layout occurred to me while reviewing the morning notes.|Ertalabki qaydlarni ko'rib chiqayotganimda xayolimga sodda maket keldi.|cross one's mind, strike|
+=offload onto||
+phrasal verb|C1|[separable]|vazifa, yuk yoki mas'uliyatni boshqa birovga o'tkazib yubormoq|To pass a task, burden, or responsibility onto someone else|Try not to offload all the formatting work onto one teammate.|Barcha formatlash ishini bitta jamoadoshga yuklab qo'ymaslikka harakat qiling.|dump on, shift onto|take on
+=open into||
+phrasal verb|B2|[inseparable]|bir xona yoki yo'l boshqa joyga olib kiradigan/ochiladigan bo'lmoq|To lead directly into another room, garden, street, or space|Double glass doors open into the quiet courtyard garden.|Ikki tabaqali shisha eshiklar tinch hovli bog'iga ochiladi.|lead into, open onto|
+=open on||
+phrasal verb|B2|[inseparable]|deraza yoki eshik ma'lum bir manzara yoki ko'chaga qaragan bo'lmoq|To face or look out onto a street, view, or outdoor space|The reading desk opens on a small shaded terrace.|O'qish stoli yonidagi oyna kichik soyali ayvonga qaraydi.|look out onto, face|
+=open onto||
+phrasal verb|B2|[inseparable]|xona, balkon yoki yo'lak boshqa joyga ochilib turmoq|To lead out onto a balcony, yard, path, or adjoining room|French windows open onto the narrow stone path.|Fransuzcha derazalar tor tosh yo'lakka ochiladi.|open into, lead onto|
+=open up||
+phrasal verb|B1||eshik/joyni ochmoq, yangi imkoniyat yaratmoq yoki ichini ochiq aytmoq|To unlock/open a place, create new chances, or share feelings openly|Finishing the basic setup opened up time for extra practice.|Asosiy sozlashni tugatish qo'shimcha mashq uchun vaqt ochdi.|unlock, broaden, unburden|close down, shut up
+=opt for||
+phrasal verb|B2|[inseparable]|bir nechta variant orasidan birini tanlab qaror qilmoq|To choose a particular option, route, or method from available choices|We opted for a shorter summary instead of a long handout.|Uzoq tarqatma material o'rniga qisqaroq xulosani tanladik.|choose, go for|pass up, reject
+=opt in||
+phrasal verb|B2||taklif, dastur yoki ro'yxatda ishtirok etishni tanlamoq ("opt in to/for")|To choose to take part in an activity, program, or notification list|Participants can opt in to weekly reminder notes if they want.|Ishtirokchilar xohlasalar haftalik eslatma qaydlarga qo'shilishlari mumkin.|sign up for, join in|opt out
+=opt out||
+phrasal verb|B2||ishtirok etmaslik yoki ro'yxat/dasturdan chiqishni tanlamoq ("opt out of")|To choose not to take part in something or withdraw from a group/list|You can opt out of extra alerts anytime in the settings.|Sozlamalarda qo'shimcha ogohlantirishlardan istalgan vaqtda voz kechishingiz mumkin.|pull out of, back out of|opt in, sign up for
+=order about||
+phrasal verb|B2|[separable]|boshqalarga buyruq berib harakatga solmoq ("order sb about/around")|To give someone repeated commands in a bossy or controlling way|Nobody likes being ordered about during a calm group task.|Tinch guruh ishi paytida hech kim buyruqbozlik ostida ishlashni yoqtirmaydi.|boss around, push around|
+=order in||
+phrasal verb|B1||tayyor ovqat yoki narsani tashqaridan buyurtma qilib keltirmoq|To have food or goods delivered to your home or office|Let's order in simple lunch boxes so we don't lose time.|Vaqt yo'qotmaslik uchun oddiy tushlik qutilarini buyurtma qilib keltiraylik.|order delivery|
+=order out||
+phrasal verb|B2|[separable]|jihoz, ta'minot yoki xizmatni tashqaridan buyurtma qilib olmoq|To arrange for supplies, equipment, or services to be sent out|We ordered out extra cables before the afternoon workshop.|Tushdan keyingi seminardan oldin qo'shimcha kabellar buyurtma qildik.|send out for|
+=order up||
+phrasal verb|B2|[separable]|qo'shimcha narsa yoki taom buyurtma qilmoq|To order more of something or order food/drinks to be prepared|Let's order up a few more copies of the revised guide.|Qayta ko'rib chiqilgan qo'llanmadan yana bir nechta nusxa buyurtma qilaylik.|order more|
+=outlaw from||
+phrasal verb|C1|[separable]|qoida yoki qonun bilan taqiqlab chetlatmoq|To ban something by rule or policy, or exclude someone from a space/group|Open flames are outlawed from the indoor storage room.|Yopiq saqlash xonasida ochiq alanga manbalari qat'iyan taqiqlanadi.|ban from, prohibit from|permit in, allow in
+=outweigh by||
+phrasal verb|C1|[separable]|afzalligi yoki qiymati jihatidan ustun kelib og'irroq bosmoq|To be greater or more important than something else by a margin|Clear structure outweighs flashy slides by a wide margin.|Aniq tuzilma yaltiroq slaydlardan sezilarli darajada ustun turadi.|eclipse, supersede|be outweighed by
+=owe to||
+phrasal verb|B2|[separable]|muvaffaqiyat yoki natijani kimdir/narsa tufayli erishgan bo'lmoq ("owe sth to sb/sth")|To have something because of another person's help, effort, or luck|We owe our smooth launch to early testing and clear notes.|Silliq ishga tushirishimiz uchun dastlabki sinov va aniq qaydlardan minnatdormiz.|attribute to, credit to|
+=own up||
+phrasal verb|B2|[informal]||xato yoki qilmishni tan olib iqror bo'lmoq ("own up to")|To admit honestly that you made a mistake or did something wrong|She owned up to the missing label right away so we could fix it.|Xatoni tuzatishimiz uchun u yo'qolgan yorliqni darhol tan oldi.|admit, confess to|cover up, deny
