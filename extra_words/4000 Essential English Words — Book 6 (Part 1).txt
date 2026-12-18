@@ -1,0 +1,748 @@
+=anecdote||
+noun|C1||latifa, qisqa hikoya|A short, interesting true story about a real person or event|A brief anecdote kept the vocabulary lecture warm and memorable.|Qisqa hikoya lug'at ma'ruzasini samimiy va esda qolarli qildi.|story, tale|
+=auditorium||
+noun|B2||majlislar zali, auditoriya|A large hall or room where people gather to listen or watch|Sunlight filled the quiet auditorium before the evening talk.|Kechki nutqdan oldin quyosh nuri tinch majlislar zalini to'ldirdi.|hall, theater|
+=clad||
+adjective|C1||kiyingan, qoplangan|Clothed or covered in a particular material or garment|Hikers clad in light raincoats walked calmly along the ridge.|Yengil yomg'irpo'sh kiygan sayyohlar tizma bo'ylab bosiq yurishdi.|dressed, covered|bare, unclothed
+=clandestine||
+adjective|C2||yashirin, maxfiy|Kept secret or done quietly, often to avoid notice|Avoid clandestine edits to shared files; log every change clearly.|Umumiy fayllarga yashirin tahrir kiritmang; har bir o'zgarishni aniq qayd eting.|secret, covert|open, overt
+=flatter||
+verb|B2||xushomad qilmoq, maqtamoq|To praise someone insincerely or make them feel pleased|Honest feedback helps far more than empty flattery.|Quruq xushomaddan ko'ra samimiy fikr-mulohaza ancha ko'p yordam beradi.|compliment, cajole|insult, criticize
+=gourmet||
+noun|C1||gurman, nozikta'm bilag'on|A person who knows and appreciates fine food and drink|The gourmet praised the simple, balanced flavors of the soup.|Gurman sho'rvaning oddiy va muvozanatli ta'mini maqtadi.|connoisseur, epicure|
+=ignite||
+verb|B2||alanga olmoq, yoqmoq, qo'zg'atmoq|To catch fire, set burning, or spark strong interest|A vivid example can ignite curiosity in a new word.|Yorqin misol yangi so'zga qiziqish uyg'otishi mumkin.|kindle, spark|extinguish, quench
+=ineligible||
+adjective|C1||huquqsiz, mos kelmaydigan|Not qualified or allowed to take part or receive something|Incomplete entries are ineligible for the final clean archive.|Chala yozuvlar yakuniy toza arxivga kiritilmaydi.|unqualified, barred|eligible, qualified
+=malady||
+noun|C2||kasallik, dard|A disease or ailment, especially one lasting a long time|Rest and fresh air help recovery from minor seasonal maladies.|Dam olish va toza havo mavsumiy kasalliklardan tiklanishga yordam beradi.|illness, ailment|health, wellness
+=monotonous||
+adjective|C1||bir xil, zerikarli|Dull, repetitive, and lacking variety in sound or pace|Varying review formats prevents study from turning monotonous.|Takrorlash usullarini o'zgartirib turish o'qishning zerikarli bo'lishining oldini oladi.|tedious, repetitive|varied, lively
+=nuisance||
+noun|B2||noqulaylik, bezovta qiluvchi narsa|Something or someone mildly annoying or inconvenient|Stray blank lines are a small nuisance during file imports.|Ortiqcha bo'sh satrlar fayl importida kichik noqulaylik tug'diradi.|annoyance, pest|benefit, pleasure
+=pauper||
+noun|C2||qashshoq, gadoy|A very poor person, especially one without money or support|Stories often contrast a wealthy ruler with a humble pauper.|Hikoyalar ko'pincha boy hukmdorni kamtar qashshoq bilan solishtiradi.|destitute person|millionaire, magnate
+=plight||
+noun|C2||og'ir ahvol, mushkul vaziyat|A difficult, sad, or dangerous situation|Shared checklists ease the plight of teams fixing large exports.|Umumiy nazorat ro'yxatlari katta eksportlarni tuzatayotgan jamoalarning ahvolini yengillashtiradi.|predicament, trouble|comfort, advantage
+=relish||
+verb|C2||rohatlanmoq, zavq bilan tatimoq|To enjoy something greatly or anticipate it eagerly|Learners relish reviewing short units that already feel familiar.|O'rganuvchilar allaqachon tanish bo'lgan qisqa boblarni takrorlashdan zavqlanadi.|enjoy, savor|loathe, dread
+=reprimand||
+verb|C2||qattiq tanbeh bermoq, hayfsan|To scold or criticize someone formally for a mistake|A calm note works better than a harsh reprimand.|Keskin tanbehdan ko'ra bosiq eslatma yaxshiroq natija beradi.|rebuke, admonish|praise, commend
+=revere||
+verb|C1||chuqur hurmat qilmoq, e'zozlamoq|To admire and honor someone or something deeply|Readers revere clear writers who respect their time.|O'quvchilar vaqtini hurmat qiladigan aniq yozuvchilarni e'zozlaydi.|venerate, esteem|scorn, despise
+=scald||
+verb|C2||kuyib qolmoq (issiq suv/bug'da)|To burn skin with hot liquid or steam|Let boiling tea cool briefly so you don't scald your tongue.|Tilingiz kuyib qolmasligi uchun qaynoq choyni biroz sovuting.|burn, sear|freeze, chill
+=scorn||
+noun|C2||nafrat, mensimaslik|Strong contempt or lack of respect|Careful editors treat sloppy copy-pasting with quiet scorn.|Ehtiyotkor muharrirlar pala-partish ko'chirishga sokin nafrat bilan qaraydi.|contempt, disdain|respect, esteem
+=scuttle||
+verb|C2||cho'ktirmoq, barbod qilmoq, yugurmoq|To sink a ship deliberately, abandon a plan, or scurry|Don't scuttle a working routine over minor formatting debates.|Kichik format bahslari tufayli ishlayotgan tartibni barbod qilmang.|sink, abandon|launch, preserve
+=wince||
+verb|C2||og'riqdan/xijolatdan tirishmoq|To flinch or pull back briefly from pain or embarrassment|Writers often wince when rereading their earliest unedited drafts.|Yozuvchilar ilk tahrirlanmagan qoralamalarini qayta o'qiganda ko'pincha tirishadi.|flinch, recoil|relax, smile
+=abrasive||
+adjective|C2||qo'pol, dag'al, ishqalanuvchi|Rubbing away surfaces; or harsh and rough in manner|Use gentle feedback rather than an abrasive tone in reviews.|Ko'rib chiqishda dag'al ohang o'rniga mayin fikr-mulohazadan foydalaning.|harsh, grating|smooth, gentle
+=abrupt||
+adjective|C1||keskin, kutilmagan|Sudden, unexpected, or curt in speech|Avoid an abrupt ending; add a calm closing summary.|Keskin yakundan saqlaning; bosiq yakuniy xulosa qo'shing.|sudden, blunt|gradual, smooth
+=ache||
+verb|B1||og'rimoq, zirqiramoq, sog'inmoq|To feel dull continuous pain or deep longing|Rest your eyes whenever they ache from long screen hours.|Ekran oldida uzoq o'tirganda ko'zlaringiz og'risa, dam bering.|hurt, yearn|soothe, comfort
+=acknowledge||
+verb|B2||tan olmoq, e'tirof etmoq|To accept as true or respond to show receipt|Acknowledge every helper who refined your draft notes.|Qoralamalaringizni sayqallagan har bir yordamchini e'tirof eting.|admit, recognize|deny, ignore
+=adaptable||
+adjective|B2||moslashuvchan|Able to adjust easily to new conditions or tools|Plain-text word banks remain adaptable across study apps.|Oddiy matnli so'z bazalari o'qish ilovalarida moslashuvchan bo'lib qoladi.|flexible, versatile|rigid, inflexible
+=adhere||
+verb|C1||rioya qilmoq, yopishmoq ("adhere to")|To stick firmly to a surface or follow a rule faithfully|Adhere strictly to nine pipe-separated fields on every row.|Har bir satrda chiziq bilan ajratilgan to'qqizta maydonga qat'iy rioya qiling.|comply, stick|violate, deviate
+=ample||
+adjective|C1||yetarli, mo'l, keng|Plentiful, spacious, or more than enough|Leave ample margins and quiet pauses during heavy study.|Og'ir o'qish paytida yetarli hoshiya va tinch tanaffuslar qoldiring.|abundant, generous|scarce, cramped
+=anomaly||
+noun|C2||anomaliya, g'ayrioddiy holat|Something deviating from what is normal or expected|A row with eight pipes is an anomaly worth fixing immediately.|Sakkizta chiziqli satr darhol tuzatishga arziydigan anomaliyadir.|irregularity, deviation|norm, standard
+=appraisal||
+noun|C2||baholash, xulosa|A careful judgment of value, quality, or performance|A calm appraisal of each unit shows where review is needed.|Har bir bobni xolis baholash takrorlash qayerga kerakligini ko'rsatadi.|assessment, review|
+=arbitrary||
+adjective|C1||tasodifiy, o'zboshimcha|Based on chance or personal whim rather than reason|Avoid arbitrary delimiter swaps once a pipeline works.|Jarayon ishlagach, tasodifiy ajratgich almashtirishlardan saqlaning.|capricious, random|rational, systematic
+=assimilate||
+verb|C2||o'zlashtirmoq, singdirmoq|To absorb ideas or adapt smoothly into a group|Assimilate new vocabulary by using words in short daily notes.|Yangi lug'atni qisqa kundalik qaydlarda ishlatib o'zlashtiring.|absorb, integrate|reject, separate
+=attest||
+verb|C2||tasdiqlamoq, guvohlik bermoq|To provide clear evidence or confirm as genuine|Clean line counts attest to careful proofreading before export.|Toza satrlar soni eksportdan oldin sinchkov o'qib chiqilganini tasdiqlaydi.|confirm, verify|refute, dispute
+=attribute||
+verb|B2||bog'lamoq, deb bilmoq|To regard something as caused by or belonging to|Attribute steady progress to calm, daily ten-minute reviews.|Barqaror o'sishni bosiq, kundalik o'n daqiqalik takrorlashlarga bog'lang.|ascribe, credit|detach, dissociate
+=augment||
+verb|C2||ko'paytirmoq, boyitmoq|To make larger, stronger, or more complete|Augment core definitions with concise synonyms and antonyms.|Asosiy ta'riflarni ixcham sinonim va antonimlar bilan boyiting.|expand, supplement|reduce, diminish
+=austere||
+adjective|C2||qat'iy, sodda, zohidona|Severe, plain, or strictly simple without luxury|An austere study desk keeps attention focused on the text.|Sodda o'qish stoli diqqatni matnga jamlangan holda saqlaydi.|stark, frugal|lavish, ornate
+=authenticity||
+noun|C1||haqiqiylik, ishonchlilik|The quality of being genuine, real, and trustworthy|Natural examples give vocabulary lists genuine authenticity.|Tabiiy misollar lug'at ro'yxatlariga chinakam haqiqiylik beradi.|genuineness, validity|falsity, artifice
+=avarice||
+noun|C2||ochko'zlik, ta'ma|Extreme greed for wealth or possessions|Fair collaboration thrives far better than narrow avarice.|Adolatli hamkorlik tor ochko'zlikka qaraganda ancha yaxshi rivojlanadi.|greed, cupidity|generosity, charity
+=avert||
+verb|C2||oldini olmoq, burib yubormoq|To turn away eyes or prevent an unwanted event|Regular backups avert hours of frustration after a crash.|Muntazam zaxira nusxalar nosozlikdan keyingi soatlab ovoragarchilikning oldini oladi.|prevent, deflect|invite, cause
+=awe||
+noun|B2||hayrat, ehtirom|A feeling of reverent wonder and respect|Completing all six books inspires quiet awe and pride.|Barcha oltita kitobni tugatish sokin hayrat va faxr uyg'otadi.|wonder, reverence|indifference, contempt
+=axiom||
+noun|C2||aksioma, o'zgarmas haqiqat|A statement accepted as obviously true without proof|Consistency beats intensity is a useful axiom for language learners.|Izchillik shiddatdan ustun — til o'rganuvchilar uchun foydali aksioma.|truism, maxim|paradox, fallacy
+=bacillus||
+noun|C2||batsilla (tayanch bakteriya)|A rod-shaped bacterium, some causing disease|Microscopes allow biologists to study tiny bacilli safely.|Mikroskoplar biologlarga mayda bakteriyalarni xavfsiz o'rganishga imkon beradi.|rod bacterium|
+=baffle||
+verb|C1||gangitib qo'ymoq, chalkashtirmoq|To confuse or puzzle someone completely|Inconsistent delimiters can baffle even experienced parsers.|Nomuvofiq ajratgichlar tajribali tahlilchilarni ham chalkashtirishi mumkin.|perplex, mystify|clarify, enlighten
+=banal||
+adjective|C2||siyqasi chiqqan, oddiy|Overused, unoriginal, and lacking fresh thought|Replace banal clichés with crisp, natural phrasing.|Siyqasi chiqqan iboralarni aniq va tabiiy ifodalar bilan almashtiring.|trite, hackneyed|original, fresh
+=bane||
+noun|C2||balosi, kulfati, dard|A cause of lasting harm, trouble, or annoyance|Unchecked copy-paste errors are the bane of clean dictionaries.|Tekshirilmagan nusxalash xatolari toza lug'atlarning kulfatidir.|scourge, curse|blessing, boon
+=barren||
+adjective|C2||bepusht, unumsiz, bo'm-bo'sh|Unable to produce crops or ideas; empty|A barren explanation leaves learners guessing how to use a word.|Mazmunsiz tushuntirish o'rganuvchini so'zni qanday ishlatishni taxmin qilishga majbur qiladi.|sterile, desolate|fertile, productive
+=begrudge||
+verb|C2||hasad qilmoq, qizg'anmoq|To resent another's success or give reluctantly|Celebrate teammates' milestones; never begrudge their progress.|Jamoadoshlar yutuqlarini nishonlang; ularning o'sishini hech qachon qizg'anmang.|resent, envy|applaud, grant
+=behemoth||
+noun|C2||bahaybat narsa, ulkan kuch|Something enormous, powerful, or hard to manage|A six-book word bank feels light once split into tidy halves.|Olti kitoblik so'z bazasi tartibli yarmga bo'lingach yengil tuyuladi.|colossus, giant|dwarf, mite
+=belie||
+verb|C2||yolg'onga chiqarmoq, zid kelmoq|To contradict or give a false impression of|Calm formatting belies the thousands of entries inside.|Bosiq formatlash ichidagi minglab yozuvlarni yashirib turadi.|contradict, belie|confirm, corroborate
+=bellicose||
+adjective|C2||jangari, urushqoq|Demonstrating aggression or eagerness to fight|Keep editorial debates civil rather than bellicose.|Tahrir bahslarini jangari emas, madaniy saqlang.|aggressive, combative|peaceful, conciliatory
+=benevolent||
+adjective|C1||mehribon, saxiy, xayrixoh|Well-meaning, kind, and charitable|A benevolent mentor turns mistakes into calm lessons.|Xayrixoh ustoz xatolarni bosiq saboqlarga aylantiradi.|kind, charitable|malevolent, cruel
+=benign||
+adjective|C2||zararsiz, yumshoq, yaxshi|Gentle, harmless, or favorable in effect|A benign typo in a draft is easy to catch on review.|Qoralamadagi zararsiz xatoni ko'rib chiqishda ushlash oson.|harmless, gentle|malignant, harmful
+=berate||
+verb|C2||qattiq koyimoq, tanbeh bermoq|To scold or criticize someone at length|Focus on fixing the row instead of berating the draft.|Qoralamani koyish o'rniga satrni tuzatishga e'tibor qarating.|scold, chide|praise, laud
+=bereft||
+adjective|C2||mahrum bo'lgan ("bereft of")|Deprived of or lacking something important|A word list bereft of examples is harder to retain.|Misollardan mahrum so'z ro'yxatini eslab qolish qiyinroq.|deprived, devoid|endowed, full
+=besiege||
+verb|C2||qamal qilmoq, ko'mib tashlamoq|To surround with armed forces or crowd with requests|Don't let urgent messages besiege your morning study block.|Shoshilinch xabarlar ertalabki o'qish blokini bosib ketishiga yo'l qo'ymang.|beleaguer, hound|relieve, aid
+=bestow||
+verb|C2||in'om etmoq, bermoq|To confer or present an honor, gift, or right|Careful scholarship bestows lasting value on every entry.|Ehtiyotkor ilmiy yondashuv har bir yozuvga doimiy qiymat beradi.|confer, grant|withhold, revoke
+=betroth||
+verb|C2||unashtirmoq, fotiha qilmoq|To promise or engage in marriage by tradition|Traditional novels often describe families betrothing young heirs.|An'anaviy romanlar ko'pincha oilalar yosh vorislarni unashtirishini tasvirlaydi.|engage, pledge|
+=bilateral||
+adjective|C2||ikki tomonlama|Involving or affecting two sides or countries|Bilateral cooperation helped share open study resources.|Ikki tomonlama hamkorlik ochiq o'qish resurslarini ulashishga yordam berdi.|two-sided, mutual|unilateral
+=bilingual||
+adjective|B2||ikki tilli|Able to speak or use two languages fluently|Bilingual glosses speed up comprehension during early review.|Ikki tilli izohlar dastlabki takrorlashda tushunishni tezlashtiradi.|dual-language|monolingual
+=blithe||
+adjective|C2||g'am-tashvishsiz, quvnoq|Casually cheerful, lighthearted, or indifferent|Avoid a blithe attitude toward data backups.|Ma'lumotlarni zaxiralashga beparvo munosabatda bo'lmang.|carefree, lighthearted|anxious, solemn
+=boisterous||
+adjective|C2||shovqinli, jo'shqin|Noisy, energetic, and rough in a lively way|Move to the quiet room when the hallway grows boisterous.|Yo'lak shovqinli bo'lganda tinch xonaga o'ting.|rowdy, exuberant|quiet, subdued
+=bolster||
+verb|C2||mustahkamlamoq, qo'llab-quvvatlamoq|To support, strengthen, or prop up|Short daily recall bolsters long-term vocabulary mastery.|Kundalik qisqa eslash uzoq muddatli lug'at o'zlashtirishni mustahkamlaydi.|reinforce, prop|weaken, undermine
+=bombastic||
+adjective|C2||balandparvoz, dabdabali|High-sounding but empty or pompous in speech|Plain, clear definitions beat bombastic phrasing every time.|Sodda va aniq ta'riflar har doim balandparvoz ifodadan ustun.|pompous, inflated|plain, modest
+=boon||
+noun|C2||ne'mat, katta foyda|A timely, helpful benefit or blessing|Consistent templates are a real boon for multi-book editing.|Izchil shablonlar ko'p kitobli tahrirda haqiqiy ne'matdir.|blessing, windfall|bane, curse
+=boycott||
+verb|C1||boykot qilmoq, rad etmoq|To refuse to buy, use, or participate in protest|Readers often boycott sites filled with intrusive popups.|O'quvchilar ko'pincha bezovta qiluvchi reklamalarga to'la saytlarni rad etadi.|shun, embargo|patronize, support
+=bravado||
+noun|C2||soxta jasorat, maqtanchoqlik|A bold manner put on to hide fear or insecurity|Quiet competence needs no bravado during review.|Sokin malaka takrorlash paytida soxta jasoratga muhtoj emas.|bluster, swagger|timidity, modesty
+=brazen||
+adjective|C2||surbet, uyatsiz, ochiq|Bold and shameless, or made of brass|Honest editors never hide brazen errors behind excuses.|Halol muharrirlar ochiq xatolarni bahonalar ortiga yashirmaydi.|shameless, audacious|timid, modest
+=brittle||
+adjective|C2||mo'rt, tez sinadigan|Hard but easily broken; or cold and strained|Protect fragile focus so it never turns brittle.|Nozik diqqatni asrang, shunda u tez so'nmaydi.|fragile, crisp|flexible, tough
+=broach||
+verb|C2||mavzuni ko'tarmoq, boshlamoq|To raise a sensitive topic for discussion|Broach formatting changes early before exporting final files.|Yakuniy fayllarni eksport qilishdan oldin format o'zgarishlarini erta ko'taring.|bring up, introduce|suppress, avoid
+=bucolic||
+adjective|C2||qishloq manzarali, cho'ponona|Pleasantly rural, peaceful, and pastoral|A bucolic walk beside pastures cleared our tired minds.|Yaylovlar bo'yidagi tinch sayr charchagan ongimizni tiniqlashtirdi.|pastoral, rustic|urban, industrial
+=buffet||
+verb|C2||zarba bermoq, chayqatmoq, bufet|To strike repeatedly or toss about; also a self-serve meal|Strong winds buffeted the coastal trees all afternoon.|Kuchli shamollar tushdan keyin qirg'oq daraxtlarini tinimsiz chayqatdi.|batter, pummel|shield, steady
+=bulwark||
+noun|C2||qalqon, mustahkam tayanch|A defensive wall or strong protection against harm|Regular backups are a bulwark against accidental loss.|Muntazam zaxira nusxalar tasodifiy yo'qotishga qarshi mustahkam qalqondir.|rampart, safeguard|vulnerability
+=bureaucracy||
+noun|C1||byurokratiya, rasmiyatchilik|Complex administrative rules and slow official procedures|Keep editorial checklists light to avoid needless bureaucracy.|Ortiqcha rasmiyatchilikdan qochish uchun tahrir ro'yxatlarini yengil saqlang.|red tape, administration|
+=burgeon||
+verb|C2||tez o'smoq, gurkiramoq|To grow or expand rapidly and vigorously|Short daily habits help vocabulary knowledge burgeon naturally.|Kundalik qisqa odatlar lug'at bilimining tabiiy gurkirashiga yordam beradi.|flourish, proliferate|shrink, wither
+=burnish||
+verb|C2||jilo bermoq, yaltiratmoq|To polish by rubbing until smooth and shiny|Burnish final definitions until every sentence sounds natural.|Har bir gap tabiiy eshitilguncha yakuniy ta'riflarni sayqallang.|polish, buff|dull, tarnish
+=buttress||
+verb|C2||tayanch bo'lmoq, mustahkamlamoq|To support or strengthen an argument or wall|Concrete examples buttress abstract dictionary definitions.|Aniq misollar mavhum lug'at ta'riflarini mustahkamlaydi.|reinforce, bolster|weaken, undermine
+=cacophony||
+noun|C2||kakkofoniya, yoqimsiz shovqin|A harsh, discordant mixture of sounds|Move to a quiet corner away from street cacophony.|Ko'cha shovqinidan uzoqroqdagi tinch burchakka o'ting.|din, discord|harmony, euphony
+=cadence||
+noun|C2||marom, ohang oqimi|A rhythmic flow of sounds, speech, or movement|Reading aloud helps learners feel English sentence cadence.|Ovoz chiqarib o'qish o'rganuvchilarga inglizcha gap maromini his qilishga yordam beradi.|rhythm, lilt|monotony, discord
+=cajole||
+verb|C2||ko'ndirmoq, yolg'on maqtov bilan|To persuade someone gently with flattery or coaxing|Good habits guide you naturally without needing to cajole.|Yaxshi odatlar ko'ndirishga hojat qoldirmasdan sizni tabiiy yo'naltiradi.|coax, wheedle|coerce, force
+=calamity||
+noun|C2||falokat, katta baxtsizlik|An event causing great damage, loss, or suffering|Clear version control prevents a minor edit from becoming a calamity.|Aniq versiya nazorati kichik tahrirning falokatga aylanishining oldini oladi.|disaster, catastrophe|blessing, miracle
+=callous||
+adjective|C2||toshbag'ir, rahmsiz|Showing cruel disregard for others' feelings|Kind editors stay empathetic and never callous.|Mehribon muharrirlar hamdard bo'lib qoladi va hech qachon toshbag'ir bo'lmaydi.|heartless, insensitive|compassionate, kind
+=calumny||
+noun|C2||tuhmat, bo'hton|A false statement made to damage someone's reputation|Verify claims carefully so calumny never enters public notes.|Ommaviy qaydlarga tuhmat kirmasligi uchun da'volarni ehtiyotkorlik bilan tekshiring.|slander, defamation|praise, vindication
+=camaraderie||
+noun|C2||do'stona hamjihatlik|Mutual trust, warmth, and friendliness among teammates|Shared milestones build warm camaraderie in study groups.|Umumiy yutuqlar o'qish guruhlarida iliq hamjihatlikni shakllantiradi.|fellowship, goodwill|hostility, rivalry
+=candor||
+noun|C2||samimiyat, ochiqlik|Honest, frank, and direct openness in speech|Candor in feedback saves time and builds trust.|Fikr-mulohazadagi samimiyat vaqtni tejaydi va ishonch uyg'otadi.|frankness, honesty|deceit, evasion
+=capricious||
+adjective|C2||o'zgaruvchan, injiq|Given to sudden, unpredictable changes of mood or plan|Stick to a steady review schedule instead of capricious bursts.|Tasodifiy shiddat o'rniga barqaror takrorlash jadvaliga rioya qiling.|whimsical, fickle|steady, constant
+=caricature||
+noun|C2||karikatura, hajviy tasvir|An exaggerated picture or description for comic effect|A brief caricature can liven up an essay opening.|Qisqa karikatura insho boshlanishini jonlantirishi mumkin.|parody, satire|portrait, realism
+=castigate||
+verb|C2||qattiq tanqid qilmoq|To criticize or punish someone severely|Offer constructive edits rather than castigating a first draft.|Birinchi qoralamani keskin tanqid qilish o'rniga foydali tahrir bering.|chastise, lambaste|commend, praise
+=catalyst||
+noun|C2||katalizator, turtki|Something that sparks or speeds up change|A five-minute warm-up acts as a catalyst for deep focus.|Besh daqiqalik tayyorgarlik chuqur diqqat uchun katalizator vazifasini bajaradi.|spark, stimulus|deterrent, brake
+=catharsis||
+noun|C2||katarsis, ruhiy poklanish|Emotional release and relief through art or expression|Writing honestly in a journal brings quiet catharsis.|Kundalikda samimiy yozish sokin ruhiy poklanish olib keladi.|purging, release|repression
+=caustic||
+adjective|C2||achchiq, keskin, yemiruvchi|Harshly sarcastic or corrosive in tone/substance|Keep reviews helpful rather than caustic or bitter.|Ko'rib chiqishlarni achchiq yoki keskin emas, foydali saqlang.|sarcastic, corrosive|mild, soothing
+=celibate||
+adjective|C2||tarkidunyo qilgan, uylanmagan|Abstaining from marriage and sexual relations|Historical notes sometimes mention monastic celibate orders.|Tarixiy qaydlarda ba'zan monastir tarkidunyo tartiblari tilga olinadi.|abstinent, single|married
+=censure||
+verb|C2||qoralamoq, tanbeh bermoq|To express strong official disapproval of someone|Teams prefer clear standards over public censure.|Jamoalar ommaviy qoralashdan ko'ra aniq mezonlarni afzal ko'radi.|condemn, reprimand|approve, endorse
+=cerebral||
+adjective|C2||aqliy, miyaga oid|Intellectual, thoughtful, or relating to the brain|Chess and essay writing offer calm cerebral exercise.|Shaxmat va insho yozish bosiq aqliy mashq beradi.|intellectual, mental|visceral, physical
+=cessation||
+noun|C2||to'xtash, tugash|A temporary or complete stopping of activity|A brief cessation of screens rests tired eyes.|Ekranlardan qisqa tanaffus charchagan ko'zlarga dam beradi.|halt, pause|continuation, onset
+=chaff||
+noun|C2||pohola, keraksiz qism|Worthless husks or unimportant material separated from grain|Separate useful definitions from chaff during final editing.|Yakuniy tahrirda foydali ta'riflarni keraksiz qismdan ajrating.|refuse, dross|essence, grain
+=chagrin||
+noun|C2||xijolat, hafsalasi pir bo'lish|Annoyance or embarrassment caused by failure|Fix a stray space with calm humor rather than chagrin.|Xijolat o'rniga bosiq hazil bilan ortiqcha bo'shliqni tuzating.|mortification, dismay|pride, delight
+=charisma||
+noun|C1||xarizmatik joziba|Compelling personal charm that inspires others|Clear conviction gives a speaker quiet charisma.|Aniq ishonch notiqqa sokin xarizmatik joziba beradi.|charm, magnetism|dullness, repulsiveness
+=chasm||
+noun|C2||jarlik, katta tafovut|A deep fissure or wide gap between ideas or groups|Clear examples bridge the chasm between theory and speech.|Aniq misollar nazariya va nutq orasidagi katta tafovutni bog'laydi.|abyss, gulf|bridge, union
+=chasten||
+verb|C2||tarbiyalamoq, yumshatmoq|To discipline or refine through hardship or correction|Careful revision chastens rough prose into crisp clarity.|Ehtiyotkor qayta ishlash dag'al matnni aniq ravshanlikka keltiradi.|discipline, temper|indulge, spoil
+=chicanery||
+noun|C2||hiyla-nayrang, aldamchilik|Trickery or deception used to achieve a goal|Transparent rules leave no room for chicanery.|Shaffof qoidalar hiyla-nayrangga o'rin qoldirmaydi.|deceit, trickery|honesty, candor
+=chimerical||
+adjective|C2||xayoliy, amalga oshmaydigan|Highly unrealistic, imaginary, or impossible|Memorizing six books in one afternoon is chimerical.|Olti kitobni bir tushdan keyin yodlash amalga oshmaydigan orzudir.|fanciful, illusory|realistic, feasible
+=choleric||
+adjective|C2||qizg'in, jahldor|Easily angered or hot-tempered|A calm checklist keeps choleric reactions in check.|Bosiq nazorat ro'yxati jahldor reaksiyalarni tiyib turadi.|irascible, fiery|phlegmatic, calm
+=chronic||
+adjective|B2||surunkali, doimiy|Persisting for a long time or constantly recurring|Chronic rushing causes far more errors than steady pacing.|Surunkali shoshilish barqaror sur'atga qaraganda ancha ko'p xato keltiradi.|persistent, habitual|acute, occasional
+=chronicle||
+noun|C1||solnoma, tarixiy qayd|A factual record of events in chronological order|Keep a simple chronicle of completed vocabulary books.|Tugallangan lug'at kitoblarining oddiy solnomasini saqlang.|annals, record|
+=circuitous||
+adjective|C2||aylanma, to'g'ri bo'lmagan|Long, winding, and indirect in route or speech|Prefer direct phrasing over circuitous explanations.|Aylanma tushuntirishlardan ko'ra to'g'ridan-to'g'ri ifodani afzal ko'ring.|roundabout, indirect|direct, straight
+=circumlocution||
+noun|C2||so'zni aylantirish|Using many words where a few would do|Trim circumlocution so every definition lands cleanly.|Har bir ta'rif aniq tushishi uchun so'zni aylantirishni qisqartiring.|wordiness, periphrasis|brevity, conciseness
+=circumscribe||
+verb|C2||chegaralamoq, doirasini belgilamoq|To restrict within limits or draw a line around|Circumscribe each entry to nine clear pipe-separated fields.|Har bir yozuvni chiziq bilan ajratilgan to'qqizta aniq maydon bilan cheklang.|limit, confine|expand, liberate
+=circumspect||
+adjective|C2||ehtiyotkor, mulohazali|Wary, cautious, and attentive to consequences|Be circumspect before running bulk find-and-replace edits.|Ommaviy almashtirish tahrirlarini bajarishdan oldin ehtiyotkor bo'ling.|cautious, prudent|reckless, rash
+=clandestine||
+adjective|C2||yashirin, maxfiy|Done in secrecy to avoid discovery|Keep shared dictionaries open and free of clandestine edits.|Umumiy lug'atlarni ochiq va yashirin tahrirlardan xoli saqlang.|secret, stealthy|open, public
+=clamor||
+noun|C2||shovqin-suron, talab|A loud, confused noise or strong public demand|Quiet focus outlasts online clamor during deep study.|Chuqur o'qish paytida sokin diqqat onlayn shovqindan uzoqroq saqlanadi.|uproar, din|silence, calm
+=cliché||
+noun|B2||klishe, siyqasi chiqqan ibora|An overused phrase lacking originality|Fresh everyday examples keep writing free of clichés.|Yangi kundalik misollar yozuvni siyqasi chiqqan iboralardan xoli saqlaydi.|platitude, bromide|originality
+=coalesce||
+verb|C2||birikmoq, qo'shilmoq|To unite and form a single whole or group|Small daily habits coalesce into real fluency over time.|Kichik kundalik odatlar vaqt o'tishi bilan haqiqiy ravonlikka birlashadi.|merge, fuse|fragment, split
+=coerce||
+verb|C2||majburlamoq, zo'rlamoq|To persuade someone using force or threats|Intrinsic curiosity motivates better than trying to coerce.|Ichki qiziqish majburlashga urinishdan ko'ra yaxshiroq rag'batlantiradi.|compel, force|persuade, coax
+=cogent||
+adjective|C2||ishonarli, dalilli|Clear, logical, and convincing|A cogent example makes even an abstract word unforgettable.|Dalilli misol hatto mavhum so'zni ham unutilmas qiladi.|compelling, lucid|weak, unconvincing
+=cognizant||
+adjective|C2||xabardor, anglagan ("cognizant of")|Aware or informed about something|Stay cognizant of character limits in mobile flashcards.|Mobil kartochkalardagi belgi chegaralaridan xabardor bo'ling.|aware, mindful|oblivious, ignorant
+=cohesive||
+adjective|C2||yaxlit, bog'langan|Sticking together logically and harmoniously|Cohesive notes make reviewing an entire book effortless.|Yaxlit qaydlar butun kitobni takrorlashni osonlashtiradi.|unified, consistent|fragmented, disjointed
+=colossal||
+adjective|B2||ulkan, bahaybat|Extremely large or great in scale|A colossal word list feels calm one unit each day.|Ulkansiz so'z ro'yxati ham kuniga bitta bobdan tinch tuyuladi.|massive, enormous|tiny, minuscule
+=commensurate||
+adjective|C2||mutanosib, mos keladigan|Corresponding in size, degree, or importance|Set review time commensurate with how many words are new.|Yangi so'zlar soniga mutanosib takrorlash vaqtini belgilang.|proportionate, equal|disproportionate
+=compendium||
+noun|C2||qisqa to'plam, kompendium|A concise, comprehensive collection of information|This archive serves as a handy compendium of essential words.|Ushbu arxiv muhim so'zlarning qulay to'plami bo'lib xizmat qiladi.|summary, anthology|
+=complacent||
+adjective|C2||o'zidan mamnun, xotirjam|Self-satisfied and unaware of possible flaws|Run a quick final check so you never grow complacent.|Hech qachon xotirjamlikka berilmaslik uchun tezkor yakuniy tekshiruv qiling.|smug, self-satisfied|vigilant, humble
+=compliant||
+adjective|C2||itoatkor, qoidalarga mos|Willing to obey rules or meet requirements|Compliant text files import cleanly into almost every app.|Qoidalarga mos matn fayllari deyarli har bir ilovaga toza import qilinadi.|obedient, conforming|defiant, noncompliant
+=complicity||
+noun|C2||sheriklik, til biriktirish|Involvement in a wrongful or questionable act|Transparent editing avoids any complicity in misleading claims.|Shaffof tahrirlash chalg'ituvchi da'volarga sheriklikning oldini oladi.|collusion, involvement|innocence
+=conciliatory||
+adjective|C2||yarashtiruvchi, yumshatuvchi|Intended to calm anger or make peace|A conciliatory tone keeps team discussions productive.|Yarashtiruvchi ohang jamoa muhokamalarini samarali saqlaydi.|appeasing, pacifying|hostile, combative
+=concord||
+noun|C2||hamjihatlik, uyg'unlik|Peaceful agreement and harmony|Shared formatting standards bring quiet concord across files.|Umumiy formatlash mezonlari fayllar bo'ylab sokin uyg'unlik keltiradi.|harmony, accord|discord, strife
+=concur||
+verb|C2||qo'shilmoq, rozi bo'lmoq|To agree in opinion or happen together|Both editors concurred that shorter examples read best.|Ikkala muharrir ham qisqaroq misollar eng yaxshi o'qilishiga qo'shildi.|agree, coincide|disagree, dissent
+=condescend||
+verb|C2||kibr bilan muomala qilmoq|To stoop to someone's level in a patronizing way|Good mentors explain clearly and never condescend to learners.|Yaxshi ustozlar aniq tushuntiradi va o'rganuvchilarga kibr bilan qaramaydi.|patronize, stoop|respect, esteem
+=condone||
+verb|C2||kechirmoq, ko'z yummoq|To accept or forgive behavior considered wrong|Careful teams do not condone skipped backups before merges.|Ehtiyotkor jamoalar birlashtirishdan oldin o'tkazib yuborilgan zaxiralarga ko'z yummaydi.|overlook, excuse|condemn, forbid
+=conduit||
+noun|C2||o'tkazgich, vosita|A channel or medium conveying water, signal, or ideas|Plain text is a clean conduit for portable study decks.|Oddiy matn ko'chma o'qish to'plamlari uchun toza vositadir.|channel, duct|barrier, blockage
+=conflagration||
+noun|C2||katta yong'in, halokat|A large, destructive fire|Fire drills help communities respond calmly before emergencies spread.|Yong'in mashqlari jamoalarga favqulodda vaziyatlarda bosiq harakat qilishga yordam beradi.|inferno, blaze|
+=confluence||
+noun|C2||qo'shilish joyi, oqim|A coming together of rivers, ideas, or influences|Steady review sits at the confluence of memory and speech.|Barqaror takrorlash xotira va nutqning qo'shilish nuqtasida turadi.|convergence, junction|divergence, split
+=confound||
+verb|C2||chalkashtirmoq, hayratda qoldirmoq|To surprise and confuse, or prove wrong|Clear structure prevents long lists from confounding new readers.|Aniq tuzilma uzun ro'yxatlarning yangi o'quvchilarni chalkashtirishining oldini oladi.|baffle, bewilder|clarify, confirm
+=congenial||
+adjective|C2||yoqimli, mos, samimiy|Pleasant, friendly, and suited to one's nature|A congenial study space makes ten minutes feel effortless.|Yoqimli o'qish muhiti o'n daqiqani oson his qildiradi.|agreeable, friendly|hostile, disagreeable
+=conjecture||
+noun|C2||taxmin, faraz|An opinion or conclusion formed without firm proof|Check actual line counts rather than relying on conjecture.|Taxminlarga tayanish o'rniga haqiqiy satrlar sonini tekshiring.|supposition, guess|fact, proof
+=conjugal||
+adjective|C2||er-xotinlikka oid|Relating to marriage or spouses|Classic stories often explore conjugal loyalty and patience.|Mumtoz hikoyalar ko'pincha oilaviy sadoqat va sabrni o'rganadi.|matrimonial, marital|
+=connive||
+verb|C2||til biriktirmoq, ko'z yummoq|To conspire secretly or ignore wrongdoing willingly|Honest editors never connive to hide broken formatting.|Halol muharrirlar buzilgan formatlashni yashirish uchun til biriktirmaydi.|collude, scheme|oppose, expose
+=consanguineous||
+adjective|C2||qon-qarindosh|Related by blood or common ancestry|Genealogy charts map consanguineous branches across generations.|Shajara jadvallari avlodlar bo'ylab qon-qarindosh tarmoqlarni aks ettiradi.|kin, related|unrelated
+=consecrate||
+verb|C2||bag'ishlamoq, muqaddaslashtirmoq|To dedicate formally to a sacred purpose or honor|They consecrated the quiet hall to community learning.|Ular tinch zalni jamoa ta'limiga bag'ishladilar.|sanctify, dedicate|desecrate, profane
+=consensus||
+noun|C1||umumiy kelishuv, konsensus|General agreement among a group of people|Editors reached consensus on keeping definitions brief and natural.|Muharrirlar ta'riflarni ixcham va tabiiy saqlash bo'yicha kelishuvga erishdi.|agreement, accord|discord, dissent
+=conspicuous||
+adjective|C2||ko'zga tashlanadigan, yaqqol|Standing out clearly and easily noticed|A missing pipe is conspicuous when scanning a clean table.|Toza jadvalni ko'zdan kechirganda tushib qolgan chiziq darhol ko'zga tashlanadi.|noticeable, prominent|inconspicuous, hidden
+=consternation||
+noun|C2||sarosima, hayrat|Feelings of anxiety or dismay at something unexpected|A quick backup eased everyone's consternation after the glitch.|Nosozlikdan keyin tezkor zaxira nusxa hammaning sarosimasini bosdi.|dismay, alarm|calm, composure
+=construe||
+verb|C2||talqin qilmoq, tushunmoq|To interpret words or actions in a particular way|Write clear examples so learners never construe a definition wrongly.|O'rganuvchilar ta'rifni noto'g'ri talqin qilmasligi uchun aniq misollar yozing.|interpret, read|misconstrue
+=consummate||
+adjective|C2||mukammal, mohir|Showing supreme skill or completed to perfection|Consummate editors polish meaning without losing the writer's voice.|Mohir muharrirlar muallif ovozini yo'qotmasdan ma'noni sayqallaydi.|masterly, complete|incomplete, amateur
+=contemn||
+verb|C2||mensimaslik, nafrat bilan qaramoq|To treat with contempt or disdain|Respect sincere effort; never contemn a learner's draft.|Samimiy harakatni hurmat qiling; o'rganuvchi qoralamasini mensimang.|scorn, despise|revere, honor
+=contentious||
+adjective|C2||bahsli, tortishuvli|Likely to cause argument or disagreement|Keep example topics friendly rather than contentious.|Misol mavzularini bahsli emas, do'stona saqlang.|quarrelsome, disputatious|peaceable, agreeable
+=contiguous||
+adjective|C2||tutash, yonma-yon|Sharing a common border or touching directly|Part 1 and Part 2 form contiguous halves of Book 6.|Birinchi va ikkinchi qismlar oltinchi kitobning tutash yarimlarini tashkil etadi.|adjacent, bordering|distant, separated
+=contingent||
+adjective|C2||bog'liq, shartli|Dependent on conditions that may or may not happen|Final export is contingent on passing all line checks.|Yakuniy eksport barcha satr tekshiruvlaridan o'tishga bog'liq.|conditional, dependent|independent, certain
+=contrite||
+adjective|C2||pushaymon, tavba qilgan|Feeling sincere remorse for a mistake|A contrite note and quick fix mend most small errors.|Samimiy uzr va tezkor tuzatish ko'pchilik kichik xatolarni tuzatadi.|remorseful, penitent|unrepentant, defiant
+=contumacious||
+adjective|C2||itoatsiz, o'jar|Stubbornly disobedient to authority or rules|Clear, reasonable rules prevent contumacious resistance.|Aniq va mantiqiy qoidalar o'jar qarshilikning oldini oladi.|rebellious, refractory|compliant, docile
+=conundrum||
+noun|C2||jumboq, qiyin masala|A confusing and difficult problem or question|Splitting large books solved the conundrum of pacing and size.|Katta kitoblarni bo'lish sur'at va hajm masalasini hal qildi.|quandary, riddle|solution, answer
+=convene||
+verb|C2||yig'ilmoq, chaqirmoq|To come together or assemble for a meeting|Editors convened briefly to review the final six-book set.|Muharrirlar yakuniy olti kitoblik to'plamni ko'rib chiqish uchun yig'ildi.|assemble, gather|adjourn, disperse
+=converge||
+verb|C2||bir nuqtaga intilmoq, qo'shilmoq|To move toward one point or meet in agreement|Reading, listening, and review converge into natural fluency.|Mutolaa, tinglash va takrorlash tabiiy ravonlikka birlashadi.|meet, unite|diverge, scatter
+=convex||
+adjective|C2||qavariq, tashqariga chiqqan|Curved outward like the outside of a sphere|A convex lens focuses light onto a clear point.|Qavariq linza yorug'likni aniq nuqtaga jamlaydi.|bulging, arched|concave, hollow
+=convivial||
+adjective|C2||quvnoq, mehmondo'st|Friendly, lively, and enjoyable in company|Convivial study circles make reviewing idioms a pleasure.|Mehmondo'st o'qish davralari iboralarni takrorlashni zavqli qiladi.|jovial, sociable|gloomy, morose
+=convoluted||
+adjective|C2||chigal, murakkab|Extremely complex and difficult to follow|Simplify convoluted sentences so learners grasp meaning immediately.|O'rganuvchilar ma'noni darhol tushunishi uchun chigal gaplarni soddalashtiring.|tangled, labyrinthine|straightforward, simple
+=copious||
+adjective|C2||mo'l-ko'l, serob|Abundant in quantity or supply|Copious reading builds quiet intuition for word collocations.|Mo'l-ko'l mutolaa so'z birikmalari uchun sokin sezgini shakllantiradi.|abundant, profuse|meager, scanty
+=corporeal||
+adjective|C2||moddiy, jismoniy|Relating to a physical body rather than spirit|Rest and movement support our corporeal energy every day.|Dam olish va harakat har kuni jismoniy quvvatimizni qo'llab-quvvatlaydi.|bodily, physical|spiritual, incorporeal
+=corroborate||
+verb|C2||tasdiqlamoq, dalillamoq|To confirm or support a statement with evidence|A second dictionary corroborated the exact nuance of the term.|Ikkinchi lug'at atamaning aniq nozik ma'nosini tasdiqladi.|confirm, substantiate|refute, contradict
+=corrosive||
+adjective|C2||yemiruvchi, keskin|Gradually wearing away, or bitterly critical|Harsh criticism feels corrosive; gentle edits build confidence.|Keskin tanqid yemiruvchi tuyuladi; mayin tahrir ishonch uyg'otadi.|caustic, erosive|benign, soothing
+=cosmopolitan||
+adjective|C1||kosmopolit, baynalmilal|Familiar with and comfortable in many cultures|Cosmopolitan cities bring diverse languages into daily life.|Baynalmilal shaharlar turli tillarni kundalik hayotga olib kiradi.|worldly, multicultural|parochial, provincial
+=covenant||
+noun|C2||ahd, shartnoma|A serious, binding agreement or promise|Teams keep a quiet covenant to protect clean data.|Jamoalar toza ma'lumotlarni saqlashga sokin ahd qiladi.|compact, pledge|breach, violation
+=covert||
+adjective|C2||yashirin, pinhoniy|Not openly shown or acknowledged|Keep all edits transparent rather than covert.|Barcha tahrirlarni yashirin emas, ochiq va shaffof saqlang.|clandestine, hidden|overt, open
+=covet||
+verb|C2||havas qilmoq, ko'z olaytirmoq|To desire something belonging to another earnestly|Focus on your own steady pace rather than coveting others'.|Boshqalarnikiga ko'z olaytirish o'rniga o'zingizning barqaror sur'atingizga e'tibor bering.|crave, envy|spurn, disdain
+=cower||
+verb|C2||bukchaymoq, qo'rqib sinmoq|To crouch or shrink back in fear|Never cower before a large book; take one short unit.|Katta kitob oldida hech qachon cho'chimang; bitta qisqa bobni oling.|crouch, cringe|stand firm, confront
+=craven||
+adjective|C2||qo'rqoq, pastkash|Contemptibly lacking courage or spirit|Honest revision requires courage rather than craven avoidance.|Halol qayta ishlash qo'rqoqcha qochish emas, jasorat talab qiladi.|cowardly, spineless|valiant, brave
+=credulous||
+adjective|C2||ishonuvchan, sodda|Too ready to believe things without evidence|Verify sources calmly instead of being credulous.|Ishonuvchan bo'lish o'rniga manbalarni bosiqlik bilan tekshiring.|gullible, naive|skeptical, incredulous
+=crescendo||
+noun|C2||avj nuqtasi, kuchayish|A gradual increase in loudness, force, or intensity|Steady practice builds to a quiet crescendo of confidence.|Barqaror mashq ishonchning sokin kuchayishiga olib keladi.|climax, swell|diminuendo, ebb
+=criterion||
+noun|B2||mezon, o'lchov|A standard or principle by which something is judged|Clarity is the primary criterion for every example sentence.|Aniqlik har bir misol gap uchun asosiy mezondir.|standard, benchmark|
+=cryptic||
+adjective|C2||sirli, tushunarsiz|Mysterious, obscure, or hard to interpret|Avoid cryptic abbreviations inside learner-friendly glosses.|O'quvchiga qulay izohlar ichida sirli qisqartmalardan saqlaning.|enigmatic, obscure|plain, explicit
+=culminate||
+verb|C2||yakunlanmoq, cho'qqiga chiqmoq|To reach a climax or final point ("culminate in")|Six books culminate in a thorough, usable vocabulary archive.|Oltita kitob puxta va foydali lug'at arxivida yakunlanadi.|peak, conclude|begin, originate
+=culpable||
+adjective|C2||aybdor, javobgar|Deserving blame or responsibility for a fault|Nobody is culpable for a rare software glitch.|Kamdan-kam dasturiy nosozlik uchun hech kim aybdor emas.|blameworthy, guilty|innocent, blameless
+=cupidity||
+noun|C2||ochko'zlik, boylikka hirs|Greed for money or possessions|Open sharing outlasts narrow cupidity in learning communities.|Ochiq ulashish o'quv jamoalarida tor ochko'zlikdan uzoqroq yashaydi.|avarice, greed|generosity, altruism
+=curtail||
+verb|C2||qisqartirmoq, cheklamoq|To reduce or cut short before completion|Curtail late-night distractions so morning focus stays sharp.|Ertalabki diqqat tiniq qolishi uchun tungi chalg'ishlarni qisqartiring.|shorten, restrict|extend, expand
+=cynical||
+adjective|C2||kinoyali, ishonchsiz|Distrustful of sincerity or motives|Keep editorial feedback hopeful rather than cynical.|Tahrir fikr-mulohazasini kinoyali emas, umidbaxsh saqlang.|skeptical, sardonic|trusting, idealistic
+=daunting||
+adjective|C2||cho'chitadigan, murakkab|Seeming difficult or intimidating at first glance|A 600-word half-file feels far less daunting one unit at a time.|600 so'zli yarim fayl bir vaqtda bitta bobdan ancha oson tuyuladi.|intimidating, formidable|inviting, easy
+=dearth||
+noun|C2||tanqislik, kamchilik|A scarcity or insufficient supply|There is no dearth of reasons to keep reading daily.|Har kuni o'qishda davom etish uchun sabablar tanqisligi yo'q.|scarcity, shortage|abundance, surplus
+=debacle||
+noun|C2||halokat, mag'lubiyat|A sudden, complete failure or collapse|Clean backups prevent a minor typo from becoming a debacle.|Toza zaxira nusxalar kichik xatoning falokatga aylanishining oldini oladi.|fiasco, rout|triumph, success
+=debase||
+verb|C2||qadrsizlantirmoq, buzmoq|To lower in quality, value, or character|Sloppy shortcuts debase the clarity of a reference dictionary.|Pala-partish qisqa yo'llar ma'lumotnoma lug'atining aniqligini pasaytiradi.|degrade, corrupt|elevate, refine
+=debilitate||
+verb|C2||zaiflashtirmoq, holsizlantirmoq|To make weak or infirm physically or mentally|Exhaustion debilitates attention far faster than steady pacing.|Charchoq barqaror sur'atga qaraganda diqqatni ancha tez zaiflashtiradi.|weaken, drain|strengthen, fortify
+=decadent||
+adjective|C2||tanazzulga yuz tutgan, axloqan buzilgan|Marked by decay or self-indulgent luxury|Essays sometimes contrast frugal discipline with decadent excess.|Esselar ba'zan tejamkor intizomni ortiqcha dabdaba bilan solishtiradi.|decadent, self-indulgent|wholesome, austere
+=decimate||
+verb|C2||yo'q qilmoq, katta zarar yetkazmoq|To destroy a large proportion of something|Unchecked bugs can decimate an unbacked-up database.|Tekshirilmagan xatolar zaxiralanmagan bazani barbod qilishi mumkin.|devastate, wipe out|preserve, restore
+=decorous||
+adjective|C2||odobli, munosib|Polite, proper, and tasteful in behavior|Keep comments decorous and focused on the text.|Izohlarni odobli va matnga qaratilgan holda saqlang.|proper, seemly|improper, rowdy
+=decrepit||
+adjective|C2||eski-tuski, nuragan|Worn out or ruined from age or neglect|Replace decrepit study links with fresh, reliable sources.|Eski o'qish havolalarini yangi va ishonchli manbalar bilan almashtiring.|dilapidated, frail|sturdy, pristine
+=deference||
+noun|C2||hurmat, ehtirom|Humble submission and respect for another's judgment|Show deference to verified evidence during final checks.|Yakuniy tekshiruvlarda tasdiqlangan dalillarga hurmat ko'rsating.|respect, reverence|disrespect, defiance
+=defile||
+verb|C2||bulg'amoq, harom qilmoq|To sully, spoil, or treat without reverence|Keep clean archives free of spam or misleading edits.|Toza arxivlarni spam yoki chalg'ituvchi tahrirlardan xoli saqlang.|taint, desecrate|purify, hallow
+=definitive||
+adjective|C2||yakuniy, eng ishonchli|Most authoritative, complete, and final|Confirm line counts before calling a file definitive.|Faylni yakuniy deyishdan oldin satrlar sonini tasdiqlang.|conclusive, authoritative|tentative, provisional
+=deft||
+adjective|C2||mohir, chaqqon|Skillful, nimble, and clever in action|Deft editing trims extra words without losing warmth.|Mohir tahrirlash iliqlikni yo'qotmasdan ortiqcha so'zlarni qisqartiradi.|adroit, nimble|clumsy, inept
+=defunct||
+adjective|C2||faoliyati to'xtagan, eskirgan|No longer existing, working, or in use|Archive defunct drafts separately so active folders stay clean.|Faol papkalar toza qolishi uchun eskirgan qoralamalarni alohida arxivlang.|extinct, obsolete|active, operative
+=delegate||
+verb|C2||vakolat bermoq, topshirmoq|To assign authority or tasks to another person|Delegate final delimiter checks clearly across team members.|Yakuniy ajratgich tekshiruvlarini jamoa a'zolari o'rtasida aniq taqsimlang.|assign, deputize|retain, hoard
+=deleterious||
+adjective|C2||zararli, salbiy ta'sirli|Causing harm or damage, often subtly|Late-night cramming has a deleterious effect on recall.|Kechki yodlash eslab qolishga zararli ta'sir ko'rsatadi.|harmful, detrimental|beneficial, salutary
+=delineate||
+verb|C2||aniq tasvirlamoq, chegaralamoq|To describe or outline precisely|Delineate the nine fields clearly before generating rows.|Satrlar yaratishdan oldin to'qqizta maydonni aniq belgilang.|outline, depict|obscure, blur
+=delude||
+verb|C2||aldamchi umidga solmoq|To deceive oneself or others into false belief|Don't delude yourself into skipping proofreading on long lists.|Uzun ro'yxatlarda o'qib chiqishni o'tkazib yuborishga o'zingizni ishontirmang.|deceive, mislead|enlighten, disabuse
+=demagogue||
+noun|C2||demagog, yolg'on va'dachi|A leader appealing to raw emotion and prejudice|Clear facts resist empty demagoguery in public debate.|Ommaviy bahslarda aniq faktlar quruq demagogiyaga qarshi turadi.|agitator, rabble-rouser|statesman
+=demean||
+verb|C2||kamsitmoq, obro'sini tushirmoq|To lower dignity or respectability|Constructive coaching improves drafts without demeaning the writer.|Foydali murabbiylik yozuvchini kamsitmasdan qoralamalarni yaxshilaydi.|degrade, belittle|elevate, honor
+=demur||
+verb|C2||e'tiroz bildirmoq, ikkilanmoq|To raise objections or hesitate politely|Nobody demurred when we split the book into two halves.|Kitobni ikki yarmga bo'lganimizda hech kim e'tiroz bildirmadi.|object, demur|acquiesce, agree
+=denigrate||
+verb|C2||qoralash, obro'sizlantirmoq|To criticize unfairly or belittle someone's work|Focus on accurate fixes rather than denigrating earlier attempts.|Avvalgi urinishlarni qoralash o'rniga aniq tuzatishlarga e'tibor qarating.|belittle, disparage|extol, praise
+=denizen||
+noun|C2||aholi, yashovchi|An inhabitant or frequent visitor of a place|Quiet morning readers are familiar denizens of the library.|Tinch tonggi o'quvchilar kutubxonaning tanish mehmonlaridir.|inhabitant, dweller|alien, visitor
+=denote||
+verb|C2||anglatmoq, bildirmoq|To be a sign of or mean explicitly|Pipes denote field boundaries inside every entry row.|Chiziqlar har bir yozuv satri ichidagi maydon chegaralarini bildiradi.|indicate, signify|conceal, mask
+=deplete||
+verb|C1||tugatmoq, kamaytirmoq|To exhaust a supply, energy store, or resource|Protect morning focus so heavy tasks don't deplete it.|Og'ir vazifalar ertalabki diqqatni tugatmasligi uchun uni asrang.|drain, exhaust|replenish, restore
+=deprecate||
+verb|C2||qoralamoq, ma'qullamaslik|To express strong disapproval of something|Careful editors deprecate inconsistent spacing across files.|Ehtiyotkor muharrirlar fayllar bo'ylab nomuvofiq oraliqni ma'qullamaydi.|disapprove, deplore|approve, endorse
+=deride||
+verb|C2||masxara qilmoq, kulmoq|To mock or ridicule scornfully|Support learners kindly; never deride early mistakes.|O'rganuvchilarni mehribonlik bilan qo'llab-quvvatlang; ilk xatolarni masxara qilmang.|ridicule, mock|praise, respect
+=derogatory||
+adjective|C2||haqoratli, kamsituvchi|Showing a critical or disrespectful attitude|Keep all feedback polite and free of derogatory remarks.|Barcha fikr-mulohazalarni muloyim va kamsituvchi so'zlardan xoli saqlang.|disparaging, pejorative|complimentary, laudatory
+=desiccate||
+verb|C2||quritmoq, suvsizlantirmoq|To dry out thoroughly or remove moisture|Store paper archives away from dampness without desiccating them.|Qog'oz arxivlarni namlikdan uzoqda, ammo haddan tashqari quritmasdan saqlang.|dehydrate, dry|hydrate, soak
+=desolate||
+adjective|C2||kimsasiz, huvillagan|Empty, bleak, and abandoned; or deeply lonely|A quiet park at dawn feels peaceful rather than desolate.|Tongdagi tinch bog' huvillagan emas, osoyishta tuyuladi.|bleak, barren|lush, bustling
+=despot||
+noun|C2||zolim hukmdor, diktator|A ruler with absolute, oppressive power|History records how unchecked despots fall to reform.|Tarix nazoratsiz zolimlar islohotlar oldida qanday qulashini qayd etadi.|tyrant, autocrat|
+=destitute||
+adjective|C2||muhtoj, hech narsasiz|Lacking basic necessities of food, shelter, or money|Community shelters aid destitute families with warmth and care.|Hamjamiyat boshpanalari muhtoj oilalarga iliqlik va g'amxo'rlik ko'rsatadi.|impoverished, penniless|affluent, wealthy
+=desultory||
+adjective|C2||tartibsiz, uzuq-yuluq|Lacking a clear plan, enthusiasm, or steady direction|Desultory cramming fades quickly; steady short reviews last.|Tartibsiz yodlash tez unutiladi; barqaror qisqa takrorlashlar uzoq saqlanadi.|haphazard, aimless|systematic, methodical
+=deter||
+verb|C1||to'xtatmoq, oldini olmoq|To discourage someone from acting through fear or difficulty|Clear templates deter formatting errors before they happen.|Aniq shablonlar formatlash xatolarining oldini oladi.|discourage, prevent|encourage, spur
+=detrimental||
+adjective|C2||zararli, salbiy|Tending to cause harm or damage|Skipping sleep is detrimental to vocabulary retention.|Uyquni o'tkazib yuborish lug'atni eslab qolishga zararli.|harmful, injurious|beneficial, favorable
+=deviate||
+verb|C2||og'ishmoq, chetga chiqmoq|To depart from an established standard, path, or rule|Do not deviate from the nine-field rule inside export files.|Eksport fayllari ichida to'qqiz maydonli qoidadan chetga chiqmang.|diverge, stray|conform, adhere
+=devious||
+adjective|C2||ayyor, egrilik qiladigan|Showing skillful deceit or indirectness|Transparent rules keep workflows honest and free of devious tricks.|Shaffof qoidalar ish jarayonini halol va ayyorliklardan xoli saqlaydi.|wily, underhanded|candid, straightforward
+=diatribe||
+noun|C2||keskin tanqid, hujum|A bitter, abusive criticism or speech|Calm revisions fix issues far better than an angry diatribe.|G'azabli tanqiddan ko'ra bosiq tuzatishlar muammolarni yaxshiroq hal qiladi.|tirade, harangue|eulogy, praise
+=dichotomy||
+noun|C2||dikotomiya, ikkiga bo'linish|A division between two contrasting things or ideas|Balance reading and recall rather than treating them as a dichotomy.|Mutolaa va eslashni qarama-qarshilik emas, muvozanatda saqlang.|division, duality|unity, synthesis
+=didactic||
+adjective|C2||pand-nasihatli, o'rgatuvchi|Intended to teach, often in a moralizing way|Keep example sentences natural rather than overly didactic.|Misol gaplarni haddan tashqari pand-nasihatli emas, tabiiy saqlang.|instructive, preachy|entertaining
+=diffident||
+adjective|C2||tortinchoq, o'ziga ishonchsiz|Modest or shy because of a lack of self-confidence|Short speaking drills help diffident learners find their voice.|Qisqa nutq mashqlari tortinchoq o'rganuvchilarga o'z ovozini topishga yordam beradi.|shy, hesitant|confident, assertive
+=digress||
+verb|C2||mavzudan chetga chiqmoq|To wander away from the main subject in speech or writing|Stay focused on each word's meaning; don't digress into trivia.|Har bir so'zning ma'nosiga diqqat qiling; mayda tafsilotlarga chetga chiqmang.|stray, ramble|stay on topic
+=dilatory||
+adjective|C2||sekin, kechiktiruvchi|Slow to act or intended to cause delay|Avoid dilatory habits; finish one short check each evening.|Kechiktiruvchi odatlardan saqlaning; har oqshom bitta qisqa tekshiruvni tugating.|tardy, sluggish|prompt, diligent
+=dilettante||
+noun|C2||havaskor, yuzaki qiziqquvchi|Someone dabbling in a field without deep commitment|Serious readers build habits over time rather than staying dilettantes.|Jiddiy o'quvchilar vaqt o'tishi bilan odatlar shakllantiradi.|dabbler, amateur|specialist, authority
+=diligent||
+adjective|C1||tirishqoq, mehnatsevar|Showing steady, careful, and persistent effort|Diligent proofreading keeps large dictionaries clean and reliable.|Tirishqoq o'qib chiqish katta lug'atlarni toza va ishonchli saqlaydi.|industrious, assiduous|negligent, lazy
+=diminutive||
+adjective|C2||mitti, kichkina|Extremely small in size|A diminutive pocket notebook fit easily inside his coat.|Mittigina cho'ntak daftarchasi uning paltosiga oson sig'di.|tiny, petite|gigantic, huge
+=dirge||
+noun|C2||marsiy, motam qo'shig'i|A mournful song or lament for the dead|Soft music at the ceremony sounded like a quiet dirge.|Marosimdagi mayin musiqa sokin motam kuyidek eshitildi.|lament, elegy|paean, celebration
+=disabuse||
+verb|C2||noto'g'ri fikrdan qaytarmoq|To free someone from a false belief or misconception|Clear examples disabuse learners of literal translation habits.|Aniq misollar o'rganuvchilarni so'zma-so'z tarjima odatidan qaytaradi.|enlighten, correct|delude, mislead
+=discern||
+verb|C2||farqlamoq, ilg'amoq|To perceive or recognize something clearly|Careful readers discern subtle differences between near synonyms.|Ehtiyotkor o'quvchilar yaqin sinonimlar orasidagi nozik farqlarni ilg'aydi.|perceive, distinguish|overlook, miss
+=discomfit||
+verb|C2||sarosimaga solmoq, noqulay qilmoq|To make someone feel uneasy or embarrassed|A friendly check fixes typos without discomfiting the writer.|Do'stona tekshiruv yozuvchini noqulay qilmasdan xatolarni tuzatadi.|fluster, disconcert|compose, reassure
+=discord||
+noun|C2||kelishmovchilik, nizo|Lack of agreement, harmony, or musical consonance|Uniform templates prevent formatting discord across teams.|Bir xil shablonlar jamoalar o'rtasida formatlash kelishmovchiligining oldini oladi.|strife, disharmony|harmony, concord
+=discrepancy||
+noun|C2||nomuvofiqlik, tafovut|An unexpected difference between two counts or facts|A quick audit catches any discrepancy in entry counts.|Tezkor tekshiruv yozuvlar sonidagi har qanday tafovutni ushlaydi.|inconsistency, variance|agreement, match
+=discretion||
+noun|C1||mulohazalilik, ehtiyotkorlik|Careful judgment and freedom to decide wisely|Use discretion when sharing personal notes or drafts.|Shaxsiy qaydlar yoki qoralamalarni ulashishda ehtiyotkorlik bilan ish tuting.|prudence, tact|recklessness, indiscretion
+=discursive||
+adjective|C2||mavzudan mavzuga o'tuvchi|Digressing from point to point in a rambling way|Keep dictionary definitions crisp rather than discursive.|Lug'at ta'riflarini sochiluvchan emas, aniq saqlang.|rambling, digressive|concise, focused
+=disdain||
+noun|C2||mensimaslik, nafrat|Scornful lack of respect for someone or something|Respect learners' efforts; avoid disdain for early slips.|O'rganuvchilar harakatini hurmat qiling; ilk xatolarga mensimaslik bilan qaramang.|contempt, scorn|respect, admiration
+=disheveled||
+adjective|C2||to'zg'igan, tartibsiz|Untidy, rumpled, or messy in appearance|Tidy up disheveled notes into clean single-line entries.|Tartibsiz qaydlarni toza bir satrli yozuvlarga keltiring.|unkempt, rumpled|neat, groomed
+=disparage||
+verb|C2||kamsitmoq, yerga urmoq|To speak of someone or something as unimportant|Fair editors critique text without disparaging the author.|Adolatli muharrirlar muallifni kamsitmasdan matnni tahlil qiladi.|belittle, deprecate|extol, praise
+=disparate||
+adjective|C2||mutlaqo farqli, bir-biriga mos kelmaydigan|Fundamentally different and distinct in kind|Consistent delimiters unite disparate units into one clean archive.|Izchil ajratgichlar har xil boblarni bitta toza arxivga birlashtiradi.|divergent, dissimilar|alike, homogeneous
+=dispassionate||
+adjective|C2||xolis, hissiyotsiz|Not influenced by strong emotion; objective|A dispassionate review spots formatting errors immediately.|Xolis ko'rib chiqish formatlash xatolarini darhol payqaydi.|objective, impartial|passionate, biased
+=disseminate||
+verb|C2||tarqatmoq, keng yoymoq|To spread information, ideas, or resources widely|Open archives disseminate clear vocabulary lists to learners.|Ochiq arxivlar aniq lug'at ro'yxatlarini o'rganuvchilarga tarqatadi.|circulate, distribute|suppress, withhold
+=dissent||
+noun|C2||norozilik, fikr farqi|Disagreement with an official view or majority|Respectful dissent helps refine standards before final release.|Hurmatli fikr farqi yakuniy chiqarishdan oldin mezonlarni sayqallaydi.|opposition, discord|consensus, assent
+=dissipate||
+verb|C2||tarqalmoq, yo'qolmoq|To disperse, scatter, or fade away gradually|Morning fog dissipated as warm sunlight reached the valley.|Iliq quyosh nuri vodiyga yetgach, tonggi tuman tarqaldi.|disperse, evaporate|accumulate, gather
+=dissonance||
+noun|C2||dissonans, nomuvofiqlik|Lack of harmony between sounds, ideas, or actions|Mixed delimiters create visual dissonance in plain-text tables.|Aralash ajratgichlar oddiy matnli jadvallarda vizual nomuvofiqlik yaratadi.|discord, clash|harmony, consonance
+=distend||
+verb|C2||shishmoq, kengaymoq|To swell or stretch outward from pressure|Avoid distending short definitions with unnecessary clauses.|Qisqa ta'riflarni keraksiz jumlalar bilan shishirmang.|swell, inflate|shrink, contract
+=distrait||
+adjective|C2||parokanda, xayolchan|Absent-minded or distracted by worry|Take a short break if fatigue leaves you distrait.|Charchoq sizni xayolchan qilsa, qisqa tanaffus qiling.|distracted, preoccupied|attentive, focused
+=diurnal||
+adjective|C2||kunduzgi, sutkalik|Active or occurring during the daytime|Songbirds are mostly diurnal, resting quietly after dusk.|Sayroqi qushlar asosan kunduzgi bo'lib, shomdan keyin tinch dam oladi.|daytime, daily|nocturnal
+=diverge||
+verb|C2||tarmoqlanmoq, farqlanmoq|To separate in different directions or opinions|Keep core definitions aligned even when example scenes diverge.|Misol sahnalari farqlansa ham, asosiy ta'riflarni mos saqlang.|branch, differ|converge, align
+=divest||
+verb|C2||mahrum qilmoq, voz kechmoq|To rid oneself of property, power, or clutter|Divest old drafts of clutter before merging final parts.|Yakuniy qismlarni birlashtirishdan oldin eski qoralamalarni tozalandiring.|strip, shed|acquire, retain
+=docile||
+adjective|C2||yuvosh, itoatkor|Ready to accept instruction and easy to manage|Docile pets settled calmly beside the reading table.|Yuvosh uy hayvonlari o'qish stoli yonida tinch joylashdi.|tractable, compliant|stubborn, unruly
+=dogmatic||
+adjective|C2||dogmatik, qotib qolgan|Inclined to lay down principles as unquestionably true|Prefer practical evidence over dogmatic claims in editing.|Tahrirda dogmatik da'volardan ko'ra amaliy dalillarni afzal ko'ring.|doctrinaire, rigid|open-minded, flexible
+=doleful||
+adjective|C2||g'amgin, ma'yus|Expressing sorrow, mournfulness, or gloom|A doleful melody drifted from the quiet corner room.|Tinch burchakdagi xonadan ma'yus ohang taraldi.|mournful, lugubrious|cheerful, joyous
+=dolorous||
+adjective|C2||azobli, qayg'uli|Full of pain or sorrow|The story's dolorous opening gave way to quiet hope.|Hikoyaning qayg'uli boshlanishi sokin umidga o'rin berdi.|sorrowful, woeful|joyous, gleeful
+=dormant||
+adjective|C2||uyqudagi, harakatsiz|Temporarily inactive or resting before growth|Good notes keep vocabulary from lying dormant between reviews.|Yaxshi qaydlar takrorlashlar orasida lug'atning faol qolishini ta'minlaydi.|latent, inactive|active, awake
+=dour||
+adjective|C2||qovog'i soliq, jiddiy|Stern, gloomy, or severe in expression|A warm greeting softens even the most dour meeting.|Iliq salomlashuv hatto eng jiddiy uchrashuvni ham yumshatadi.|grim, sullen|cheerful, genial
+=droll||
+adjective|C2||hazilomuz, qiziqarli|Curious or amusing in an odd, dry way|A droll example sentence keeps review light and memorable.|Hazilomuz misol gap takrorlashni yengil va esda qolarli qiladi.|witty, whimsical|solemn, humorless
+=dubious||
+adjective|C1||shubhali, ishonchsiz|Hesitating or doubtful about truth or quality|Replace dubious translations with verified everyday glosses.|Shubhali tarjimalarni tekshirilgan kundalik izohlar bilan almashtiring.|doubtful, skeptical|certain, credible
+=dulcet||
+adjective|C2||yoqimli, mayin|Sweet and soothing to the ear|Dulcet acoustic notes helped calm our late evening study.|Mayin akustik sadolar kechki o'qishimizni tinchlantirishga yordam berdi.|melodious, harmonious|harsh, grating
+=duplicity||
+noun|C2||ikkiyuzlamachilik, aldov|Deceitfulness in speech or conduct|Honest formatting leaves zero room for duplicity.|Halol formatlash ikkiyuzlamachilikka mutlaqo o'rin qoldirmaydi.|deceit, double-dealing|sincerity, candor
+=ebullient||
+adjective|C2||jo'shqin, hayajonli|Cheerful, enthusiastic, and full of energy|Ebullient learners energize every study group discussion.|Jo'shqin o'rganuvchilar har bir o'qish guruhi muhokamasini jonlantiradi.|exuberant, buoyant|apathetic, gloomy
+=eccentric||
+adjective|C2||noodatiy, g'alati|Unconventional and slightly strange in behavior|An eccentric study habit still works if it stays consistent.|Noodatiy o'qish odati ham izchil bo'lsa, yaxshi natija beradi.|quirky, unconventional|conventional, normal
+=eclectic||
+adjective|C2||eklektik, tanlab olingan|Selecting ideas or styles from many diverse sources|An eclectic reading diet broadens natural vocabulary fast.|Turli manbalardan olingan mutolaa tabiiy lug'atni tez kengaytiradi.|diverse, selective|uniform, narrow
+=edify||
+verb|C2||ma'rifatli qilmoq, o'rgatmoq|To instruct or improve morally and intellectually|Clear, grounded glosses edify learners without overwhelming them.|Aniq va asosli izohlar o'rganuvchilarni qiynamasdan ma'rifatli qiladi.|enlighten, instruct|confuse, mislead
+=efface||
+verb|C2||o'chirmoq, yo'qotmoq|To rub out or make inconspicuous|Time and practice efface initial hesitation with new words.|Vaqt va mashq yangi so'zlardagi ilk ikkilanishni yo'qotadi.|erase, obliterate|preserve, highlight
+=effervescent||
+adjective|C2||jo'shqin, quvnoq|Bubbly, lively, and full of high spirits|Effervescent energy kept our short review session brisk.|Jo'shqin quvvat qisqa takrorlash sessiyamizni tetik saqladi.|vivacious, sparkling|flat, sluggish
+=efficacious||
+adjective|C2||samarali, ta'sirchan|Effective in producing the intended result|Spaced ten-minute reviews are remarkably efficacious for recall.|Oraliq o'n daqiqalik takrorlashlar eslab qolish uchun juda samarali.|effective, potent|ineffective, futile
+=effigy||
+noun|C2||timsol, haykalcha|A rough sculpture or model representing a person|Historical exhibits sometimes display models and effigies.|Tarixiy ko'rgazmalar ba'zan maketlar va timsollarni namoyish etadi.|figure, dummy|
+=effrontery||
+noun|C2||surbetlik, betgachoparlik|Shameless boldness or impudence|Honest editors correct slips openly instead of showing effrontery.|Halol muharrirlar surbetlik o'rniga xatolarni ochiq tuzatadi.|audacity, impudence|modesty, deference
+=effusive||
+adjective|C2||jo'shib ketuvchi, samimiy|Expressing feelings warmly and without restraint|Effusive thanks greeted the team after finishing Book 6.|Oltinchi kitob tugagach, jamoani jo'shqin minnatdorlik kutib oldi.|gushing, demonstrative|reserved, restrained
+=egalitarian||
+adjective|C2||teng huquqli, adolatli|Believing in equal rights and opportunities for all|Egalitarian study spaces welcome learners at every level.|Teng huquqli o'qish muhiti har darajadagi o'rganuvchini qabul qiladi.|equalitarian, democratic|elitist, hierarchical
+=egregious||
+adjective|C2||juda qo'pol, ko'zga tashlanadigan|Outstandingly bad, shocking, or obvious|A quick line check catches egregious formatting errors fast.|Tezkor satr tekshiruvi qo'pol formatlash xatolarini tez ushlaydi.|flagrant, atrocious|minor, commendable
+=elated||
+adjective|C2||quvonchga to'la, shod|Ecstatically happy and proud|Learners feel elated when six full books are organized cleanly.|Oltita to'liq kitob toza tartiblanganda o'rganuvchilar shodlanadi.|ecstatic, thrilled|dejected, gloomy
+=elegy||
+noun|C2||marsiy, motam she'ri|A poem or song of sorrow, especially for the dead|The quiet elegy honored a beloved teacher's memory.|Sokin marsiy sevimli o'qituvchining xotirasini e'zozladi.|dirge, lament|paean, ode
+=elicit||
+verb|C2||undamoq, keltirib chiqarmoq|To draw out a response, fact, or feeling|Natural example sentences elicit clear understanding immediately.|Tabiiy misol gaplar darhol aniq tushunishni yuzaga keltiradi.|evoke, extract|suppress, conceal
+=elucidate||
+verb|C2||oydinlashtirmoq, tushuntirmoq|To make something clear and easy to understand|Concise synonyms elucidate subtle word meanings cleanly.|Ixcham sinonimlar nozik so'z ma'nolarini toza oydinlashtiradi.|clarify, explain|obscure, confuse
+=elusive||
+adjective|C2||tutilmas, qiyin topiladigan|Difficult to find, catch, or remember clearly|Spaced review turns elusive idioms into reliable habits.|Oraliq takrorlash tutilmas iboralarni ishonchli odatlarga aylantiradi.|evasive, fleeting|tangible, accessible
+=emaciated||
+adjective|C2||ozib ketgan, holdan toygan|Abnormally thin or weak from illness or hunger|Rescue shelters nurse weak animals back to healthy strength.|Qutqaruv markazlari zaif hayvonlarni sog'lom kuchga qaytaradi.|gaunt, skeletal|plump, robust
+=emanate||
+verb|C2||taralmoq, kelib chiqmoq|To issue forth or originate from a source|Calm confidence emanates from steady daily preparation.|Bosiq ishonch barqaror kundalik tayyorgarlikdan taraladi.|radiate, stem|absorb, conceal
+=embellish||
+verb|C2||bezamoq, bo'rttirib ko'rsatmoq|To decorate with ornament or exaggerate a story|Keep definitions clear without embellishing them with fluff.|Ta'riflarni ortiqcha bezaklarsiz aniq saqlang.|adorn, garnish|strip, simplify
+=embezzle||
+verb|C2||o'zlashtirib olmoq, talon-taroj qilmoq|To steal funds entrusted to one's care|Strict audits protect public budgets from embezzlement.|Qat'iy tekshiruvlar davlat byudjetini talon-tarojdan himoya qiladi.|misappropriate, purloin|
+=embroil||
+verb|C2||chigallashtirmoq, jalb qilmoq|To involve deeply in conflict or trouble|Keep study notes focused and never embroil them in drama.|O'qish qaydlarni maqsadga yo'naltiring va ularni tortishuvga aralashtirmang.|entangle, mire|extricate, free
+=emend||
+verb|C2||matndagi xatoni tuzatmoq|To correct or revise a text scholarly|Careful editors emend typos while preserving original meaning.|Ehtiyotkor muharrirlar asl ma'noni saqlab, xatolarni tuzatadi.|correct, rectify|corrupt, mar
+=emeritus||
+adjective|C2||faxriy (nafaqadagi professor)|Retired while retaining an honorary title|The professor emeritus still mentored weekly reading circles.|Faxriy professor hali ham haftalik o'qish davralariga ustozlik qilardi.|retired-honorable|active, incumbent
+=emulate||
+verb|C2||taqlid qilmoq, o'rnak olmoq|To imitate with effort to equal or surpass|Emulate clear, concise writers when drafting new entries.|Yangi yozuvlar yozayotganda aniq va ixcham yozuvchilardan o'rnak oling.|imitate, rival|ignore, shun
+=encomium||
+noun|C2||madhiya, yuksak maqtov|Warm, enthusiastic praise or tribute|A brief encomium closed the book launch evening.|Qisqa maqtov so'zi kitob taqdimoti oqshomini yakunladi.|panegyric, tribute|diatribe, censure
+=encroach||
+verb|C2||tajovuz qilmoq, chegaradan o'tmoq|To intrude gradually on territory, rights, or time|Protect morning review blocks so errands don't encroach.|Yumushlar xalaqit bermasligi uchun ertalabki takrorlash bloklarini asrang.|intrude, infringe|withdraw, respect
+=encumber||
+verb|C2||og'irlashtirmoq, to'sqinlik qilmoq|To burden, impede, or weigh down|Don't encumber clean rows with extra tags or notes.|Toza satrlarni ortiqcha teglar yoki qaydlarsiz saqlang.|burden, hamper|free, unburden
+=endemic||
+adjective|C2||mahalliy, doimiy tarqalgan|Native to or regularly found in a specific region|Unique flora is often endemic to isolated islands.|Noyob o'simlik dunyosi ko'pincha olis orollarga xos bo'ladi.|indigenous, native|cosmopolitan, foreign
+=enervate||
+verb|C2||holdan toydirmoq, zaiflashtirmoq|To drain energy, vigor, or vitality|Skipping breaks can enervate afternoon reading focus.|Tanaffuslarni o'tkazib yuborish tushdan keyingi mutolaa diqqatini zaiflashtiradi.|debilitate, sap|invigorate, energize
+=enfranchise||
+verb|C2||huquq bermoq, ozod qilmoq|To grant voting rights or citizenship freedom|Civic reforms gradually enfranchised wider communities.|Fuqarolik islohotlari kengroq jamoalarga huquq berdi.|empower, liberate|disenfranchise, subjugate
+=engender||
+verb|C2||yuzaga keltirmoq, tug'dirmoq|To produce, cause, or give rise to|Steady daily habits engender calm confidence in exams.|Barqaror kundalik odatlar imtihonlarda bosiq ishonch tug'diradi.|generate, spawn|quell, extinguish
+=enigma||
+noun|C2||jumboq, sir|Something mysterious or hard to explain|Without context, idioms can look like a small enigma.|Kontekstsiz iboralar kichik jumboqdek ko'rinishi mumkin.|mystery, riddle|clarity, answer
+=ennoble||
+verb|C2||ulug'lamoq, yuksaltirmoq|To elevate in dignity, nobility, or character|Generous mentorship ennobles every learning community.|Saxiy ustozlik har bir o'quv jamoasini yuksaltiradi.|elevate, dignify|debase, degrade
+=ennui||
+noun|C2||zerikish, loqaydlik|Listlessness and dissatisfaction from lack of interest|Varied short exercises keep study ennui far away.|Turli qisqa mashqlar o'qishdagi zerikishni uzoq tutadi.|boredom, tedium|enthusiasm, zest
+=ensconce||
+verb|C2||joylashib olmoq, o'rnashmoq|To settle comfortably and securely in a place|She ensconced herself in a quiet armchair with tea.|U choy bilan tinch kresloga qulay joylashib oldi.|settle, establish|dislodge, oust
+=ensue||
+verb|C2||natijada sodir bo'lmoq, ergashmoq|To happen afterward as a result|Clean formatting ensued once every row matched nine fields.|Har bir satr to'qqizta maydonga mos kelgach, toza formatlash yuzaga keldi.|follow, result|precede, avert
+=enthrall||
+verb|C2||maftun etmoq, rom etmoq|To capture the fascinated attention of someone|Vivid storytelling can enthrall readers for hours.|Yorqin hikoya qilish o'quvchilarni soatlab maftun etishi mumkin.|captivate, enchant|bore, repel
+=ephemeral||
+adjective|C2||o'tkinchi, qisqa umrli|Lasting for a very short time|Viral trends are ephemeral; plain-text archives endure.|Virusli odatlar o'tkinchi; oddiy matnli arxivlar uzoq saqlanadi.|transient, fleeting|perpetual, enduring
+=epicure||
+noun|C2||nozikta'm gurman|Someone with refined tastes in food and drink|The epicure appreciated the fresh aroma of roasted herbs.|Gurman qovurilgan ko'katlarning yangi iforini qadrladi.|gourmet, gastronome|ascetic
+=epigram||
+noun|C2||epigramma, qisqa o'tkir so'z|A short, witty, pointed poem or remark|A clever epigram often captures a whole essay's theme.|Topqir ibora ko'pincha butun insho mavzusini ifodalaydi.|quip, aphorism|
+=epilogue||
+noun|C2||epilog, xotima|A short concluding section at the end of a book|A brief epilogue tied the six-book project together cleanly.|Qisqa xotima olti kitoblik loyihani toza bog'ladi.|afterword, conclusion|prologue, preface
+=epitome||
+noun|C2||timsol, eng yaqqol namuna|A person or thing representing a quality in pure form|Steady, calm revision is the epitome of good editing.|Barqaror va bosiq qayta ishlash yaxshi tahrirning eng yaqqol namunasidir.|embodiment, quintessence|antithesis
+=equanimity||
+noun|C2||xotirjamlik, bosiqlik|Mental calmness and composure under stress|Equanimity helps editors fix errors without panic.|Xotirjamlik muharrirlarga vahimasiz xatolarni tuzatishga yordam beradi.|composure, serenity|agitation, panic
+=equitable||
+adjective|C2||adolatli, xolis|Fair, impartial, and reasonable to all|Equitable guidelines give every contributor a clear voice.|Adolatli ko'rsatmalar har bir ishtirokchiga aniq ovoz beradi.|fair, just|inequitable, biased
+=equivocal||
+adjective|C2||ikki ma'noli, noaniq|Open to more than one interpretation; ambiguous|Avoid equivocal glosses; pick the clearest everyday sense.|Ikki ma'noli izohlardan saqlaning; eng aniq kundalik ma'noni tanlang.|ambiguous, evasive|unequivocal, clear
+=erratic||
+adjective|C1||tartibsiz, beqaror|Not even or regular in pattern, speed, or quality|Erratic study bursts fade fast; steady ten-minute blocks last.|Beqaror o'qish tez unutiladi; barqaror o'n daqiqalik bloklar uzoq saqlanadi.|irregular, unpredictable|steady, consistent
+=erroneous||
+adjective|C1||noto'g'ri, xato|Incorrect, false, or based on a mistake|Quick checks catch erroneous delimiters before export.|Tezkor tekshiruvlar eksportdan oldin noto'g'ri ajratgichlarni ushlaydi.|mistaken, false|accurate, valid
+=erudite||
+adjective|C2||bilimli, olimona|Having or showing great scholarly knowledge|Erudite notes still sound best when written plainly.|Olimona qaydlar ham sodda yozilganda eng yaxshi eshitiladi.|learned, scholarly|ignorant, unlettered
+=esoteric||
+adjective|C2||tor doiradagi, maxsus|Intended for or understood by only a small group|Prefer accessible wording over esoteric jargon in learner decks.|O'quvchi to'plamlarida maxsus jargon o'rniga tushunarli so'zlarni afzal ko'ring.|arcane, recondite|common, exoteric
+=espouse||
+verb|C2||qo'llab-quvvatlamoq, qabul qilmoq|To adopt or support a cause, theory, or belief|Our workflow espouses simplicity, accuracy, and daily consistency.|Ish jarayonimiz soddalik, aniqlik va kundalik izchillikni qo'llab-quvvatlaydi.|adopt, champion|reject, oppose
+=ethereal||
+adjective|C2||nozik, samoviy, yengil|Extremely delicate, light, or otherworldly|Soft morning mist gave the valley an ethereal glow.|Mayin tonggi tuman vodiyga nozik samoviy yog'du berdi.|delicate, celestial|earthly, heavy
+=eulogy||
+noun|C2||madhiya, maqtov nutqi|A speech or writing praising someone, especially after death|Friends delivered a warm eulogy honoring her kindness.|Do'stlari uning mehribonligini sharaflab iliq nutq so'zladilar.|tribute, encomium|diatribe, condemnation
+=euphemism||
+noun|C2||evfemizm, yumshoq ifoda|A mild word substituted for a harsh or blunt one|Clear, honest terms often beat vague euphemisms.|Aniq va halol atamalar ko'pincha noaniq yumshoq ifodalardan ustun.|understatement, delicacy|bluntness
+=euphony||
+noun|C2||evfoniya, ohangdorlik|Pleasing, harmonious sound in speech or music|Balanced syllables give good prose natural euphony.|Muvozanatli bo'g'inlar yaxshi nasrga tabiiy ohangdorlik beradi.|harmony, melodiousness|cacophony, discord
+=evanescent||
+adjective|C2||tez yo'qoladigan, o'tkinchi|Vanishing quickly like vapor or memory|Unreviewed cramming is evanescent; spaced practice endures.|Takrorlanmagan yodlash o'tkinchi; oraliq mashq uzoq saqlanadi.|fleeting, transient|permanent, enduring
+=evince||
+verb|C2||namoyon etmoq, ko'rsatmoq|To reveal or demonstrate clearly by behavior or facts|Clean formatting evinces respect for readers' time.|Toza formatlash o'quvchilar vaqtiga hurmatni namoyon etadi.|display, manifest|conceal, suppress
+=exacerbate||
+verb|C2||yanada og'irlashtirmoq|To make a problem, bad feeling, or situation worse|Rushed bulk edits exacerbate small formatting errors.|Shoshilinch ommaviy tahrirlar kichik formatlash xatolarini yanada og'irlashtiradi.|aggravate, worsen|alleviate, soothe
+=exacting||
+adjective|C2||talabchan, sinchkov|Making great demands on skill, care, or attention|Exacting delimiter checks keep exports error-free.|Talabchan ajratgich tekshiruvlari eksportni xatosiz saqlaydi.|demanding, rigorous|lenient, lax
+=exasperate||
+verb|C2||qattiq g'azablantirmoq|To irritate or frustrate intensely|Broken line endings can exasperate anyone importing data.|Buzilgan satr oxirlari ma'lumot import qilayotgan har kimni asabiylashtiradi.|infuriate, exasperate|soothe, appease
+=excoriate||
+verb|C2||keskin tanqid qilmoq|To censure or criticize severely in speech or print|Constructive edits improve text far better than excoriating it.|Foydali tahrirlar matnni keskin tanqid qilishdan ko'ra yaxshiroq yaxshilaydi.|castigate, lambaste|praise, laud
+=execrable||
+adjective|C2||jirkanch, juda yomon|Extremely bad, detestable, or poor in quality|Fix execrable spacing slips before sharing any draft.|Qoralamani ulashishdan oldin juda yomon oraliq xatolarini tuzating.|abominable, wretched|superb, admirable
+=exhort||
+verb|C2||undamoq, da'vat qilmoq|To urge or advise earnestly with strong encouragement|Guides exhort learners to keep small daily review habits.|Qo'llanmalar o'rganuvchilarni kichik kundalik takrorlash odatiga undaydi.|urge, admonish|discourage, dissuade
+=exigency||
+noun|C2||zarurat, shoshilinch holat|An urgent need or demand requiring prompt action|Backups prepare teams for unexpected exigencies.|Zaxira nusxalar jamoalarni kutilmagan zaruratlarga tayyorlaydi.|urgency, necessity|
+=exiguous||
+adjective|C2||juda kam, qashshoq|Scanty, meager, or slender in amount|An exiguous example leaves learners unsure how to use a word.|Juda kam misol o'rganuvchini so'zni ishlatishda ikkilantiradi.|meager, scanty|copious, abundant
+=exonerate||
+verb|C2||oqlamoq, aybsiz deb topmoq|To clear from blame, accusation, or fault|Row logs exonerated the script after a stray space appeared.|Ortiqcha bo'shliq ko'ringach, satr jurnallari skriptni oqladi.|absolve, vindicate|incriminate, blame
+=expatriate||
+noun|C2||muhojir, vatandan tashqarida yashovchi|A person living outside their native country|Expatriate readers often share helpful notes on idioms.|Xorijdagi o'quvchilar ko'pincha iboralar haqida foydali qaydlar ulashadi.|emigre, exile|native, citizen
+=expedient||
+adjective|C2||maqsadga muvofiq, vaqtinchalik|Convenient and practical, though possibly not principled|An expedient shortcut can still break long-term consistency.|Vaqtinchalik qisqa yo'l ham uzoq muddatli izchillikni buzishi mumkin.|politic, advantageous|imprudent, principled
+=expiate||
+verb|C2||gunohini yuvmoq, tovon to'lamoq|To make amends or pay penance for a wrongdoing|Prompt corrections and honest notes expiate minor slips.|Tezkor tuzatishlar va halol izohlar kichik xatolarni yuvadi.|atone, redeem|
+=explicate||
+verb|C2||batafsil tushuntirmoq|To analyze and explain a complex idea or text clearly|Brief glosses explicate key senses without cluttering the row.|Qisqa izohlar satrni to'ldirmasdan asosiy ma'nolarni tushuntiradi.|explain, interpret|obscure, complicate
+=explicit||
+adjective|C1||ochiq, aniq, ravshan|Expressed clearly and directly with nothing left implied|Explicit nine-field rules eliminate guesswork in editing.|Aniq to'qqiz maydonli qoidalar tahrirda taxminni yo'qotadi.|clear, unambiguous|implicit, vague
+=exploit||
+verb|B2||foydalanmoq, ekspluatatsiya qilmoq|To use resources skillfully, or treat someone unfairly|Exploit short, spaced intervals to strengthen memory naturally.|Xotirani tabiiy mustahkamlash uchun qisqa oraliqlardan unumli foydalaning.|utilize, leverage|waste, neglect
+=expound||
+verb|C2||batafsil bayon qilmoq|To present and explain a theory or plan systematically|The guide expounds a calm method for mastering six books.|Qo'llanma oltita kitobni o'zlashtirishning bosiq usulini bayon qiladi.|expound, elucidate|suppress, conceal
+=expunge||
+verb|C2||o'chirib tashlamoq, yo'q qilmoq|To erase or remove completely from a record|Expunge duplicate entries before saving the final archive.|Yakuniy arxivni saqlashdan oldin takroriy yozuvlarni o'chirib tashlang.|delete, obliterate|insert, retain
+=extant||
+adjective|C2||saqlanib qolgan, mavjud|Still existing and not destroyed or lost|Only a few extant manuscripts survive from that century.|O'sha asrdan faqat bir nechta saqlanib qolgan qo'lyozmalar qolgan.|surviving, existing|extinct, vanished
+=extemporaneous||
+adjective|C2||tayyorgarliksiz, improvizatsiya|Spoken or done without prior preparation|Extemporaneous practice builds confidence in real conversations.|Tayyorgarliksiz mashq jonli suhbatlarda ishonch uyg'otadi.|impromptu, offhand|rehearsed, prepared
+=extenuating||
+adjective|C2||yengillashtiruvchi (sabab)|Partially excusing a fault or offense|Extenuating circumstances explain occasional delays in schedules.|Yengillashtiruvchi holatlar jadvallardagi vaqti-vaqti bilan kechikishlarni tushuntiradi.|mitigating, qualifying|aggravating
+=extirpate||
+verb|C2||ildizi bilan yo'q qilmoq|To root out and destroy completely|Systematic checks extirpate stray tabs before final export.|Tizimli tekshiruvlar yakuniy eksportdan oldin ortiqcha belgilarni yo'qotadi.|eradicate, uproot|plant, foster
+=extol||
+verb|C2||ulug'lamoq, qattiq maqtamoq|To praise enthusiastically and highly|Educators extol steady daily reading over rare marathons.|Ustozlar kamdan-kam marafonlardan ko'ra barqaror kundalik mutolaani maqtaydi.|laud, exalt|deprecate, belittle
+=extraneous||
+adjective|C2||ortiqcha, begona|Irrelevant or unrelated to the subject at hand|Remove extraneous symbols so every row stays clean.|Har bir satr toza qolishi uchun begona belgilarni olib tashlang.|irrelevant, superfluous|essential, pertinent
+=extricate||
+verb|C2||qutqarmoq, chiqarib olmoq|To free or disentangle from a difficult situation|Clean backups extricate teams from accidental file overwrites.|Toza zaxira nusxalar jamoalarni tasodifiy o'chishlardan qutqaradi.|liberate, disentangle|entangle, mire
+=exuberant||
+adjective|C2||jo'shqin, hayotbaxsh|Full of uninhibited joy, energy, and liveliness|Exuberant examples bring fresh warmth to vocabulary lists.|Jo'shqin misollar lug'at ro'yxatlariga yangi iliqlik olib kiradi.|ebullient, vivacious|listless, gloomy
+=fabricate||
+verb|C2||soxtalashtirmoq, to'qib chiqarmoq|To invent false information or construct something|Never fabricate examples; keep every sentence grounded and real.|Hech qachon misol to'qimang; har bir gapni asosli va real saqlang.|falsify, forge|verify, authenticate
+=facade||
+noun|C2||fasad, tashqi ko'rinish|A deceptive outward appearance or building front|Honest content backs up the clean facade of a good book.|Halol mazmun yaxshi kitobning toza tashqi ko'rinishini mustahkamlaydi.|front, veneer|interior, reality
+=facet||
+noun|C2||jihat, qirra|One aspect or side of a subject, plan, or gem|Review every facet of clarity before approving final text.|Yakuniy matnni tasdiqlashdan oldin aniqlikning har bir jihatini tekshiring.|aspect, side|
+=facetious||
+adjective|C2||hazilomuz, noo'rin hazil|Treating serious issues with inappropriate humor|Keep definitions sincere rather than facetious or glib.|Ta'riflarni noo'rin hazilomuz emas, samimiy saqlang.|flippant, jocular|earnest, solemn
+=facile||
+adjective|C2||yuzaki, juda oson|Too easy, superficial, or lacking depth|Avoid facile summaries that miss subtle word usage.|Nozik qo'llanishni o'tkazib yuboradigan yuzaki xulosalardan saqlaning.|superficial, glib|profound, rigorous
+=fallacious||
+adjective|C2||noto'g'ri, safsataga asoslangan|Based on a mistaken belief or flawed logic|Clear evidence exposes fallacious assumptions about learning.|Aniq faktlar o'rganish haqidagi noto'g'ri taxminlarni fosh etadi.|erroneous, specious|valid, sound
+=fallow||
+adjective|C2||shudgorlangan, bo'sh|Left uncultivated or unused to recover strength|Rested minds return sharper, much like fallow soil.|Dam olgan ong xuddi shudgorlangan yerdek o'tkirroq qaytadi.|unplanted, dormant|cultivated, productive
+=fatuous||
+adjective|C2||ahmoqona, bema'ni|Silly and pointless, especially in a smug way|Trim fatuous remarks so every line carries real value.|Har bir satr haqiqiy qiymatga ega bo'lishi uchun bema'ni gaplarni qisqartiring.|inane, vacuous|sagacious, sensible
+=fauna||
+noun|C2||fauna, hayvonot olami|All animals living in a particular region or period|Nature guides introduce local flora and fauna clearly.|Tabiat qo'llanmalari mahalliy o'simlik va hayvonot dunyosini aniq tanishtiradi.|wildlife, animals|flora, plants
+=feasible||
+adjective|C1||amalga oshiriladigan, mumkin|Possible and practical to do easily or reasonably|Two 300-word half-files are feasible and calm to edit.|Ikkita 300 so'zli yarim fayl tahrirlash uchun qulay va real.|viable, practicable|impractical, infeasible
+=fecund||
+adjective|C2||unumdor, sermahsul|Producing much life, ideas, or creative work|Daily reading creates a fecund ground for natural expression.|Kundalik mutolaa tabiiy ifoda uchun unumdor zamin yaratadi.|fertile, prolific|barren, sterile
+=felicitous||
+adjective|C2||muvaffaqiyatli, o'rinli|Well-chosen, apt, and pleasantly suited to the occasion|A felicitous example makes a difficult word click instantly.|O'rinli misol qiyin so'zning darhol tushunilishini ta'minlaydi.|apt, fortunate|inapt, infelicitous
+=fervent||
+adjective|C2||jo'shqin, qizg'in|Having or showing passionate intensity|Fervent daily effort turns steady goals into real results.|Jo'shqin kundalik harakat barqaror maqsadlarni real natijalarga aylantiradi.|ardent, impassioned|apathetic, lukewarm
+=fervid||
+adjective|C2||qizg'in, ehtirosli|Intensely enthusiastic or passionate|Fervid curiosity keeps learners exploring new idioms.|Qizg'in qiziquvchanlik o'rganuvchilarni yangi iboralarni o'rganishda davom ettiradi.|ardent, zealous|indifferent, cool
+=fester||
+verb|C2||yiringlamoq, chuqurlashmoq|To worsen or become bitter through neglect|Address small formatting slips early so they never fester.|Kichik formatlash xatolarini erta hal qiling, shunda ular chuqurlashmaydi.|rankle, suppurate|heal, resolve
+=fickle||
+adjective|C2||o'zgaruvchan, beqaror|Changing loyalties, moods, or interests unpredictably|Build a steady habit rather than relying on fickle moods.|O'zgaruvchan kayfiyatga tayanish o'rniga barqaror odat quring.|capricious, inconstant|constant, steadfast
+=fiduciary||
+adjective|C2||ishonchli, moliyaviy mas'ul|Involving trust and financial responsibility|Fiduciary duties require transparent records and care.|Ishonchli majburiyatlar shaffof yozuvlar va ehtiyotkorlikni talab qiladi.|trustee, financial|
+=figment||
+noun|C2||xayol mahsuli, to'qima|Something imagined or fabricated with no basis in fact|Fear of huge word lists is often a figment of overwhelm.|Katta so'z ro'yxatlaridan qo'rqish ko'pincha zo'riqish mahsulidir.|illusion, fabrication|reality, fact
+=filch||
+verb|C2||o'g'irlamoq, ilib ketmoq|To steal small items casually or slyly|Respect shared work and never copy without permission.|Umumiy mehnatni hurmat qiling va ruxsatsiz nusxalamang.|purloin, pilfer|
+=flaccid||
+adjective|C2||bo'shashgan, lanj|Lacking firmness, vigor, or force|Crisp examples energize prose that otherwise feels flaccid.|Aniq misollar bo'shashgan tuyulgan matnni jonlantiradi.|limp, lax|firm, taut
+=flagrant||
+adjective|C2||yaqqol, qo'pol|Conspicuously and shockingly bad or offensive|A quick check catches flagrant delimiter slips immediately.|Tezkor tekshiruv qo'pol ajratgich xatolarini darhol ushlaydi.|glaring, egregious|subtle, minor
+=flamboyant||
+adjective|C2||hashamatli, ko'zga tashlanadigan|Showy, ornate, and confident in style|Keep plain-text files clean rather than flamboyant.|Oddiy matn fayllarini dabdabali emas, toza saqlang.|ostentatious, flashy|plain, understated
+=flaunt||
+verb|C2||ko'z-ko'z qilmoq, maqtanmoq|To display something ostentatiously to attract attention|Quiet accuracy speaks louder than flaunting complex jargon.|Murakkab jargonni ko'z-ko'z qilishdan ko'ra sokin aniqlik ustun.|parade, show off|conceal, hide
+=flout||
+verb|C2||mensimaslik, buzmoq|To openly disregard a rule, law, or convention|Never flout core formatting rules inside shared archives.|Umumiy arxivlar ichida asosiy formatlash qoidalarini hech qachon buzmang.|defy, scorn|obey, respect
+=fluctuate||
+verb|B2||o'zgarib turmoq, tebranmoq|To rise and fall irregularly in level or amount|Attention fluctuates naturally; short breaks keep it steady.|Diqqat tabiiy ravishda o'zgaradi; qisqa tanaffuslar uni barqaror saqlaydi.|oscillate, vary|stabilize, remain|
+=fluent||
+adjective|B2||ravon, erkin|Able to speak or write a language smoothly and easily|Consistent daily review makes English recall fluent and natural.|Muntazam kundalik takrorlash inglizcha eslashni ravon va tabiiy qiladi.|articulate, smooth|halting, hesitant
+=flux||
+noun|C2||o'zgarish holati, oqim|Continuous change or instability|Save clean snapshots before drafts enter heavy flux.|Qoralamalar katta o'zgarishga kirishidan oldin toza nusxalarni saqlang.|instability, flow|stability, permanence
+=foment||
+verb|C2||qo'zg'atmoq, avj oldirmoq|To instigate or stir up trouble or unrest|Constructive feedback fosters clarity rather than fomenting friction.|Foydali fikr-mulohaza ziddiyatni avj oldirmasdan aniqlik yaratadi.|instigate, provoke|quell, pacify
+=forbearance||
+noun|C2||sabr-toqat, bag'rikenglik|Patient self-control and restraint toward others|Forbearance during team edits keeps collaboration warm.|Jamoaviy tahrir paytidagi sabr-toqat hamkorlikni iliq saqlaydi.|patience, leniency|impatience, severity
+=foreboding||
+noun|C2||yomon bashorat, xavotir|A strong feeling that something bad is about to happen|A quick backup eases foreboding before big file merges.|Katta fayl birlashtirishdan oldin tezkor zaxira nusxa xavotirni kamaytiradi.|premonition, dread|assurance, hope
+=forestall||
+verb|C2||oldini olmoq, ogohlantirmoq|To prevent or delay an event by taking action first|Early line validation forestalls broken imports later.|Erta satr tekshiruvi keyinroq buzilgan importlarning oldini oladi.|preempt, avert|precipitate, invite
+=forgo||
+verb|C2||voz kechmoq, o'tkazib yubormoq|To go without something willingly|Forgo late-night cramming and protect steady morning focus.|Kechki yodlashdan voz keching va barqaror tonggi diqqatni asrang.|relinquish, waive|indulge, retain
+=formidable||
+adjective|C1||qudratli, qiyin|Inspiring fear or respect through size, skill, or difficulty|A six-book archive looks formidable until broken into halves.|Olti kitoblik arxiv yarmga bo'linguncha qiyin ko'rinadi.|daunting, imposing|feeble, easy
+=fortitude||
+noun|C2||matonat, chidamlilik|Courage and strength in facing pain or difficulty|Quiet fortitude carries learners through every final unit.|Sokin matonat o'rganuvchilarni har bir yakuniy bobdan olib o'tadi.|endurance, grit|cowardice, frailty
+=fortuitous||
+adjective|C2||tasodifiy, omadli|Happening by lucky chance rather than design|A fortuitous backup saved the draft after a sudden freeze.|Kutilmagan qotishdan keyin omadli zaxira nusxa qoralamani saqlab qoldi.|chance, lucky|deliberate, planned
+=fractious||
+adjective|C2||injiq, janjalkash|Irritable, unruly, and hard to manage|Clear ground rules calm fractious group discussions.|Aniq asosiy qoidalar injiq guruh muhokamalarini tinchlantiradi.|peevish, unruly|docile, agreeable
+=fraught||
+adjective|C2||to'la, xavotirli ("fraught with")|Filled with stress, danger, or unwanted details|Unchecked bulk pastes are fraught with hidden line breaks.|Tekshirilmagan ommaviy nusxalar yashirin satr uzilishlariga to'la bo'ladi.|laden, anxious|serene, devoid
+=frenetic||
+adjective|C2||shiddatli, tartibsiz|Fast and energetic in a wild or uncontrolled way|Replace frenetic last-minute cramming with calm daily blocks.|Shiddatli so'nggi daqiqa yodlashni bosiq kundalik bloklar bilan almashtiring.|hectic, frantic|calm, measured
+=frugal||
+adjective|C2||tejamkor, kamtar|Sparing and careful in using money or resources|Frugal wording keeps definitions sharp without filler.|Tejamkor so'zlar ta'riflarni ortiqcha so'zlarsiz aniq saqlaydi.|economical, thrifty|extravagant, lavish
+=fulminate||
+verb|C2||keskin norozilik bildirmoq|To protest loudly or denounce vehemently|Calm revisions solve errors faster than fulminating online.|Onlayn keskin norozilik bildirishdan ko'ra bosiq tuzatishlar tezroq hal qiladi.|denounce, rail|applaud, endorse
+=furtive||
+adjective|C2||yashirin, sirli|Attempting to avoid notice; stealthy|Keep shared edits open and never furtive.|Umumiy tahrirlarni yashirin emas, ochiq saqlang.|stealthy, secretive|overt, candid
+=futile||
+adjective|C1||behuda, samarasiz|Incapable of producing any useful result|Trying to memorize six books in one night is futile.|Olti kitobni bir kechada yodlashga urinish behudadir.|vain, fruitless|effective, fruitful

@@ -1,0 +1,446 @@
+=gain||
+verb|B1||erishmoq, orttirmoq, foyda|To get or increase something helpful like skill, speed, or trust|Short daily sessions help you gain steady recall over time.|Kundalik qisqa sessiyalar vaqt o'tishi bilan barqaror eslab qolishni oshirishga yordam beradi.|acquire, obtain|lose, forfeit
+=gallery||
+noun|B2||galereya, ko'rgazma zali|A room or building where art or photos are shown|The neighborhood gallery hosted a quiet weekend photo show.|Mahalliy galereya dam olish kunlari tinch foto ko'rgazma o'tkazdi.|exhibition hall, studio|
+=gap||
+noun|B1||bo'shliq, farq, tanaffus|An empty space between things, a difference, or a pause|Leave a clean gap between study blocks so focus stays sharp.|Diqqat tiniq qolishi uchun o'qish bloklari orasida toza tanaffus qoldiring.|space, interval|
+=gather||
+verb|A2||yig'moq, to'planmoq|To bring things together or come together in a group|Gather verified rows into one neat file once checks pass.|Tekshiruvlar o'tgach, tekshirilgan satrlarni bitta tartibli faylga yig'ing.|collect, assemble|scatter, disperse
+=gaze||
+verb|B2||tikilmoq, termulmoq, nigoh|To look steadily and calmly at something for a while|She gazed out at the quiet garden before starting notes.|Qaydlarni boshlashdan oldin u tinch bog'ga bosiq nazar tashladi.|stare, look intently|glance away
+=gear||
+noun|B2||anjom, jihoz, uzatma|Equipment/tools for an activity, or toothed wheels in a machine|Pack only essential study gear for a short afternoon session.|Qisqa tushdan keyingi sessiya uchun faqat zarur o'qish anjomlarini oling.|equipment, tackle|
+=gender||
+noun|B2||jins, gender|Being male, female, or another social/identity category|Language forms sometimes vary by gender across different languages.|Turli tillarda til shakllari ba'zan jinsga qarab farqlanishi mumkin.|sex, identity|
+=general||
+adjective|A2||umumiy, keng|Involving most or all of a group; not specific or detailed|Start with a general overview before diving into details.|Tafsilotlarga sho'ng'ishdan oldin umumiy ko'rinishdan boshlang.|overall, broad|specific, particular
+=generate||
+verb|B2||hosil qilmoq, yaratmoq, keltirib chiqarmoq|To produce or create energy, ideas, or data|Clear prompts generate helpful examples that fit natural speech.|Aniq ko'rsatmalar tabiiy nutqqa mos foydali misollar hosil qiladi.|produce, create|destroy, consume
+=generous||
+adjective|B1||saxiy, qo'li ochiq|Willing to give time, help, or money freely and kindly|Teammates were generous with helpful tips during review.|Takrorlash paytida jamoadoshlar foydali maslahatlarni saxovat bilan ulashdilar.|giving, liberal|stingy, selfish
+=genius||
+noun|B2||daho, favqulodda qobiliyat|Very high natural intelligence or creative brilliance|Steady daily discipline beats waiting for a flash of genius.|Barqaror kundalik intizom daho ilhomini kutishdan ko'ra ustun keladi.|brilliance, mastermind|
+=gentle||
+adjective|B1||mayin, muloyim, bosiq|Kind, soft, or not rough, loud, or harsh|A gentle reminder helps keep study habits pleasant and steady.|Mayin eslatma o'qish odatlarini yoqimli va barqaror saqlashga yordam beradi.|mild, tender|harsh, rough
+=genuine||
+adjective|B2||haqiqiy, chinakam, samimiy|Real, authentic, and not fake or pretended|Genuine examples sound natural rather than stiff or forced.|Chinakam misollar sun'iy yoki zo'rma emas, tabiiy eshitiladi.|authentic, real|fake, counterfeit
+=gesture||
+noun|B2||imo-ishora, harakat|A movement of hand/head showing feeling, or a kind act|A friendly nod was a warm gesture of welcome.|Do'stona bosh irg'ash samimiy kutib olish ishorasi bo'ldi.|signal, motion|
+=giant||
+adjective|A2||ulkan, bahaybat, dev|Extremely large in size or power; also a mythical giant|Giant trees cast cool shade over the quiet path.|Ulkan daraxtlar tinch yo'lak uzra salqin soya soldi.|huge, colossal|tiny, miniature
+=glance||
+verb|B2||ko'z yugurtirmoq, nazar tashlamoq|To look quickly and briefly at something|Glance over each row to confirm nine clean fields.|To'qqizta toza maydonni tasdiqlash uchun har bir satrga tezda ko'z yugurtiring.|peek, look briefly|stare, examine closely
+=glare||
+verb|B2||ko'zni qamashtirmoq, g'azab bilan qaramoq|To shine with harsh bright light or stare angrily|Adjust screen light to avoid harsh glare at night.|Kechasi qattiq yorug'lik tushmasligi uchun ekran yorug'ligini sozlang.|blaze, scowl|
+=global||
+adjective|B1||global, jahon miqyosidagi|Relating to the whole world or affecting everywhere|Clear English vocabulary helps communication in global study spaces.|Aniq inglizcha lug'at global o'qish muhitlarida muloqotga yordam beradi.|worldwide, international|local, domestic
+=globe||
+noun|B2||yer shari, globus, shar|The Earth, a round model of Earth, or a round lamp|A small desk globe sat beside the reference shelf.|Ma'lumotnoma javoni yonida kichik stol globusi turardi.|world, sphere|
+=goal||
+noun|A2||maqsad, niyat, gol|An aim or desired result you work toward|Set one clear goal for each short study session.|Har bir qisqa o'qish sessiyasi uchun bitta aniq maqsad qo'ying.|aim, objective|
+=graceful||
+adjective|B2||nafis, latofatli, ravon|Moving or shaped smoothly, elegantly, and without awkwardness|Short, balanced sentences read with graceful rhythm.|Qisqa va muvozanatli gaplar nafis maromda o'qiladi.|elegant, smooth|clumsy, awkward
+=grade||
+noun|A2||baho, sinf, daraja, nishab|A school score/level, a class year, or a slope|Check each row carefully to keep quality at a top grade.|Sifatni yuqori darajada saqlash uchun har bir satrni diqqat bilan tekshiring.|mark, level|
+=gradual||
+adjective|B2||bosqichma-bosqich, asta-sekin|Happening slowly and steadily over time rather than suddenly|Gradual daily review builds strong memory without burnout.|Bosqichma-bosqich kundalik takrorlash charchoqsiz kuchli xotira yaratadi.|steady, incremental|abrupt, sudden
+=gradually||
+adverb|B1||asta-sekin, bosqichma-bosqich|Slowly and steadily over a period of time|Vocabulary grows gradually when you read short texts every day.|Har kuni qisqa matnlar o'qisangiz, lug'at boyligi asta-sekin o'sadi.|steadily, progressively|suddenly, abruptly
+=grain||
+noun|B2||don, g'alla, zarracha|Small hard seeds like wheat/rice, or a tiny bit of something|There is a grain of truth in every good study tip.|Har bir yaxshi o'qish maslahatida ozgina bo'lsa-da haqiqat bor.|seed, particle|
+=grand||
+adjective|B2||ulug'vor, hashamatli, ajoyib|Impressive, large in scale, or splendid|A grand plan works best when broken into simple daily steps.|Ulug'vor reja sodda kundalik bosqichlarga bo'linganda eng yaxshi ishlaydi.|magnificent, imposing|modest, humble
+=grant||
+verb|B2||bermoq (huquq/mablag'/ruxsat), tan olmoq|To give officially or admit something is true|Grant yourself a short break after finishing a full part.|To'liq qismni tugatgach, o'zingizga qisqa tanaffus bering.|bestow, concede|deny, refuse
+=grasp||
+verb|B2||tushunmoq, anglamoq, mahkam ushlamoq|To understand an idea clearly, or grip firmly|Clear examples help learners grasp meaning on the first read.|Aniq misollar o'rganuvchilarga ma'noni birinchi o'qishdayoq tushunishga yordam beradi.|comprehend, grip|miss, release
+=grateful||
+adjective|B1||minnatdor, rahmatli|Feeling or showing thankfulness for help or kindness|I am grateful for clear rules that keep editing smooth.|Tahrirlashni ravon saqlaydigan aniq qoidalar uchun minnatdorman.|thankful, appreciative|ungrateful, indifferent
+=gravity||
+noun|B2||tortishish kuchi, jiddiylik|The force pulling objects down, or serious importance|Treat formatting checks with calm gravity before exporting.|Eksport qilishdan oldin formatlash tekshiruvlariga bosiq jiddiylik bilan qarang.|weight, seriousness|lightness, humor
+=greed||
+noun|B2||ochko'zlik, tama|A strong desire for more wealth or things than needed|Avoid greed for speed when careful line checks protect quality.|Ehtiyotkor satr tekshiruvlari sifatni himoya qilganda tezlikka intilmang.|avarice, covetousness|generosity, contentment
+=greet||
+verb|A2||salomlashmoq, kutib olmoq|To welcome or say hello to someone arriving or meeting|Greet each new study block with a fresh, calm mindset.|Har bir yangi o'qish blokini tetik va bosiq kayfiyat bilan kutib oling.|welcome, salute|ignore, snub
+=grief||
+noun|B2||g'am, qayg'u, motam|Deep sorrow, especially after losing someone or something dear|Kind words and quiet support ease grief during hard times.|Mehribon so'zlar va sokin yordam og'ir paytlarda qayg'uni yengillashtiradi.|sorrow, mourning|joy, comfort
+=grip||
+verb|B2||mahkam ushlamoq, qamrab olmoq, ushlash|To hold tightly or capture strong attention|A vivid example grips attention and clarifies a word fast.|Yorqin misol diqqatni tortadi va so'zni tez oydinlashtiradi.|clasp, hold tightly|release, let go
+=ground||
+noun|A1||yer, zamin, asos|The solid surface of Earth, or a reason/basis|Ground new terms in everyday sentences so they stay practical.|Yangi atamalarni amaliy bo'lishi uchun kundalik gaplarga asoslang.|earth, basis|air, sky
+=grow||
+verb|A1||o'smoq, ko'paymoq, yetishtirmoq|To increase in size, skill, or number, or cultivate plants|Vocabulary grows steadily when you review a little every day.|Har kuni ozgina takrorlasangiz, lug'at barqaror o'sadi.|expand, develop|shrink, decline
+=growth||
+noun|B1||o'sish, rivojlanish|The process of growing bigger, stronger, or more skilled|Consistent practice supports steady growth in reading confidence.|Izchil mashq o'qishga bo'lgan ishonchning barqaror o'sishini qo'llab-quvvatlaydi.|expansion, development|decline, shrink
+=guard||
+verb|B1||qo'riqlamoq, himoya qilmoq, qorovul|To watch over and protect from harm or loss|Guard your quiet study window against unnecessary interruptions.|Keraksiz chalg'ishlardan tinch o'qish vaqtingizni himoya qiling.|protect, watch over|expose, neglect
+=guess||
+verb|A2||taxmin qilmoq, topmoq, taxmin|To form an answer or estimate without full proof|Don't guess line counts when you can verify them quickly.|Tez tekshirish mumkin bo'lganda satrlar sonini taxmin qilmang.|speculate, surmise|know, verify
+=guest||
+noun|A2||mehmon|Someone invited to visit a home, event, or show|We prepared a quiet reading corner for our weekend guest.|Dam olish kunidagi mehmonimiz uchun tinch o'qish burchagini tayyorladik.|visitor, company|host
+=guide||
+verb|A2||yo'naltirmoq, boshqarmoq, qo'llanma|To show the way or give helpful direction; also a manual|Clear formatting guides keep every contributor on the same page.|Aniq formatlash yo'riqnomalari har bir ishtirokchini bir xil tartibda ushlaydi.|direct, lead|mislead
+=guilt||
+noun|B2||aybdorlik hissi, ayb|A feeling of having done wrong, or responsibility for a fault|Don't carry guilt over missed days; simply start fresh today.|O'tkazib yuborilgan kunlar uchun aybdorlik his qilmang; bugundan yangidan boshlang.|remorse, culpability|innocence
+=guilty||
+adjective|B1||aybdor, gunohkor|Responsible for a mistake/offense, or feeling remorse|Nobody felt guilty after catching a minor typo early.|Kichik xato erta topilgach, hech kim o'zini aybdor his qilmadi.|culpable, remorseful|innocent, blameless
+=habit||
+noun|A2||odat, ko'nikma|Something you do regularly and often without thinking|A ten-minute review habit keeps words alive effortlessly.|O'n daqiqalik takrorlash odati so'zlarni zo'riqishsiz jonli saqlaydi.|routine, custom|
+=half||
+noun|A1||yarm, yarim|One of two equal parts of something|This file completes the second half of Book 3 cleanly.|Ushbu fayl uchinchi kitobning ikkinchi yarmini toza yakunlaydi.|moiety, fifty percent|whole
+=hall||
+noun|A2||zal, yo'lak, xona|A wide passage in a building or a large room for gatherings|Quiet footsteps echoed softly down the library hall.|Kutubxona zali bo'ylab tinch qadam tovushlari mayin eshitildi.|corridor, foyer|
+=hammer||
+noun|B2||bolg'a, bolg'alamoq|A heavy tool with a metal head used for driving nails|Use the right tool for each job so work stays clean.|Ish toza bo'lishi uchun har bir vazifaga mos vositadan foydalaning.|mallet, pound|
+=handle||
+verb|B1||boshqarmoq, uddalamoq, dasta|To deal with a task or situation, or a part held by hand|Short files are easier to handle on mobile editors.|Mobil muharrirlarda qisqa fayllarni boshqarish osonroq.|manage, deal with|neglect, mishandle
+=hang||
+verb|A2||osmoq, osilib turmoq|To attach something from above so it is supported in midair|Hang the weekly checklist beside the desk for quick glances.|Tez ko'z tashlash uchun haftalik nazorat ro'yxatini stol yoniga osing.|suspend, dangle|drop, take down
+=happen||
+verb|A1||sodir bo'lmoq, ro'y bermoq|To take place or occur by chance or plan|Small formatting slips happen when rushing through long lists.|Uzun ro'yxatlarni shoshilib o'tkazganda kichik format xatolari sodir bo'ladi.|occur, take place|
+=happy||
+adjective|A1||baxtli, xursand, mamnun|Feeling or showing pleasure, joy, or satisfaction|We felt happy finishing Book 3 in two clean files.|Uchinchi kitobni ikkita toza faylda tugatib, xursand bo'ldik.|glad, joyful|sad, unhappy
+=harbor||
+noun|B2||bandargoh, gavan, saqlamoq|A sheltered water area where boats anchor safely|Small boats rested calmly inside the quiet harbor.|Kichik qayiqlar tinch bandargoh ichida xotirjam turardi.|port, haven|
+=hard||
+adjective|A1||qiyin, qattiq, jiddiy|Difficult to do/understand, solid/firm, or done with effort|Hard tasks feel lighter once split into small steps.|Qiyin vazifalar kichik bosqichlarga bo'lingach, yengilroq tuyuladi.|difficult, firm|easy, soft
+=hardly||
+adverb|B1||zo'rg'a, deyarli yo'q|Almost not at all; barely|Short, well-spaced lines are hardly tiring to read.|Qisqa va yaxshi joylashgan satrlar o'qishda deyarli charchatmaydi.|barely, scarcely|easily, amply
+=harm||
+noun|B1||zarar, ziyon, zarar yetkazmoq|Physical or emotional injury or damage|Checking delimiters early does no harm and saves trouble.|Ajratgichlarni ertaroq tekshirish zarar qilmaydi va muammoni tejaydi.|damage, hurt|benefit, protect
+=harmony||
+noun|B2||uyg'unlik, hamjihatlik, kelishuv|Agreement, peaceful balance, or pleasant musical notes|Clear rules keep speed and accuracy in smooth harmony.|Aniq qoidalar tezlik va aniqlikni ravon uyg'unlikda saqlaydi.|accord, balance|discord, conflict
+=harsh||
+adjective|B2||qattiq, qo'pol, keskin|Rough, severe, or unpleasant to senses or people|Avoid harsh criticism; offer clear, helpful next steps.|Qattiq tanqiddan saqlaning; aniq va foydali keyingi qadamlarni taklif qiling.|severe, rough|gentle, mild
+=harvest||
+noun|B2||hosil, o'rim-yig'im, hosil yig'moq|Gathering ripe crops, or the crops collected|Autumn harvest brought fresh fruit and grains to market.|Kuzgi hosil bozorga yangi meva va don mahsulotlarini olib keldi.|reap, yield|sow, plant
+=hat||
+noun|A1||shlyapa, bosh kiyim|A covering worn on the head for sun, warmth, or style|Wear a wide hat on sunny afternoon walks.|Quyoshli tushdan keyingi sayrlarda keng shlyapa kiying.|cap, head covering|
+=hate||
+verb|A1||yomon ko'rmoq, nafratlanmoq|To dislike intensely or feel strong aversion toward|Nobody likes fixing broken rows after merging files.|Fayllarni birlashtirgandan keyin buzilgan satrlarni tuzatishni hech kim yoqtirmaydi.|detest, loathe|love, adore
+=have||
+verb|A1||ega bo'lmoq, bor bo'lmoq, majbur bo'lmoq|To own, hold, experience, or need to do something|Have a clear plan before starting a large batch.|Katta to'plamni boshlashdan oldin aniq rejaga ega bo'ling.|possess, must|lack
+=head||
+noun|A1||bosh, rahbar, boshqarmoq|The top part of the body, a leader, or to move toward|Head into the next review block with calm focus.|Bosiq diqqat bilan keyingi takrorlash bloki tomon yo'l oling.|top, lead|foot, tail
+=health||
+noun|A1||salomatlik, sog'liq|The condition of body and mind being well|Good sleep and short breaks support steady study health.|Yaxshi uyqu va qisqa tanaffuslar o'qish salomatligini qo'llab-quvvatlaydi.|well-being, fitness|illness, disease
+=healthy||
+adjective|A2||sog'lom, foydali|Having good health or helping keep people well|Healthy routines keep daily energy steady without burnout.|Sog'lom odatlar charchoq keltirmasdan kundalik energiyani barqaror saqlaydi.|fit, wholesome|unhealthy, ill
+=hear||
+verb|A1||eshitmoq, xabar topmoq|To perceive sound with ears or learn news|Listen carefully to hear natural stress in English phrases.|Inglizcha iboralardagi tabiiy urg'uni eshitish uchun diqqat bilan tinglang.|listen to, learn|
+=heart||
+noun|A1||yurak, qalb, markaz|The organ pumping blood, emotions, or the center of something|Short real examples sit at the heart of good word lists.|Qisqa jonli misollar yaxshi lug'at ro'yxatlarining markazida turadi.|core, soul|
+=heat||
+noun|A2||issiqlik, qizdirmoq, qizish|Warmth or high temperature, or to make warm/hot|Afternoon heat eased gently as evening breeze arrived.|Kechki shabada kelishi bilan tushdan keyingi issiqlik sekin pasaydi.|warmth, warm|cold, chill
+=heavy||
+adjective|A1||og'ir, ko'p, kuchli|Having great weight, large amount, or strong force|Heavy reference files feel lighter when split into clean parts.|Og'ir ma'lumotnoma fayllari toza qismlarga bo'linganda yengilroq tuyuladi.|weighty, dense|light, slight
+=height||
+noun|B1||balandlik, bo'y|How tall or high something is, or the peak point|Adjust desk height so your posture stays relaxed while reading.|O'qiyotganda qomatingiz erkin turishi uchun stol balandligini sozlang.|altitude, tallness|depth, low
+=hello||
+interjection|A1||salom, assalomu alaykum|A friendly greeting used when meeting or starting a call|Say hello and share one quick win from your study block.|Salom ayting va o'qish blokingizdagi bitta tezkor yutuqni ulashing.|hi, greetings|goodbye, farewell
+=help||
+verb|A1||yordam bermoq, yordam|To make a task easier or assist someone|Clear definitions help learners understand nuances without guesswork.|Aniq ta'riflar o'rganuvchilarga taxminsiz nozik farqlarni tushunishga yordam beradi.|assist, aid|hinder, obstruct
+=helpful||
+adjective|A2||foydali, yordam beradigan|Giving useful help or pleasant and willing to assist|Helpful antonyms make contrasting word pairs easy to remember.|Foydali antonimlar qarama-qarshi so'z juftliklarini eslab qolishni osonlashtiradi.|useful, supportive|unhelpful, useless
+=hen||
+noun|A2||tovuq (urg'ochi)|An adult female chicken|Hens scratched peacefully in the sunny farmyard.|Quyoshli ferma hovlisida tovuqlar xotirjam don cho'qirdi.|female chicken|rooster
+=her||
+pronoun|A1||uning (ayol jinsi), uni|Belonging to or referring to a female person or animal|Her calm notes made reviewing the chapter effortless.|Uning bosiq qaydlari bobni takrorlashni oson qildi.|possessive, objective|
+=here||
+adverb|A1||bu yerda, shu yerda, mana|In, at, or to this place|Every entry here follows the exact nine-field format.|Bu yerdagi har bir yozuv aynan to'qqiz ustunli formatga amal qiladi.|in this place|there, away
+=hero||
+noun|A2||qahramon, jasur inson|A person admired for courage, noble acts, or main character|A quiet hero of good writing is patience during proofreading.|Yaxshi yozuvning sokin qahramoni — o'qib chiqib tekshirishdagi sabrdir.|champion, protagonist|villain
+=hers||
+pronoun|A2||uniki (ayol jinsi)|Belonging to her without repeating the noun|That neat notebook is hers, kept right beside the lamp.|O'sha tartibli daftar uniki, chiroqning to'g'ri yonida saqlanadi.|belonging to her|
+=herself||
+pronoun|A2||o'zi (ayol jinsi), o'zini|Used to refer back to a female subject or add emphasis|She checked every line herself before saving the file.|Faylni saqlashdan oldin u har bir satrni o'zi tekshirdi.|emphatic, reflexive|
+=hesitate||
+verb|B2||ikkilanmoq, taraddudlanmoq|To pause briefly before acting or speaking due to doubt|Don't hesitate to ask when a delimiter rule feels unclear.|Ajratgich qoidasi noaniq tuyulganda so'rashdan ikkilanmang.|pause, waver|proceed, act promptly
+=hide||
+verb|A2||yashirmoq, berkitmoq, yashirinmoq|To put out of sight or keep something secret|Don't hide key definitions inside long, dense sentences.|Asosiy ta'riflarni uzun va zich gaplar ichiga yashirmang.|conceal, cover|reveal, show
+=high||
+adjective|A1||baland, yuqori, kuchli|Extending far up, above average, or strong in level|Keep high accuracy on small batches so quality stays strong.|Sifat yuqori qolishi uchun kichik to'plamlarda yuqori aniqlikni saqlang.|tall, elevated|low, short
+=hill||
+noun|A1||tepaliq, qir|A naturally raised area of land, smaller than a mountain|A gentle hill trail offered a calm view at sunset.|Mayin tepalik so'qmog'i quyosh botishida bosiq manzara taqdim etdi.|mound, rise|valley, hollow
+=him||
+pronoun|A1||uni, unga (erkak jinsi)|Objective form referring to a male person or animal|Ask him to verify the final row count before closing.|Yopishdan oldin oxirgi satrlar sonini tekshirishni undan so'rang.|objective masculine|
+=himself||
+pronoun|A2||o'zi (erkak jinsi), o'zini|Used to refer back to a male subject or add emphasis|He organized the whole list himself in one calm afternoon.|U barcha ro'yxatni bir bosiq tushdan keyinda o'zi tartibladi.|emphatic, reflexive|
+=hint||
+noun|B2||ishora, maslahat, shama|A small helpful clue or indirect suggestion|Context clues act as a gentle hint to real meaning.|Kontekst ishoralari haqiqiy ma'noga mayin ishora vazifasini bajaradi.|clue, tip|
+=hire||
+verb|B1||yollamoq, ishga olmoq, ijaraga olmoq|To pay someone to do work or rent something for use|They hired an editor to check layout consistency across files.|Fayllar bo'ylab maket izchilligini tekshirish uchun muharrir yollashdi.|employ, rent|dismiss, fire
+=his||
+determiner|A1||uning (erkak jinsi), uniki|Belonging to or associated with a male person|His short examples sounded clear and natural aloud.|Uning qisqa misollari ovoz chiqarib aytilganda aniq va tabiiy eshitildi.|possessive masculine|
+=historian||
+noun|B2||tarixchi|Someone who studies or writes about past events|A historian traced how local trade routes shaped the town.|Tarixchi mahalliy savdo yo'llari shaharni qanday shakllantirganini o'rgandi.|history scholar|
+=historic||
+adjective|B2||tarixiy, ahamiyatli|Important in history or having a place in the past|The historic stone bridge still stood over the calm river.|Tarixiy tosh ko'prik tinch daryo uzra hali ham turardi.|momentous, ancient|ordinary, modern
+=historical||
+adjective|B1||tarixga oid|Relating to past events, study of history, or real past times|Historical notes give helpful context to classic reading passages.|Tarixiy qaydlarga mumtoz o'qish matnlari uchun foydali kontekst beradi.|chronological, past|fictional, present
+=history||
+noun|A2||tarix, o'tmish|Past events as a whole or the study of past times|Reading history builds broader context for many words.|Tarixni o'qish ko'plab so'zlar uchun kengroq kontekst yaratadi.|past, annals|future
+=hit||
+verb|A1||urmoq, zarba bermoq, tegmoq|To strike something with force or reach a target/level|Our steady pace hit the target without last-minute rush.|Barqaror sur'atimiz so'nggi daqiqadagi shoshilishsiz maqsadga erishdi.|strike, reach|miss
+=hobby||
+noun|A2||hobbi, sevimli mashg'ulot|An enjoyable activity done regularly in free time|Collecting clean vocabulary cards is a calm, rewarding hobby.|Toza lug'at kartochkalarini yig'ish bosiq va foydali hobbiga aylanadi.|pastime, leisure activity|chore, duty
+=hold||
+verb|A1||ushlamoq, tutmoq, o'tkazmoq, sig'dirmoq|To grasp/carry, host an event, or contain inside|Hold focus on one clean file until all rows are checked.|Barcha satrlar tekshirilguncha diqqatni bitta toza faylda ushlab turing.|grip, contain|release, drop
+=hole||
+noun|A1||teshik, chuqur, o'ra|An opening through something or a hollow place in ground|Mend small gaps early so nothing slips through the cracks.|Hech narsa tushib qolmasligi uchun kichik bo'shliqlarni erta yoping.|opening, pit|surface, solid
+=holiday||
+noun|A1||bayram, ta'til, dam olish kuni|A day of rest/celebration or a vacation trip|We took a short holiday walk along the quiet coast.|Biz tinch sohil bo'ylab qisqa bayram sayri qildik.|vacation, festival|workday
+=hollow||
+adjective|B2||ichibo'sh, bo'shliq, chuqur ovozli|Having an empty space inside rather than solid|A small hollow log rested beside the mossy stream.|Mox bosgan soy yonida kichik ichibo'sh g'o'la yotardi.|empty, concave|solid, full
+=holy||
+adjective|B2||muqaddas, ilohiy|Dedicated to religious worship or deeply sacred|Quiet courtyards near old shrines felt peaceful and reverent.|Qadimiy ziyoratgohlar yaqinidagi tinch hovlilar osoyishta va muqaddas tuyuldi.|sacred, blessed|profane, secular
+=home||
+noun|A1||uy, vatan, uyda|The place where you live with family, or your native land|A quiet home desk makes evening review calm and steady.|Tinch uy stoli kechki takrorlashni bosiq va barqaror qiladi.|residence, household|away, abroad
+=honest||
+adjective|B1||halol, to'g'ri, samimiy|Truthful, fair, and not cheating or misleading|Honest checks catch small slips before they spread.|Halol tekshiruvlar kichik xatolarni yoyilishidan oldin ushlaydi.|truthful, upright|dishonest, deceitful
+=honor||
+noun|B2||sharaf, hurmat, ehtirom|High respect, honesty, or an award/title given with pride|It is an honor to share clean, well-organized study lists.|Toza va yaxshi tartiblangan o'qish ro'yxatlarini ulashish sharafdir.|respect, distinction|dishonor, disgrace
+=hope||
+verb|A1||umid qilmoq, umid|To want something to happen and expect it is possible|We hope these clean files make daily study smoother.|Ushbu toza fayllar kundalik o'qishni ravonroq qilishiga umid qilamiz.|wish, expect|despair, dread
+=horrible||
+adjective|B1||dahshatli, juda yoqimsiz|Very unpleasant, bad, or shocking|A horrible storm delayed the evening train for an hour.|Dahshatli bo'ron kechki poyezdni bir soatga kechiktirdi.|terrible, dreadful|wonderful, pleasant
+=horse||
+noun|A1||ot, saman|A large four-legged mammal ridden or used for pulling|Horses grazed calmly across the wide green meadow.|Keng yashil o'tloq bo'ylab otlar xotirjam o'tlardi.|steed, mount|
+=hospital||
+noun|A1||shifoxona, kasalxona|A place where sick or injured people receive medical care|The city hospital stood along the quiet avenue.|Shahar shifoxonasi tinch shoh ko'cha bo'ylab joylashgan edi.|clinic, medical center|
+=host||
+noun|B2||mezbon, boshlovchi, qabul qilmoq|Someone who welcomes guests or runs an event/program|Our host offered warm tea before the group discussion began.|Guruh muhokamasi boshlanishidan oldin mezbonimiz iliq choy taklif qildi.|entertainer, anchor|guest
+=hot||
+adjective|A1||issiq, achchiq (ta'm)|Having high temperature, or spicy/pungent in taste|Drink water regularly on hot summer afternoons.|Yozning issiq tushdan keyinlarida muntazam suv iching.|warm, spicy|cold, cool
+=hotel||
+noun|A1||mehmonxona|A building where travelers pay to stay in rooms|We left bags at the small hotel before walking out.|Tashqariga chiqishdan oldin sumkalarni kichik mehmonxonada qoldirdik.|inn, lodge|
+=hour||
+noun|A1||soat (60 daqiqa)|A period of sixty minutes; one twenty-fourth of a day|One calm hour split into short blocks covers plenty of ground.|Qisqa bloklarga bo'lingan bitta bosiq soat ko'p ishni qamrab oladi.|sixty minutes|
+=house||
+noun|A1||uy, bino, uy-joy|A building where people live, often a family home|A small house with a garden sat at the end of the lane.|Ko'cha oxirida bog'li kichik uy joylashgan edi.|home, dwelling|
+=household||
+noun|B2||uy xo'jaligi, oila|All people living together in one house as a unit|Shared reading routines help every household member unwind.|Birgalikdagi mutolaa odatlari har bir oila a'zosiga hordiq chiqarishga yordam beradi.|family unit, home|
+=how||
+adverb|A1||qanday, nechog'li|In what way, manner, or to what degree or amount|See how short examples clarify each subtle meaning.|Qisqa misollar har bir nozik ma'noni qanday oydinlashtirishini ko'ring.|in what way|
+=however||
+adverb|B1||biroq, lekin, qanday bo'lmasin|Despite that; or in whatever way|The file looks long; however, each line stays brief.|Fayl uzun ko'rinadi; biroq har bir satr ixcham qoladi.|nevertheless, yet|
+=huge||
+adjective|A2||ulkan, juda katta|Extremely large in size, amount, or importance|A huge library of clean entries grows steadily over time.|Toza yozuvlarning ulkan kutubxonasi vaqt o'tishi bilan barqaror o'sadi.|enormous, massive|tiny, small
+=human||
+adjective|A2||inson, insonga oid, insoniy|Relating to people or showing kindness and emotion|Clear, human examples make vocabulary feel alive and relatable.|Insoniy va aniq misollar lug'atni jonli va yaqin his qildiradi.|mankind, humane|inhuman, mechanical
+=humble||
+adjective|B2||kamtar, sodda, kichik|Modest, not proud, or simple and unpretentious|Start with a humble daily target and build up steadily.|Kamtarona kundalik maqsaddan boshlang va barqaror o'sib boring.|modest, unassuming|proud, arrogant
+=humor||
+noun|B2||yumor, hazil-mutoyiba, kayfiyat|The quality of being amusing or funny; light wit|Gentle humor keeps long study notes warm and readable.|Mayin yumor uzun o'qish qaydlarini samimiy va o'qishga qulay saqlaydi.|wit, comedy|seriousness, gloom
+=hundred||
+number|A1||yuz (100)|The number equal to ten times ten|Three hundred clean entries form each half of the book.|Uch yuzta toza yozuv kitobning har bir yarmini tashkil etadi.|100|
+=hungry||
+adjective|A1||och, och qolgan, chanqoq|Feeling a need for food, or eager for knowledge|Have a light snack so you don't study while hungry.|Och holda o'qimasligingiz uchun yengil gazak tanovul qiling.|famished, peckish|full, satisfied
+=hunt||
+verb|B1||ovlamoq, izlamoq, qidirmoq|To chase/search for animals or look carefully for something|Hunt for natural examples that show real everyday usage.|Haqiqiy kundalik qo'llanilishni ko'rsatadigan tabiiy misollarni izlang.|search for, pursue|
+=hurry||
+verb|A2||shoshilmoq, shoshilish|To move or act quickly because time is limited|Don't hurry through final checks when accuracy matters most.|Aniqlik eng muhim bo'lganda yakuniy tekshiruvlarda shoshilmang.|rush, hasten|linger, dawdle
+=hurt||
+verb|A1||og'ritmoq, ranjitmoq, zarar|To cause physical pain, emotional upset, or damage|Careless edits can hurt clean layout in a moment.|Ehtiyotsiz tahrirlar bir zumda toza maketga zarar yetkazishi mumkin.|injure, harm|heal, soothe
+=husband||
+noun|A1||er, turmush o'rtoq|A married man in relation to his spouse|Her husband helped set up the quiet evening reading lamp.|Uning eri kechki tinch o'qish chirog'ini o'rnatishga yordam berdi.|spouse|wife
+=ice||
+noun|A1||muz, muzlatmoq|Frozen water; solid and cold|Clear ice floated near the cold mountain stream.|Sovuq tog' soyasi yaqinida tiniq muz suzib yurardi.|frozen water|
+=idea||
+noun|A1||g'oya, fikr, tasavvur|A thought, plan, or mental picture|A good idea is keeping every row on one single line.|Har bir satrni bitta satrda saqlash yaxshi g'oyadir.|thought, notion|
+=ideal||
+adjective|B1||ideal, mukammal, namunali|Best possible or matching a standard of perfection|Ten to twenty focused minutes is an ideal review block.|O'ndan yigirma daqiqagacha diqqatli vaqt takrorlash uchun ideal blokdir.|perfect, model|flawed, imperfect
+=identical||
+adjective|B2||aynan bir xil, o'xshash|Alike in every detail; the exact same|Both halves use identical column order and pipe separators.|Ikkala yarm ham aynan bir xil ustun tartibi va chiziq ajratgichlaridan foydalanadi.|same, indistinguishable|different, distinct
+=identify||
+verb|B1||aniqlamoq, tanimoq, belgilamoq|To recognize or find out what someone or something is|Identify any missing pipe before moving to the next row.|Keyingi satrga o'tishdan oldin tushib qolgan chiziqni aniqlang.|recognize, pinpoint|misidentify, overlook
+=if||
+conjunction|A1||agar, bordiyu|Used to state a condition or possibility|Check the line count if you split or merge files.|Fayllarni bo'lsangiz yoki birlashtirsangiz, satrlar sonini tekshiring.|provided that, in case|
+=ignore||
+verb|B1||e'tiborsiz qoldirmoq, pisand qilmaslik|To pay no attention to someone or something intentionally|Don't ignore small formatting clues when checking files.|Fayllarni tekshirayotganda kichik format belgilarini e'tiborsiz qoldirmang.|disregard, overlook|notice, heed
+=ill||
+adjective|A2||kasal, betob, yomon|Not in good health or feeling unwell; also harmful|Take rest when feeling ill so energy recovers fully.|O'zingizni betob his qilganda energiya to'liq tiklanishi uchun dam oling.|sick, unwell|healthy, well
+=illegal||
+adjective|B1||noqonuniy, qonunga xilof|Against the law or prohibited by official rules|Always respect copyright and lawful sharing rules.|Mualliflik huquqi va qonuniy ulashish qoidalariga har doim rioya qiling.|unlawful, prohibited|legal, lawful
+=illness||
+noun|A2||kasallik, xastalik|A period or state of poor health or sickness|Good rest and hydration support recovery from mild illness.|Yaxshi dam olish va suyuqlik ichish yengil kasallikdan tiklanishni qo'llab-quvvatlaydi.|sickness, malady|health, wellness
+=illustrate||
+verb|B2||ko'rsatmoq, misol bilan tushuntirmoq, bezamoq|To explain clearly with examples/pictures, or add drawings|A short sentence illustrates how a word fits real speech.|Qisqa gap so'z jonli nutqqa qanday mos kelishini ko'rsatadi.|demonstrate, depict|obscure, confuse
+=image||
+noun|A2||tasvir, rasm, qiyofa|A picture, mental picture, or public impression|A clear image helps learners picture abstract ideas fast.|Aniq tasvir o'rganuvchilarga mavhum g'oyalarni tez tasavvur qilishga yordam beradi.|picture, depiction|
+=imaginary||
+adjective|B2||xayoliy, tasavvurdagi|Existing only in imagination rather than real life|Fictional stories use imaginary places alongside real emotions.|Badiiy hikoyalar haqiqiy tuyg'ular bilan birga xayoliy joylardan foydalanadi.|fictional, invented|real, actual
+=imagine||
+verb|A2||tasavvur qilmoq, faraz qilmoq|To form a picture or idea in your mind|Imagine using the new word naturally in a calm chat.|Bosiq suhbatda yangi so'zni tabiiy ishlatayotganingizni tasavvur qiling.|picture, envision|
+=immediate||
+adjective|B1||darholgi, bevosita, yaqin|Happening right away without delay, or closest in relation|Fix delimiter slips right away for immediate clarity.|Darhol aniqlik uchun ajratgich xatolarini o'sha zahoti tuzating.|instant, prompt|delayed, distant
+=immediately||
+adverb|B1||darhol, o'sha zahoti|Right away without waiting or delay|Save a backup immediately after finishing a clean part.|Toza qismni tugatgandan keyin darhol zaxira nusxa saqlang.|at once, promptly|later, eventually
+=immigrant||
+noun|B2||muhojir, ko'chib kelgan kishi|Someone who moves to another country to live permanently|Newcomers often learn local customs through everyday neighbors.|Yangi kelganlar ko'pincha kundalik qo'shnilar orqali mahalliy odatlarni o'rganadi.|migrant, settler|emigrant
+=impact||
+noun|B2||ta'sir, zarba, ta'sir qilmoq|A strong effect or influence, or hitting with force|Short, daily review has a lasting impact on vocabulary retention.|Qisqa kundalik takrorlash lug'atni eslab qolishga uzoq muddatli ta'sir ko'rsatadi.|effect, influence|
+=impatient||
+adjective|B2||sabrsiz, toqatsiz|Easily annoyed or restless when waiting or facing delay|Stay patient rather than impatient when polishing large lists.|Katta ro'yxatlarni sayqallashda toqatsiz emas, sabrli bo'ling.|restless, irritable|patient, calm
+=imply||
+verb|B2||sha'ma qilmoq, nazarda tutmoq, anglatmoq|To suggest something indirectly without stating it outright|A concise definition implies clear usage without wordiness.|Ixcham ta'rif ortiqcha so'zlarsiz aniq qo'llanilishni anglatadi.|suggest, indicate|state explicitly
+=import||
+verb|B2||import qilmoq, olib kirmoq|To bring goods from abroad, or load data into a tool|Clean pipe-separated text imports smoothly into study tools.|Toza chiziq bilan ajratilgan matn o'qish vositalariga ravon import qilinadi.|bring in, load|export
+=importance||
+noun|B1||ahamiyat, muhimlik|The quality of being important or having major value|Never underestimate the importance of steady daily review.|Muntazam kundalik takrorlashning ahamiyatini hech qachon kamaytirib baholamang.|significance, weight|unimportance, trivia
+=important||
+adjective|A1||muhim, ahamiyatli|Having great value, meaning, or influence|Consistent formatting is important for clean dictionary files.|Toza lug'at fayllari uchun izchil formatlash muhim.|significant, vital|unimportant, minor
+=impose||
+verb|C1||yuklamoq, majburan o'rnatmoq|To force a rule, tax, or extra burden onto others|Don't impose rigid rules that make study feel stressful.|O'qishni stressli qiladigan qattiq qoidalarni majburan joriy etmang.|enforce, levy|lift, remove
+=impossible||
+adjective|A2||mumkin emas, imkonsiz|Not able to happen or be done|Nothing feels impossible when broken into small, doable steps.|Kichik va bajariladigan bosqichlarga bo'linganda hech narsa imkonsiz tuyulmaydi.|unachievable, out of question|possible, feasible
+=impress||
+verb|B1||taassurot qoldirmoq, hayratga solmoq|To make someone admire or feel strong positive regard|Clear, accurate writing impresses through simplicity and care.|Aniq va to'g'ri yozuv soddalik va e'tibor orqali taassurot qoldiradi.|move, awe|underwhelm, bore
+=impressed||
+adjective|B1||taassurotlangan, qoyil qolgan|Feeling admiration or respect for someone or something|We were impressed by how neat both parts of Book 3 looked.|Uchinchi kitobning ikkala qismi naqadar tartibli ko'ringanidan taassurotlandik.|awed, admiring|unimpressed
+=impression||
+noun|B1||taassurot, iz, fikr|An idea or feeling formed about someone or something|Clean layout creates a calm, trustworthy impression right away.|Toza maket darhol bosiq va ishonchli taassurot yaratadi.|effect, perception|
+=improve||
+verb|A2||yaxshilamoq, takomillashtirmoq|To make or become better in quality, skill, or condition|Small, steady edits improve clarity without losing your voice.|Kichik va barqaror tahrirlar ovozingizni yo'qotmasdan aniqlikni yaxshilaydi.|enhance, refine|worsen, degrade
+=improvement||
+noun|B1||yaxshilanish, takomillashuv|Making something better or the progress achieved|Regular review brings noticeable improvement in word recall.|Muntazam takrorlash so'zlarni eslab qolishda sezilarli yaxshilanish olib keladi.|betterment, advance|decline, deterioration
+=in||
+preposition|A1||ichida, da, ga|Inside a place/container, during a time, or in a state|Keep every entry cleanly formatted in its own line.|Har bir yozuvni o'z satrida toza formatlangan holda saqlang.|within, into|outside, out
+=incident||
+noun|B2||hodisa, voqea|An event or occurrence, often minor or unusual|Note any formatting incident right away so it is fixed once.|Formatlash bilan bog'liq har qanday holatni darhol qayd eting, shunda bir martada tuzatiladi.|event, occurrence|
+=include||
+verb|A2||o'z ichiga olmoq, qo'shmoq|To contain as part of a whole or add to a group|Each entry includes synonyms and opposites for rich contrast.|Boy kontrast uchun har bir yozuv sinonim va antonimlarni o'z ichiga oladi.|contain, encompass|exclude, omit
+=income||
+noun|B2||daromad, tushum|Money earned from work, business, or investments|Tracking steady income and expenses keeps budgets clear.|Barqaror daromad va xarajatlarni kuzatish byudjetni aniq saqlaydi.|earnings, revenue|expense, outgo
+=increase||
+verb|A2||oshirmoq, ko'paymoq, o'sish|To become or make larger in amount, number, or degree|Short daily practice increases confidence naturally over time.|Kundalik qisqa mashq vaqt o'tishi bilan ishonchni tabiiy oshiradi.|raise, grow|decrease, reduce
+=incredible||
+adjective|B1||ajoyib, ishonib bo'lmaydigan, zo'r|Hard to believe because it is so good, large, or surprising|Steady daily progress feels incredible after a few weeks.|Bir necha haftadan keyin barqaror kundalik o'sish ajoyib tuyuladi.|unbelievable, marvelous|ordinary, believable
+=indeed||
+adverb|B1||haqiqatan ham, darhaqiqat|Used to confirm a truth or add strong agreement|Clean, consistent files are indeed easier to study and reuse.|Toza va izchil fayllar haqiqatan ham o'qish va qayta ishlatishga osonroq.|truly, certainly|
+=independent||
+adjective|B1||mustaqil, erkin|Not relying on others for support, decision, or control|Independent review helps you spot where each word feels clear.|Mustaqil takrorlash har bir so'z qayerda aniq tuyulishini payqashga yordam beradi.|self-reliant, autonomous|dependent, reliant
+=index||
+noun|B2||indeks, ko'rsatkich, ro'yxat|An alphabetical list of topics/terms, or a measure/number|A tidy index makes finding entries quick across long books.|Tartibli indeks uzun kitoblar bo'ylab yozuvlarni tez topishni osonlashtiradi.|directory, indicator|
+=indicate||
+verb|B2||ko'rsatmoq, bildirmoq, ishora qilmoq|To point out, show a sign, or state clearly|Consistent line counts indicate that splitting went cleanly.|Bir xil satrlar soni bo'lish toza o'tganini ko'rsatadi.|show, signal|conceal, obscure
+=individual||
+adjective|B1||alohida, shaxsiy, yakka|Single and separate, or relating to one person or item|Check each individual row carefully before saving the file.|Faylni saqlashdan oldin har bir alohida satrni diqqat bilan tekshiring.|single, personal|collective, group
+=indoor||
+adjective|A2||ichki, xona ichidagi|Used, located, or happening inside a building|An indoor study desk with calm light helps evening focus.|Mayin yorug'likka ega xona ichidagi o'qish stoli kechki diqqatga yordam beradi.|interior, inside|outdoor, outside
+=industry||
+noun|B1||sanoat, tarmoq|Businesses making goods or providing a main type of service|Publishing and software industries rely on clean text formats.|Nashriyot va dasturiy ta'minot sohalari toza matn formatlariga tayanadi.|manufacturing, sector|
+=inevitable||
+adjective|C1||muqarrar, shubhasiz yuz beradigan|Certain to happen and impossible to avoid|Small slips are inevitable when rushing; calm checks prevent them.|Shoshilganda kichik xatolar muqarrar; bosiq tekshiruvlar ularning oldini oladi.|unavoidable, certain|avoidable, uncertain
+=infant||
+noun|B2||go'dak, chaqaloq|A very young baby or child|The quiet room stayed peaceful while the infant slept.|Go'dak uxlab yotganda tinch xona osoyishta qoldi.|baby, newborn|adult
+=infect||
+verb|B2||yuqtirmoq, zararlamoq|To pass a disease or harmful code to another person/system|Wash hands regularly and keep devices clean to stay well.|Sog'lom bo'lish uchun qo'llarni muntazam yuving va qurilmalarni toza saqlang.|contaminate, transmit|sanitize, protect
+=infer||
+verb|C1||xulosa chiqarmoq, anglamoq|To form a conclusion from clues or facts rather than direct words|You can infer tone from how a sentence is phrased in context.|Gap kontekstda qanday ifodalanganiga qarab ohangni anglash mumkin.|deduce, gather|state directly
+=inflate||
+verb|B2||shishirmoq, oshirmoq (narx/hajm)|To fill with air/gas, or raise prices/numbers above normal|Don't inflate example sentences with extra filler words.|Misol gaplarni ortiqcha so'zlar bilan shishirib yubormang.|swell, puff up|deflate, shrink
+=influence||
+verb|B1||ta'sir qilmoq, ta'sir|To affect how someone thinks, feels, or acts over time|Clear reading habits influence speaking confidence naturally.|Aniq o'qish odatlari gapirish ishonchiga tabiiy ta'sir ko'rsatadi.|affect, sway|
+=inform||
+verb|B1||xabardor qilmoq, ma'lumot bermoq|To tell someone facts or give clear information|Inform teammates briefly whenever a file version is updated.|Fayl versiyasi yangilanganda jamoadoshlarni qisqacha xabardor qiling.|notify, apprise|mislead, conceal
+=information||
+noun|A1||ma'lumot, axborot|Facts or details about someone or something|Clean, accurate information makes study notes genuinely useful.|Toza va aniq ma'lumot o'qish qaydlarini chinakam foydali qiladi.|data, details|misinformation
+=initial||
+adjective|B2||dastlabki, boshlang'ich, initsial|Happening at the start or first letter of a name|Keep initial drafts light and focus on clear structure first.|Dastlabki qoralamalarni yengil tuting va avval aniq tuzilmaga e'tibor qarating.|first, opening|final, last
+=initiative||
+noun|B2||tashabbus, birinchi qadam|A new plan or step started to solve a problem or improve work|Starting a calm daily review habit is a great personal initiative.|Bosiq kundalik takrorlash odatini boshlash ajoyib shaxsiy tashabbusdir.|enterprise, drive|apathy, inaction
+=injure||
+verb|B1||jarohatlamoq, shikastlamoq|To harm someone's body or hurt feelings/reputation|Stretch gently so you never injure tense muscles.|Tarang mushaklarga zarar yetkazmaslik uchun sekin cho'ziling.|hurt, wound|heal, protect
+=injury||
+noun|B1||jarohat, shikast|Physical harm or damage to a person's body|Rest helps an ankle injury heal properly over time.|To'piq jarohati vaqt o'tishi bilan to'g'ri bitishi uchun dam olish yordam beradi.|harm, wound|recovery, healing
+=inner||
+adjective|B2||ichki, qalb/ruhiyatga oid|Inside a place, object, or person's thoughts and feelings|A quiet room helps calm your inner focus during study.|Tinch xona o'qish paytida ichki diqqatingizni bosiq saqlashga yordam beradi.|interior, inward|outer, exterior
+=innocent||
+adjective|B1||aybsiz, begunoh, sodda|Not guilty of a crime/fault, or free from harmful intent|Everyone stayed innocent of blame when a small slip appeared.|Kichik xato ko'ringanda hech kim aybga qo'yilmadi.|blameless, guiltless|guilty, culpable
+=insect||
+noun|A2||hasharot, hasharotlar|A small six-legged creature such as a bee, ant, or beetle|Small insects moved quietly among the garden flowers.|Bog' gullari orasida kichik hasharotlar tinch harakatlanardi.|bug, arthropod|
+=insert||
+verb|B2||kiritmoq, joylashtirmoq|To put something inside or between other parts|Insert a clear synonym when it sharpens a word's sense.|So'z ma'nosini aniqlashtirganda aniq sinonim kiriting.|put in, embed|remove, extract
+=inside||
+preposition|A1||ichida, ichkari|In or into the inner part of a room, container, or space|Keep all completed parts neatly inside your study folder.|Barcha tugallangan qismlarni o'qish papkangiz ichida tartibli saqlang.|within, indoors|outside, out
+=insist||
+verb|B2||qat'iy turib olmoq, talab qilmoq|To demand firmly or keep saying something is true|Insist on clean delimiters so every row imports cleanly.|Har bir satr toza import qilinishi uchun aniq ajratgichlarni qat'iy saqlang.|persist, demand|yield, waive
+=inspect||
+verb|B2||tekshirmoq, ko'zdan kechirmoq|To examine carefully to check quality, safety, or accuracy|Inspect each file before sharing so formatting stays spotless.|Formatlash beg'ubor qolishi uchun ulashishdan oldin har bir faylni tekshiring.|examine, check|ignore, overlook
+=inspire||
+verb|B1||ilhomlantirmoq, ruhlantirmoq|To motivate someone with a good idea or encourage creativity|Neat, readable examples inspire learners to write their own sentences.|Tartibli va o'qishga qulay misollar o'rganuvchilarni o'z gaplarini yozishga ilhomlantiradi.|motivate, encourage|discourage, dampen
+=install||
+verb|B1||o'rnatmoq, joylashtirmoq|To set up equipment, software, or fixtures ready for use|Install a reliable text editor for smooth large-file review.|Katta fayllarni ravon takrorlash uchun ishonchli matn muharririni o'rnating.|set up, put in|uninstall, remove
+=instance||
+noun|B2||holat, misol, vaziyat|A single example or occurrence of something|Give one concrete instance so the rule feels clear.|Qoida aniq tuyulishi uchun bitta aniq holat keltiring.|example, case|
+=instant||
+adjective|B2||darholgi, oniy, tez tayyorlanadigan|Happening immediately without any delay|Clean structure gives instant clarity when scanning lists.|Ro'yxatlarni ko'z yugurtirayotganda toza tuzilma darhol aniqlik beradi.|immediate, instantaneous|delayed, slow
+=instead||
+adverb|A2||o'rniga|In place of someone or something else|Read short examples aloud instead of rushing silently.|Jim o'qib shoshilish o'rniga qisqa misollarni ovoz chiqarib o'qing.|in place of, alternatively|
+=institution||
+noun|B2||muassasa, institut, an'ana|An established organization like a university, bank, or museum|The local cultural institution hosted a quiet afternoon talk.|Mahalliy madaniyat muassasasi tinch tushdan keyingi suhbat o'tkazdi.|organization, establishment|
+=instruct||
+verb|B2||o'rgatmoq, ko'rsatma bermoq|To teach a skill or give clear directions on how to act|Clear notes instruct learners without overwhelming them with jargon.|Aniq qaydlar o'rganuvchilarni atamalarga ko'mib yubormasdan o'rgatadi.|teach, direct|
+=instruction||
+noun|B1||ko'rsatma, yo'riqnoma, ta'lim|Directions explaining how to do something, or teaching|Follow simple formatting instructions to keep rows uniform.|Satrlar bir xil qolishi uchun sodda formatlash ko'rsatmalariga amal qiling.|directions, guidance|
+=instrument||
+noun|B2||asbob, vosita, cholg'u asbobi|A tool/device for precise work or a musical instrument|A quiet timer is a handy instrument for focused study.|Tinch taymer diqqatli o'qish uchun qulay vositadir.|tool, device|
+=insult||
+verb|B2||haqoratlamoq, kamsitmoq, haqorat|To speak or act disrespectfully to hurt someone|Keep feedback respectful and never insulting during review.|Ko'rib chiqish paytida fikr-mulohazani hurmatli va hech qachon haqoratomuz qilmang.|offend, slight|compliment, praise
+=insurance||
+noun|B2||sug'urta|An arrangement paying protection or compensation against loss|Saving regular backups is smart insurance against accidental loss.|Muntazam zaxira nusxa saqlash tasodifiy yo'qotishdan aqlli sug'urtadir.|protection, coverage|
+=intelligent||
+adjective|B1||aqlli, ziyrak, fahmli|Able to learn, reason, and understand things quickly|Intelligent planning keeps study light and steady over time.|Aqlli rejalashtirish o'qishni yengil va vaqt o'tishi bilan barqaror saqlaydi.|smart, bright|foolish, dull
+=intend||
+verb|B1||niyat qilmoq, mo'ljallamoq|To plan or mean to do something or serve a purpose|We intend to keep every entry brief, clear, and helpful.|Biz har bir yozuvni ixcham, aniq va foydali saqlashni niyat qilamiz.|plan, mean|
+=intense||
+adjective|B2||shiddatli, kuchli, chuqur|Very strong, concentrated, or high in effort/feeling|Balance intense reading blocks with calm stretch breaks.|Shiddatli o'qish bloklarini bosiq cho'zilish tanaffuslari bilan muvozanatlashtiring.|strong, concentrated|mild, gentle
+=intention||
+noun|B2||niyat, maqsad|A plan or aim in your mind to do something|Good intention works best when paired with a simple daily time.|Yaxshi niyat sodda kundalik vaqt bilan birlashganda eng yaxshi natija beradi.|purpose, aim|
+=interact||
+verb|B2||o'zaro ta'sirlashmoq, muloqot qilmoq|To communicate or work together with others or a system|Learners interact with vocabulary best through active use and review.|O'rganuvchilar lug'at bilan faol qo'llash va takrorlash orqali eng yaxshi ishlaydi.|engage, communicate|
+=interest||
+noun|A1||qiziqish, foyda/foiz, qiziqtirmoq|Curiosity or enjoyment, a share/stake, or to attract attention|Everyday topics keep interest high across long study lists.|Kundalik mavzular uzun lug'at ro'yxatlarida qiziqishni yuqori saqlaydi.|curiosity, appeal|boredom, indifference
+=interesting||
+adjective|A1||qiziqarli, e'tiborga molik|Holding attention or arousing curiosity and enjoyment|Interesting real-world examples help new words stick naturally.|Qiziqarli hayotiy misollar yangi so'zlarning tabiiy esda qolishiga yordam beradi.|engaging, fascinating|boring, dull
+=interior||
+adjective|B2||ichki, xona/bino ichi|Inside or relating to the inside of a building or area|Warm wood tones gave the interior a calm, welcoming feel.|Iliq yog'och ranglari ichki muhitga bosiq va shinam kayfiyat berdi.|inner, inside|exterior, outer
+=internal||
+adjective|B2||ichki, ichkaridagi|Inside a body, organization, or system rather than outside|Check internal consistency across entries before finishing a file.|Faylni tugatishdan oldin yozuvlar orasidagi ichki izchillikni tekshiring.|inner, domestic|external, outer
+=international||
+adjective|A2||xalqaro, jahon aro|Involving or shared by two or more countries|Clear English phrases help in international study and travel.|Aniq inglizcha iboralar xalqaro o'qish va sayohatda yordam beradi.|global, worldwide|national, domestic
+=interpret||
+verb|B2||talqin qilmoq, tushunmoq, tarjima qilmoq|To explain meaning or understand something in a particular way|Context helps interpret words that carry more than one sense.|Kontekst birdan ortiq ma'noga ega so'zlarni to'g'ri talqin qilishga yordam beradi.|construe, translate|misinterpret
+=interrupt||
+verb|B1||bo'lmoq, xalaqit bermoq, uzmoq|To stop someone speaking/working or break into an activity|Mute notifications so alerts don't interrupt your reading block.|Ogohlantirishlar o'qish blokini buzmasligi uchun bildirishnomalarni o'chiring.|break in, disrupt|continue
+=interview||
+noun|A2||suhbat, intervyu, suhbatlashmoq|A structured meeting/talk to ask questions or evaluate|Practice answering common questions calmly before any interview.|Har qanday suhbatdan oldin keng tarqalgan savollarga bosiqlik bilan javob berishni mashq qiling.|meeting, Q&A|
+=into||
+preposition|A1||ichiga, ga, ga aylanib|Moving inside, toward a place/state, or changing form|Paste clean rows into your study file without extra spaces.|Ortiqcha bo'shliqlarsiz toza satrlarni o'qish faylingizga joylashtiring.|inward, onto|out of
+=introduce||
+verb|A2||tanishtirmoq, joriy qilmoq, kirish|To present someone/something new or begin a topic|Introduce new terms a few at a time so review stays calm.|Takrorlash bosiq qolishi uchun yangi atamalarni oz-ozdan tanishtiring.|present, launch|conclude, withdraw
+=invent||
+verb|B1||ixtiro qilmoq, o'ylab topmoq|To create a new device/method, or make up a story/idea|Don't invent complex rules when a simple format works cleanly.|Sodda format toza ishlaganda murakkab qoidalar o'ylab topmang.|create, devise|
+=invest||
+verb|B2||sarmoya kiritmoq, vaqt/kuch sarflamoq|To put money, time, or effort into something for future return|Investing twenty calm minutes daily pays off steadily in recall.|Har kuni bosiq yigirma daqiqa sarflash eslab qolishda barqaror samara beradi.|commit, fund|waste, squander
+=investigate||
+verb|B2||o'rganmoq, tekshirmoq, surishtirmoq|To look into facts or details carefully to find answers|Investigate why a line shifted before copying more rows.|Ko'proq satr ko'chirishdan oldin satr nima uchun siljiganini aniqlang.|examine, probe|ignore, overlook
+=invite||
+verb|A2||taklif qilmoq, chorlamoq|To ask someone politely to come, join, or take part|Invite a study partner to swap quick review questions.|Tezkor takrorlash savollarini almashish uchun o'quv hamkorini taklif qiling.|ask, welcome|decline, exclude
+=involve||
+verb|B1||o'z ichiga olmoq, jalb qilmoq|To include as a necessary part or get someone/something engaged|Good review involves active recall rather than passive skimming.|Yaxshi takrorlash passiv ko'z yugurtirish o'rniga faol eslashni o'z ichiga oladi.|include, entail|exclude, omit
+=iron||
+noun|A2||temir, dazmol, dazmollamoq|A strong metal, or a heated tool for pressing clothes|Smooth out wrinkled paper with a flat book before scanning.|Skanerlashdan oldin g'ijimlangan qog'ozni tekis kitob bilan tekislang.|metal, press|
+=island||
+noun|A1||orol|Land surrounded on all sides by water|A small quiet island appeared through morning mist on the lake.|Ko'ldagi ertalabki tuman orasidan kichik va tinch orol ko'rindi.|isle, key|mainland
+=issue||
+noun|B1||muammo, masala, son (nashr)|An important topic/problem to solve, or a magazine issue|Address one formatting issue at a time so edits stay clean.|Tahrirlar toza qolishi uchun bir vaqtda bitta formatlash muammosini hal qiling.|matter, problem|
+=it||
+pronoun|A1||u (jon-jonsiz narsa/hayvon)|Used to refer to a thing, animal, idea, or situation|Keep every line neat so it imports without trouble.|Muammosiz import qilinishi uchun har bir satrni tartibli saqlang.|that thing|
+=item||
+noun|A2||buyum, band, element|A single object, entry, or point in a list|Each item in the file sits cleanly on one line.|Fayldagi har bir element bitta satrda toza joylashadi.|entry, article|
+=its||
+determiner|A1||uning (jon-jonsiz/hayvon), o'zining|Belonging to or associated with a thing, animal, or group|Each row keeps its nine fields in exact order.|Har bir satr o'zining to'qqiz maydonini aniq tartibda saqlaydi.|possessive neuter|
+=itself||
+pronoun|A2||o'zi (jon-jonsiz/hayvon), o'zini|Used to refer back to a non-human subject or add emphasis|A simple layout speaks for itself when every row is neat.|Har bir satr tartibli bo'lganda sodda maket o'zini o'zi ko'rsatadi.|emphatic, reflexive|
